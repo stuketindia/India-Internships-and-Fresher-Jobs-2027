@@ -1,12 +1,12 @@
 # India: internships and fresher jobs 2027
 
-**248 jobs for freshers and 108 internships at 185 companies, open now. Every one comes from the company's own career page. Updated every day.**
+**221 jobs for freshers and 107 internships at 177 companies, open now. Every one comes from the company's own career page. Updated every day.**
 
-Last update: 31 December 2026, 2:11 am (IST) · American Express, Razorpay, KLA, Cisco, Johnson Controls, Emerson, GE Vernova, Accenture, DHL and more
+Last update: 31 December 2026, 2:22 am (IST) · American Express, Razorpay, Johnson Controls, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe and more
 
-[Internships](#internships) (108) · [Software](#software) (21) · [Data and AI](#data-and-ai) (9) · [Testing and QA](#testing-and-qa) (3) · [IT support, cloud, network, security](#it-support-cloud-network-security) (15) · [Core engineering](#core-engineering) (36) · [Design and product](#design-and-product) (12) · [Finance and accounts](#finance-and-accounts) (28) · [Marketing and sales](#marketing-and-sales) (30) · [HR, operations, administration](#hr-operations-administration) (43) · [Support, hotels, health and more](#support-hotels-health-and-more) (51)
+[Internships](#internships) (107) · [Software](#software) (10) · [Data and AI](#data-and-ai) (7) · [Testing and QA](#testing-and-qa) (3) · [IT support, cloud, network, security](#it-support-cloud-network-security) (13) · [Core engineering](#core-engineering) (33) · [Design and product](#design-and-product) (12) · [Finance and accounts](#finance-and-accounts) (26) · [Marketing and sales](#marketing-and-sales) (28) · [HR, operations, administration](#hr-operations-administration) (43) · [Support, hotels, health and more](#support-hotels-health-and-more) (46)
 
-**More pages:** [Walk-in interviews this week](WALK-INS.md), with date, time and address · [621 jobs that ask for one year](ONE-YEAR.md)
+**More pages:** [Walk-in interviews this week](WALK-INS.md), with date, time and address · [13 more for freshers with a master's degree](#for-freshers-with-a-masters-degree) · [620 jobs that ask for one year](ONE-YEAR.md)
 
 - No account needed. A link opens the full ad on [Stuket](https://stuket.in?utm_source=github); "Apply" there leads to the company's own page.
 - "Freshers" means the ad itself says 0 years, fresher, trainee or apprentice. A program reads the ads, so check yours before you apply, and [tell us](../../issues) when something is wrong or a company is missing.
@@ -55,7 +55,6 @@ If the list helps you, give it a star. That's how other students find it.
 | **Micron Technology** | [Automation Intern/Engineer](https://stuket.in/jobs/automation-intern-engineer-micron-technology-6symwuyy?utm_source=github) | see ad | 9 d |
 | **GoKwik Commerce Solutions** | [Intern - Performance Marketing](https://stuket.in/jobs/intern-performance-marketing-gokwik-commerce-solutions-pvt-ltd-mgwqoapc?utm_source=github) | Gurugram | 9 d |
 | **Veradigm®** | [Product Support Intern](https://stuket.in/jobs/product-support-intern-veradigm-r-nr7q4nf4?utm_source=github) | Pune | 12 d |
-| **Roche** | [Marketing Intern](https://stuket.in/jobs/marketing-intern-roche-ggmujmwf?utm_source=github) | see ad | 12 d |
 | **Paytm Payments Services** | [Intern - Legal - Noida](https://stuket.in/jobs/intern-legal-noida-paytm-payments-services-us4kzi6q?utm_source=github) | Noida | 12 d |
 | **AFFORIS HEALTH TECHNOLOGIES** | [Growth and Marketing Intern](https://stuket.in/jobs/growth-and-marketing-intern-afforis-health-technologies-t7jce3kd?utm_source=github) | Bengaluru | 12 d |
 | **7RD** | [Robotics Intern](https://stuket.in/jobs/robotics-intern-7rd-lzpi6rdi?utm_source=github) | Delhi | 12 d |
@@ -133,27 +132,16 @@ If the list helps you, give it a star. That's how other students find it.
 
 | Company | Role | Place | Posted |
 |---|---|---|---|
-| **KLA** | [Engineer, Software & Systems](https://stuket.in/jobs/engineer-software-systems-kla-bm6u3xzg?utm_source=github) | Chennai | 2 d |
 | **Rezolv AI** | [SDE 1 - VoiceAI (Python)](https://stuket.in/jobs/sde-1-voiceai-python-rezolv-ai-hw4mff6j?utm_source=github) | Mumbai | 5 d |
 | **Rezolv AI** | [SDE 1 - Platform (GoLang)](https://stuket.in/jobs/sde-1-platform-golang-rezolv-ai-kmo6v3i3?utm_source=github) | Mumbai | 5 d |
 | **MKS** | [Associate Analyst - SAP ABAP](https://stuket.in/jobs/associate-analyst-sap-abap-mks-inc-pbshq4xk?utm_source=github) | Gurugram | 8 d |
 | **KPMG India** | [Analyst - A1 - GTS](https://stuket.in/jobs/analyst-a1-gts-kpmg-india-tdjbopte?utm_source=github) | Hyderabad | 8 d |
-| **Fronius India** | [Trainee System Engineer](https://stuket.in/jobs/trainee-system-engineer-fronius-india-re5w4cai?utm_source=github) | Hyderabad, Secunderabad | 9 d |
 | **Academian** | [Trainee DevOps Engineer](https://stuket.in/jobs/trainee-devops-engineer-academian-cgtxph2s?utm_source=github) | Pune | 13 d |
-| **KLA** | [Software Engineer (Object Oriented / Java, C++, C# / System Integration)](https://stuket.in/jobs/software-engineer-object-oriented-java-c-c-system-integration-kla-mqtyniaj?utm_source=github) | Chennai | 16 d |
 | **10decoders** | [Full Stack Developer (Fresher)](https://stuket.in/jobs/full-stack-developer-fresher-10decoders-7cjf42se?utm_source=github) | Madurai | 19 d |
-| **KLA** | [Precision Instrumentation Software Engineer](https://stuket.in/jobs/precision-instrumentation-software-engineer-kla-ur3hwxiv?utm_source=github) | Chennai | 20 d |
-| **Cisco** | [Cloud Engineer](https://stuket.in/jobs/cloud-engineer-cisco-h6dwgmud?utm_source=github) | Bengaluru | 20 d |
 | **CloudKaptan** | [Software Development (Apprentice) - 2026 Freshers](https://stuket.in/jobs/software-development-apprentice-2026-freshers-cloudkaptan-vzxyrt6z?utm_source=github) | Kolkata | 21 d |
 | **Astrobase Space Technologies** | [Embedded Software Engineer](https://stuket.in/jobs/embedded-software-engineer-astrobase-space-technologies-private-limited-nrgzm2ne?utm_source=github) | Bengaluru | 23 d |
 | **Astrobase Space Technologies** | [Embedded Hardware Engineer](https://stuket.in/jobs/embedded-hardware-engineer-astrobase-space-technologies-private-limited-ubuva3nt?utm_source=github) | Bengaluru | 23 d |
 | **Astrobase Space Technologies** | [Launch Vehicle Ground Software Engineer](https://stuket.in/jobs/launch-vehicle-ground-test-software-engineer-astrobase-space-technologies-private-limited-vqaaldns?utm_source=github) | Bengaluru | 23 d |
-| **KLA** | [Associate Specialist, Software Technology Program](https://stuket.in/jobs/associate-specialist-software-technology-program-kla-e7ra67ie?utm_source=github) | Chennai | 26 d |
-| **KLA** | [Engr, Regional Dev Apps 2](https://stuket.in/jobs/engr-regional-dev-apps-2-kla-o5cvir2d?utm_source=github) | Chennai | 33 d |
-| **KLA** | [Software Engineer](https://stuket.in/jobs/software-engineer-kla-zr5enhei?utm_source=github) | Chennai | 35 d |
-| **KLA** | [Software Engineer, Precision Instrumentation](https://stuket.in/jobs/software-engineer-precision-instrumentation-kla-kmpf5kab?utm_source=github) | Chennai | 35 d |
-| **BIG OH TECH** | [Technical Graduate Trainee](https://stuket.in/jobs/technical-graduate-trainee-big-oh-tech-g6ryajby?utm_source=github) | Noida | 40 d |
-| **KLA** | [Engr, Software](https://stuket.in/jobs/engr-software-kla-bh6du4ca?utm_source=github) | Chennai | 44 d |
 
 [Back to top](#india-internships-and-fresher-jobs-2027)
 
@@ -164,11 +152,9 @@ If the list helps you, give it a star. That's how other students find it.
 | **Louis Dreyfus Company** | [Junior GIS Analyst](https://stuket.in/jobs/junior-gis-analyst-louis-dreyfus-company-5a3ckcmc?utm_source=github) | Bengaluru | 1 d |
 | **American Express** | [Analyst-Data Science (Gen AI)](https://stuket.in/jobs/analyst-data-science-gen-ai-american-express-uxdn4n36?utm_source=github) | Gurugram | 1 d |
 | **WonderBotz** | [Junior AI Engineer](https://stuket.in/jobs/junior-ai-engineer-wonderbotz-sj5nxo3e?utm_source=github) | Ahmedabad | 6 d |
-| **KLA** | [AI/ML Engineer 3](https://stuket.in/jobs/ai-ml-engineer-3-kla-2544ky27?utm_source=github) | Chennai | 7 d |
 | **American Express** | [Analyst Data Governance & Management](https://stuket.in/jobs/analyst-data-governance-management-american-express-dn7c6sju?utm_source=github) | Gurugram | 7 d |
 | **Saarthi** | [Research Analyst](https://stuket.in/jobs/research-analyst-saarthi-wvkaqciw?utm_source=github) | Bengaluru | 16 d |
 | **MSD** | [Associate Specialist, Market Access & Insights](https://stuket.in/jobs/associate-specialist-market-access-insights-msd-pudwsbyh?utm_source=github) | Pune | 19 d |
-| **KLA** | [Eng, Artificial Intelligence](https://stuket.in/jobs/eng-artificial-intelligence-kla-yg6b2xzk?utm_source=github) | Chennai | 27 d |
 | **Weaver and Tidwell India** | [Associate - AI & Valuation Automation](https://stuket.in/jobs/associate-ai-valuation-automation-weaver-and-tidwell-india-llp-gvigkggl?utm_source=github) | Hyderabad | 28 d |
 
 [Back to top](#india-internships-and-fresher-jobs-2027)
@@ -195,12 +181,10 @@ If the list helps you, give it a star. That's how other students find it.
 | **Xylem** | [Electronics HW Engineer](https://stuket.in/jobs/electronics-hw-engineer-xylem-iic6e6fn?utm_source=github) | see ad | 9 d |
 | **Argano** | [Associate Technical Consultant - Oracle ERP](https://stuket.in/jobs/associate-technical-consultant-oracle-erp-argano-uq6ffjsd?utm_source=github) | Hyderabad, Secunderabad | 13 d |
 | **Eurofins** | [Associate Information Security Analyst](https://stuket.in/jobs/associate-information-security-analyst-eurofins-w6ej4y6r?utm_source=github) | Bengaluru | 15 d |
-| **KLA** | [Engineer, Product Applications](https://stuket.in/jobs/engineer-product-applications-kla-hvvbiwph?utm_source=github) | Chennai | 16 d |
 | **Guidehouse** | [ITGICIT1 - IT Cyber Security (India) T2](https://stuket.in/jobs/itgicit1-it-cyber-security-india-t2-guidehouse-7gt4bupm?utm_source=github) | Chennai, Hyderabad | 23 d |
 | **GE Vernova** | [Services Specialist](https://stuket.in/jobs/services-specialist-ge-vernova-poobw7xz?utm_source=github) | Noida | 23 d |
 | **Vistex Asia-Pacific Private** | [Trainee Functional Consultant SolDelv](https://stuket.in/jobs/trainee-functional-consultant-soldelv-vistex-asia-pacific-private-ltd-haozmr43?utm_source=github) | Hyderabad | 28 d |
 | **Emerson** | [Technical Support Engineer](https://stuket.in/jobs/technical-support-engineer-emerson-nrrd2drn?utm_source=github) | Chennai | 29 d |
-| **Hewlett Packard Enterprise / HPE** | [Greenlake Technical Specialist](https://stuket.in/jobs/greenlake-technical-specialist-hewlett-packard-enterprise-hpe-ojm6pow6?utm_source=github) | see ad | 30 d |
 | **Fresenius Medical Care** | [Associate Analyst - Cyber Defence Center](https://stuket.in/jobs/associate-analyst-cyber-defence-center-fresenius-medical-care-fddta4mu?utm_source=github) | Bengaluru | 34 d |
 
 [Back to top](#india-internships-and-fresher-jobs-2027)
@@ -214,7 +198,6 @@ If the list helps you, give it a star. That's how other students find it.
 | **Emerson** | [Temporary Operator](https://stuket.in/jobs/temporary-operator-emerson-77ey2lo2?utm_source=github) | Chennai | 1 d |
 | **Quest Global** | [Repair Development Trainee Engineer](https://stuket.in/jobs/repair-development-trainee-engineer-quest-global-ghamyu6r?utm_source=github) | Bengaluru | 2 d |
 | **Jabil** | [Supplier Quality Engineer](https://stuket.in/jobs/supplier-quality-engineer-jabil-3ztj3wxf?utm_source=github) | see ad | 2 d |
-| **GE HealthCare** | [Graduate Engineer Trainee](https://stuket.in/jobs/graduate-engineer-trainee-ge-healthcare-tvww3t6u?utm_source=github) | Bengaluru | 2 d |
 | **Geonix** | [GI_REQ_254_Line Operators](https://stuket.in/jobs/gi-req-254-line-operators-geonix-wnwcz5qt?utm_source=github) | Noida | 4 d |
 | **Varun Beverages** | [Trainee - Quality](https://stuket.in/jobs/trainee-quality-varun-beverages-ltd-r5hb5kip?utm_source=github) | Nuh | 5 d |
 | **Varun Beverages** | [Trainee- Chemist](https://stuket.in/jobs/trainee-chemist-varun-beverages-ltd-2ssx2ckj?utm_source=github) | Nuh | 5 d |
@@ -222,7 +205,6 @@ If the list helps you, give it a star. That's how other students find it.
 | **Piramal Pharma** | [Apprentice-pilot plant](https://stuket.in/jobs/apprentice-pilot-plant-piramal-pharma-ltd-rprc2c2k?utm_source=github) | see ad | 6 d |
 | **Cadila Pharmaceuticals** | [Technical Trainee](https://stuket.in/jobs/technical-trainee-cadila-pharmaceuticals-fe3sddwu?utm_source=github) | Udaipur, Jammu | 7 d |
 | **Vertiv** | [Engineer I Mechanical Engineering IX](https://stuket.in/jobs/engineer-i-mechanical-engineering-ix-vertiv-gwiogctq?utm_source=github) | Pune | 8 d |
-| **WSP** | [Graduate Design Engineer - ELV](https://stuket.in/jobs/graduate-design-engineer-elv-wsp-hbtzi3fj?utm_source=github) | Pasig City | 9 d |
 | **Uflex** | [Packaging- Technical Trainee - Pouching](https://stuket.in/jobs/packaging-technical-trainee-pouching-uflex-ltd-5itduxa7?utm_source=github) | Jammu | 12 d |
 | **Piramal Pharma** | [Trainee - Engineering](https://stuket.in/jobs/trainee-engineering-piramal-pharma-ltd-lymsqwsl?utm_source=github) | Chennai, Mumbai, Navi Mumbai | 12 d |
 | **Xylem** | [Mechanical Engineer](https://stuket.in/jobs/mechanical-engineer-xylem-53qyidsk?utm_source=github) | see ad | 13 d |
@@ -236,7 +218,6 @@ If the list helps you, give it a star. That's how other students find it.
 | **Piramal Pharma** | [Trainee - Production](https://stuket.in/jobs/trainee-production-piramal-pharma-ltd-w5oqtufm?utm_source=github) | see ad | 23 d |
 | **Piramal Pharma** | [Apprentice](https://stuket.in/jobs/apprentice-piramal-pharma-ltd-an6ujobd?utm_source=github) | see ad | 29 d |
 | **Piramal Pharma** | [Apprentice - Production](https://stuket.in/jobs/apprentice-production-piramal-pharma-ltd-kjuon4am?utm_source=github) | see ad | 32 d |
-| **KLA** | [Software Quality Engineer](https://stuket.in/jobs/software-quality-engineer-kla-6das7lki?utm_source=github) | Chennai | 33 d |
 | **Ramboll** | [Graduate Detailing Engineer -Structural- Hyderabad](https://stuket.in/jobs/graduate-detailing-engineer-structural-hyderabad-ramboll-suwztjha?utm_source=github) | Hyderabad | 34 d |
 | **Vertiv** | [Production Analyst](https://stuket.in/jobs/production-analyst-vertiv-iafitzt5?utm_source=github) | see ad | 36 d |
 | **Vishay Intertechnology** | [Trainee Operator](https://stuket.in/jobs/trainee-operator-vishay-intertechnology-inc-xb3lidlh?utm_source=github) | Mumbai | 40 d |
@@ -291,12 +272,10 @@ If the list helps you, give it a star. That's how other students find it.
 | **Hempel A/S** | [Travel & Expense - Junior Accountant](https://stuket.in/jobs/travel-expense-junior-accountant-hempel-a-s-fj6cuw5n?utm_source=github) | Pune | 21 d |
 | **EXL** | [Executives](https://stuket.in/jobs/executives-exl-flxiyncf?utm_source=github) | Noida | 23 d |
 | **Techdome** | [Chartered Accountant / CA Articleship](https://stuket.in/jobs/chartered-accountant-ca-articleship-techdome-fi7b3tih?utm_source=github) | Hyderabad | 27 d |
-| **JAKSON Group** | [Management Trainee](https://stuket.in/jobs/management-trainee-jakson-group-qxpa2v37?utm_source=github) | Noida | 27 d |
 | **PhonePe** | [Financial Analyst, Accounting](https://stuket.in/jobs/financial-analyst-accounting-phonepe-emclb5wz?utm_source=github) | Bengaluru | 28 d |
 | **Razorpay** | [Analyst, Financial Operations](https://stuket.in/jobs/analyst-financial-operations-razorpay-xzzwgz6a?utm_source=github) | Bengaluru | 29 d |
 | **Glomopay** | [Fincrime Analyst - Transaction Monitoring](https://stuket.in/jobs/fincrime-analyst-transaction-monitoring-glomopay-44shaafc?utm_source=github) | Ahmedabad, Gandhinagar | 30 d |
 | **PwC Acceleration Center India** | [FS Tax – 1065 Partnership Tax / PE / FoF / Credit / VC / Hedge Funds-Associate](https://stuket.in/jobs/fs-tax-1065-partnership-tax-pe-fof-credit-vc-hedge-funds-associate-pwc-acceleration-center-india-bw6rnktm?utm_source=github) | Bengaluru | 33 d |
-| **CloudThat** | [Finance Trainee](https://stuket.in/jobs/finance-trainee-cloudthat-266yd547?utm_source=github) | Bengaluru | 36 d |
 | **Synoriq** | [Accounts Receivable Associate](https://stuket.in/jobs/accounts-receivable-associate-synoriq-fi3vikri?utm_source=github) | Mumbai | 40 d |
 | **QAD** | [Apprentice - Finance Shared Services](https://stuket.in/jobs/apprentice-finance-shared-services-qad-n23nj2xc?utm_source=github) | Mumbai | 43 d |
 
@@ -309,7 +288,6 @@ If the list helps you, give it a star. That's how other students find it.
 | **Arting Digital** | [Inside Sales Executive](https://stuket.in/jobs/inside-sales-executive-arting-digital-private-limited-ctie4lke?utm_source=github) | Bengaluru, Mumbai | today |
 | **Sid's Farm** | [Promoter](https://stuket.in/jobs/promoter-sid-s-farm-fcxskrvi?utm_source=github) | Hyderabad | 1 d |
 | **Rareminds** | [BDE – Franchise Sales](https://stuket.in/jobs/bde-franchise-sales-rareminds-6qhx5yks?utm_source=github) | Bengaluru | 7 d |
-| **Comprinno Technologies Pvt** | [Management Trainee – Tech Sales](https://stuket.in/jobs/management-trainee-tech-sales-comprinno-technologies-pvt-ltd-nixloyqk?utm_source=github) | Bengaluru | 8 d |
 | **Infollion Research Services** | [Digital Marketing Specialist](https://stuket.in/jobs/digital-marketing-specialist-infollion-research-services-ltd-w4djathh?utm_source=github) | Gurugram | 13 d |
 | **Amura Marketing Technologies** | [Trainee - Paid Media](https://stuket.in/jobs/trainee-paid-media-amura-marketing-technologies-za2ts7qq?utm_source=github) | Pune | 13 d |
 | **PadCare** | [Corporate Sales Executive — Pan India](https://stuket.in/jobs/corporate-sales-executive-pan-india-padcare-yh6fmxjl?utm_source=github) | see ad | 14 d |
@@ -323,7 +301,6 @@ If the list helps you, give it a star. That's how other students find it.
 | **Arting Digital** | [Digital Marketing Specialist](https://stuket.in/jobs/digital-marketing-specialist-arting-digital-private-limited-jlqooul4?utm_source=github) | Kochi | 23 d |
 | **Sid's Farm** | [Sales Trainee](https://stuket.in/jobs/sales-trainee-sid-s-farm-h4ullxzu?utm_source=github) | Mumbai, Pune | 25 d |
 | **PetroBot Technologies** | [Business Development Executive (BDE)- Robotics/ Oil & Gas](https://stuket.in/jobs/business-development-executive-bde-robotics-oil-gas-petrobot-technologies-p4g3e6gr?utm_source=github) | Jaipur | 26 d |
-| **Comprinno Technologies Pvt** | [Management Trainee – Sales Development Representative](https://stuket.in/jobs/management-trainee-sales-development-representative-comprinno-technologies-pvt-ltd-6vhdgoej?utm_source=github) | Pune | 28 d |
 | **Arting Digital** | [Delegate Acquisition & Management Executive](https://stuket.in/jobs/delegate-acquisition-management-executive-arting-digital-private-limited-6jld5qao?utm_source=github) | Mumbai | 30 d |
 | **QUADRANTECH** | [Business Development Associate - Inside Sales](https://stuket.in/jobs/business-development-associate-inside-sales-quadrantech-p6l4urql?utm_source=github) | Hyderabad | 34 d |
 | **Piramal Pharma** | [Apprentice GBSS Sales Order Managements](https://stuket.in/jobs/apprentice-gbss-sales-order-managements-piramal-pharma-ltd-t6r4prta?utm_source=github) | Mumbai | 34 d |
@@ -415,8 +392,6 @@ If the list helps you, give it a star. That's how other students find it.
 | **Accenture in India** | [Customer Contact Comms New Associate](https://stuket.in/jobs/customer-contact-comms-new-associate-accenture-in-india-gyvtq2jk?utm_source=github) | Mumbai | 13 d |
 | **THANAL** | [Dialysis Technician](https://stuket.in/jobs/dialysis-technician-thanal-35tsplwh?utm_source=github) | Badagara, Bengaluru | 14 d |
 | **Veradigm®** | [Associate Technical Support Consultant](https://stuket.in/jobs/associate-technical-support-consultant-veradigm-r-mda2txyf?utm_source=github) | Pune | 15 d |
-| **Courtyard by Marriott** | [Trainee Executive - Housekeeping](https://stuket.in/jobs/trainee-executive-housekeeping-courtyard-by-marriott-vq5mnj3v?utm_source=github) | Kochi | 15 d |
-| **Courtyard by Marriott** | [F&B Trainee Executive](https://stuket.in/jobs/f-b-trainee-executive-courtyard-by-marriott-6nuptwko?utm_source=github) | Mumbai | 15 d |
 | **Fairmont** | [GSA - Food and Beverage](https://stuket.in/jobs/gsa-food-and-beverage-fairmont-xpaxodl7?utm_source=github) | Gurugram | 16 d |
 | **Cadila Pharmaceuticals** | [Apprentice](https://stuket.in/jobs/apprentice-cadila-pharmaceuticals-csl3cdyq?utm_source=github) | Dholka, Jammu | 18 d |
 | **Accenture in India** | [Health Clinical Services New Associate](https://stuket.in/jobs/health-clinical-services-new-associate-accenture-in-india-7ij57wdy?utm_source=github) | Bengaluru | 20 d |
@@ -427,23 +402,42 @@ If the list helps you, give it a star. That's how other students find it.
 | **ADP** | [RS - Critical Operations - Production Support 173015](https://stuket.in/jobs/rs-critical-operations-production-support-173015-adp-cmof76vi?utm_source=github) | Pune | 22 d |
 | **Fairmont** | [Guest Service Associate - Housekeeping](https://stuket.in/jobs/guest-service-associate-housekeeping-fairmont-3tlvd2tx?utm_source=github) | Chennai | 23 d |
 | **Anubhuti Samiti** | [English Teacher](https://stuket.in/jobs/english-teacher-anubhuti-samiti-rvt4wd6g?utm_source=github) | Jalālābād | 23 d |
-| **Courtyard by Marriott** | [Bar - Trainee Executive](https://stuket.in/jobs/bar-trainee-executive-courtyard-by-marriott-shujnn4o?utm_source=github) | Mumbai | 25 d |
 | **Pearson** | [Apprentice, Portfolio Management](https://stuket.in/jobs/apprentice-portfolio-management-pearson-bg4im7jc?utm_source=github) | Bengaluru | 26 d |
 | **Light & Wonder** | [CW-Game Delivery Trainee](https://stuket.in/jobs/cw-game-delivery-trainee-light-wonder-rba5gitd?utm_source=github) | Bengaluru | 26 d |
 | **Conneqt** | [Apprentice Customer Care](https://stuket.in/jobs/apprentice-customer-care-conneqt-apvalccf?utm_source=github) | Indore, Hyderabad, Mumbai | 26 d |
 | **AGA KHAN RURAL SUPPORT PROGRAMME (INDI** | [Development Trainee](https://stuket.in/jobs/development-trainee-aga-khan-rural-support-programme-india-vjzttn22?utm_source=github) | Ahwa | 26 d |
-| **Sioniq** | [Associate Product Support Engineer (Fresher)](https://stuket.in/jobs/associate-product-support-engineer-fresher-sioniq-ovp27gni?utm_source=github) | Kochi | 27 d |
 | **Courtyard by Marriott** | [Apprentice-Engineering](https://stuket.in/jobs/apprentice-engineering-courtyard-by-marriott-gqfwezdx?utm_source=github) | Bhopal | 30 d |
 | **Courtyard by Marriott** | [Apprentice-F&b Service](https://stuket.in/jobs/apprentice-f-b-service-courtyard-by-marriott-v7zbh4wq?utm_source=github) | Bhopal | 30 d |
 | **Rentokil Initial** | [Customer Experience Executive - Central Delhi](https://stuket.in/jobs/customer-experience-executive-central-delhi-rentokil-initial-avebonz6?utm_source=github) | Delhi, Tirumalagiri | 32 d |
 | **Fairmont** | [GSA- F&B Service](https://stuket.in/jobs/gsa-f-b-service-fairmont-726wjrqz?utm_source=github) | Chennai | 32 d |
-| **Thales** | [Product Support Specialist, Philippines](https://stuket.in/jobs/product-support-specialist-philippines-thales-e6g6e36m?utm_source=github) | Makati City | 34 d |
 | **Dozee** | [Associate- Customer Success](https://stuket.in/jobs/associate-customer-success-dozee-kkul6pn4?utm_source=github) | Mumbai | 34 d |
 | **Accenture in India** | [IT Customer Service New Associate](https://stuket.in/jobs/it-customer-service-new-associate-accenture-in-india-7imx7iz2?utm_source=github) | Hyderabad | 40 d |
 | **Coface** | [International Customer Support Specialist in BI BO](https://stuket.in/jobs/international-customer-support-specialist-in-bi-bo-coface-n5byed6r?utm_source=github) | Bengaluru | 41 d |
 | **21K School** | [Telecaller - Admissions Support](https://stuket.in/jobs/telecaller-admissions-support-21k-school-pnn5rd7f?utm_source=github) | Bengaluru | 42 d |
 | **Piramal Pharma** | [Apprentice - Admin Support (Legal)](https://stuket.in/jobs/apprentice-admin-support-legal-piramal-pharma-ltd-u7pvoakg?utm_source=github) | see ad | 43 d |
 | **Accenture in India** | [Customer Contact Comms New Associate - Messaging](https://stuket.in/jobs/customer-contact-comms-new-associate-messaging-accenture-in-india-vh4eo67t?utm_source=github) | Bengaluru | 43 d |
+
+[Back to top](#india-internships-and-fresher-jobs-2027)
+
+## For freshers with a master's degree
+
+These ads take 0 years only with a master's degree or a PhD. With a bachelor's degree they ask for about two years.
+
+| Company | Role | Place | Posted |
+|---|---|---|---|
+| **KLA** | [Engineer, Software & Systems](https://stuket.in/jobs/engineer-software-systems-kla-bm6u3xzg?utm_source=github) | Chennai | 2 d |
+| **KLA** | [AI/ML Engineer 3](https://stuket.in/jobs/ai-ml-engineer-3-kla-2544ky27?utm_source=github) | Chennai | 7 d |
+| **KLA** | [Software Engineer (Object Oriented / Java, C++, C# / System Integration)](https://stuket.in/jobs/software-engineer-object-oriented-java-c-c-system-integration-kla-mqtyniaj?utm_source=github) | Chennai | 16 d |
+| **KLA** | [Engineer, Product Applications](https://stuket.in/jobs/engineer-product-applications-kla-hvvbiwph?utm_source=github) | Chennai | 16 d |
+| **KLA** | [Precision Instrumentation Software Engineer](https://stuket.in/jobs/precision-instrumentation-software-engineer-kla-ur3hwxiv?utm_source=github) | Chennai | 20 d |
+| **Cisco** | [Cloud Engineer](https://stuket.in/jobs/cloud-engineer-cisco-h6dwgmud?utm_source=github) | Bengaluru | 20 d |
+| **KLA** | [Associate Specialist, Software Technology Program](https://stuket.in/jobs/associate-specialist-software-technology-program-kla-e7ra67ie?utm_source=github) | Chennai | 26 d |
+| **KLA** | [Eng, Artificial Intelligence](https://stuket.in/jobs/eng-artificial-intelligence-kla-yg6b2xzk?utm_source=github) | Chennai | 27 d |
+| **KLA** | [Engr, Regional Dev Apps 2](https://stuket.in/jobs/engr-regional-dev-apps-2-kla-o5cvir2d?utm_source=github) | Chennai | 33 d |
+| **KLA** | [Software Quality Engineer](https://stuket.in/jobs/software-quality-engineer-kla-6das7lki?utm_source=github) | Chennai | 33 d |
+| **KLA** | [Software Engineer](https://stuket.in/jobs/software-engineer-kla-zr5enhei?utm_source=github) | Chennai | 35 d |
+| **KLA** | [Software Engineer, Precision Instrumentation](https://stuket.in/jobs/software-engineer-precision-instrumentation-kla-kmpf5kab?utm_source=github) | Chennai | 35 d |
+| **KLA** | [Engr, Software](https://stuket.in/jobs/engr-software-kla-bh6du4ca?utm_source=github) | Chennai | 44 d |
 
 [Back to top](#india-internships-and-fresher-jobs-2027)
 
