@@ -2,7 +2,7 @@
 
 **434 jobs for freshers and 123 internships at 229 companies, open now. Every one comes from the company's own career page. Updated every day.**
 
-Last update: 31 December 2026, 8:47 pm (IST) · American Express, Razorpay, Johnson Controls, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe and more
+Last update: 31 December 2026, 9:09 pm (IST) · American Express, Razorpay, Johnson Controls, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe and more
 
 [Internships](#internships) (123) · [Software](#software) (12) · [Data and AI](#data-and-ai) (14) · [Testing and QA](#testing-and-qa) (3) · [IT support, cloud, network, security](#it-support-cloud-network-security) (21) · [Core engineering](#core-engineering) (45) · [Design and product](#design-and-product) (20) · [Finance and accounts](#finance-and-accounts) (54) · [Marketing and sales](#marketing-and-sales) (45) · [HR, operations, administration](#hr-operations-administration) (100) · [Support, hotels, health and more](#support-hotels-health-and-more) (120)
 
@@ -29,7 +29,7 @@ The last dates come from the companies' own career pages, in Indian time.
 | **American Express** | [Apprentice, merchant and banking service](https://stuket.in/jobs/apprentice-american-express-eb34ptqu?utm_source=github) | Gurugram | 2 January, end of the day |
 | **American Express** | [Apprentice, corporate card service by phone](https://stuket.in/jobs/apprentice-american-express-qkpi7k6u?utm_source=github) | Gurugram | 3 January, end of the day |
 
-American Express, all five: a finished bachelor's degree (the ads name no subject), not more than 5 years between your highest degree and the joining date, and no government apprenticeship before. The ads don't name the pay. [Save this search](https://stuket.in/jobs?q=apprentice&company_slug=american-express&utm_source=github&utm_medium=list&utm_campaign=amex) on Stuket and the next ones come by mail.
+American Express, all five: a finished bachelor's degree (the ads name no subject), not more than 5 years between your highest degree and the joining date, and no government apprenticeship before. The ads don't name the pay. New ones come every few days: [all of them on one page](https://stuket.in/jobs?q=apprentice&company_slug=american-express&utm_source=github&utm_medium=list&utm_campaign=amex).
 
 ## Internships
 
