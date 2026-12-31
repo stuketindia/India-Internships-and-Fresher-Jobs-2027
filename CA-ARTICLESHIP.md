@@ -2,7 +2,7 @@
 
 **201 openings for CA, CMA and CS students, by city, with the stipend where the ad names it. Updated every day.**
 
-Last update: 31 December 2026, 6:41 pm (IST) · [Fresher jobs and internships](README.md) · [Jobs that name your batch](BY-BATCH.md)
+Last update: 31 December 2026, 8:28 pm (IST) · [Fresher jobs and internships](README.md) · [Jobs that name your batch](BY-BATCH.md)
 
 [Industrial training and CA internships in companies](#industrial-training-and-ca-internships-in-companies) (44) · [Delhi NCR](#delhi-ncr) (29) · [Mumbai and Thane](#mumbai-and-thane) (16) · [Bengaluru](#bengaluru) (16) · [Hyderabad](#hyderabad) (4) · [Pune](#pune) (8) · [Gujarat](#gujarat) (16) · [Kolkata and West Bengal](#kolkata-and-west-bengal) (6) · [Chennai and Tamil Nadu](#chennai-and-tamil-nadu) (3) · [Rajasthan](#rajasthan) (2) · [Kerala](#kerala) (3) · [Uttar Pradesh](#uttar-pradesh) (2) · [Madhya Pradesh](#madhya-pradesh) (1) · [Rest of Maharashtra](#rest-of-maharashtra) (10) · [Other places](#other-places) (11) · [CMA and CS training](#cma-and-cs-training) (30)
 

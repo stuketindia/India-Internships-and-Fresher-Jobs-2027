@@ -2,7 +2,7 @@
 
 **226 open jobs and internships in India whose ad names a year of passing out: [2027 batch](#2027-batch) (38) · [2026 batch](#2026-batch) (187) · [2025 batch](#2025-batch) (164) · [2024 batch](#2024-batch) (115)**
 
-Last update: 31 December 2026, 7:44 pm (IST) · [Back to the internships and fresher jobs](README.md) · [Walk-in interviews](WALK-INS.md)
+Last update: 31 December 2026, 8:28 pm (IST) · [Back to the internships and fresher jobs](README.md) · [Walk-in interviews](WALK-INS.md)
 
 - **Which ones are for you?** [Drop your CV](https://stuket.in/onboarding?utm_source=github&utm_medium=list&utm_campaign=matches_batch) and see the open jobs that fit it, with a percentage for each. 30 seconds, free, no form.
 - A program reads the ads of company career pages and job sites and keeps those that say "2026 batch", "2025 pass out" or similar. Read the ad before you apply: many also want a certain degree, marks or a city.

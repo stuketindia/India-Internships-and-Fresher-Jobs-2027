@@ -1,12 +1,12 @@
 # India: internships and fresher jobs 2027
 
-**435 jobs for freshers and 122 internships at 228 companies, open now. Every one comes from the company's own career page. Updated every day.**
+**434 jobs for freshers and 123 internships at 229 companies, open now. Every one comes from the company's own career page. Updated every day.**
 
-Last update: 31 December 2026, 6:41 pm (IST) · American Express, Razorpay, Johnson Controls, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe and more
+Last update: 31 December 2026, 8:28 pm (IST) · American Express, Razorpay, Johnson Controls, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe and more
 
-[Internships](#internships) (122) · [Software](#software) (13) · [Data and AI](#data-and-ai) (14) · [Testing and QA](#testing-and-qa) (3) · [IT support, cloud, network, security](#it-support-cloud-network-security) (21) · [Core engineering](#core-engineering) (45) · [Design and product](#design-and-product) (20) · [Finance and accounts](#finance-and-accounts) (54) · [Marketing and sales](#marketing-and-sales) (45) · [HR, operations, administration](#hr-operations-administration) (100) · [Support, hotels, health and more](#support-hotels-health-and-more) (120)
+[Internships](#internships) (123) · [Software](#software) (12) · [Data and AI](#data-and-ai) (14) · [Testing and QA](#testing-and-qa) (3) · [IT support, cloud, network, security](#it-support-cloud-network-security) (21) · [Core engineering](#core-engineering) (45) · [Design and product](#design-and-product) (20) · [Finance and accounts](#finance-and-accounts) (54) · [Marketing and sales](#marketing-and-sales) (45) · [HR, operations, administration](#hr-operations-administration) (100) · [Support, hotels, health and more](#support-hotels-health-and-more) (120)
 
-**More pages:** [Jobs that name your batch: 2027, 2026, 2025](BY-BATCH.md) · [CA articleship and industrial training, by city](CA-ARTICLESHIP.md) · [Walk-in interviews this week](WALK-INS.md), with date, time and address · [13 more for freshers with a master's degree](#for-freshers-with-a-masters-degree) · [696 jobs that ask for one year](ONE-YEAR.md)
+**More pages:** [Jobs that name your batch: 2027, 2026, 2025](BY-BATCH.md) · [CA articleship and industrial training, by city](CA-ARTICLESHIP.md) · [Walk-in interviews this week](WALK-INS.md), with date, time and address · [13 more for freshers with a master's degree](#for-freshers-with-a-masters-degree) · [695 jobs that ask for one year](ONE-YEAR.md)
 
 - **Which ones are for you?** [Drop your CV](https://stuket.in/onboarding?utm_source=github&utm_medium=list&utm_campaign=matches) and see the open jobs that fit it, with a percentage for each. 30 seconds, free, no form.
 - No account needed. A link opens the full ad on [Stuket](https://stuket.in?utm_source=github); "Apply" there leads to the company's own page.
@@ -14,6 +14,20 @@ Last update: 31 December 2026, 6:41 pm (IST) · American Express, Razorpay, John
 - Never pay anybody for a job or an interview.
 
 If the list helps you, give it a star. That's how other students find it.
+
+## Closing this week
+
+The last dates come from the companies' own career pages, in Indian time.
+
+| Company | Role | Place | Closes |
+|---|---|---|---|
+| **American Express** | [Apprentice, financial crime and KYC checks](https://stuket.in/jobs/apprentice-american-express-md5n3pio?utm_source=github) | Gurugram | 31 December, end of the day |
+| **American Express** | [Apprentice, customer care by chat or phone, night shift](https://stuket.in/jobs/apprentice-american-express-f4mw26l5?utm_source=github) | Gurugram | 1 January, 11:30 am |
+| **American Express** | [Apprentice, quality checks on new merchants](https://stuket.in/jobs/apprentice-american-express-qsirqq66?utm_source=github) | Gurugram | 1 January, end of the day |
+| **American Express** | [Apprentice, merchant and banking service](https://stuket.in/jobs/apprentice-american-express-eb34ptqu?utm_source=github) | Gurugram | 2 January, end of the day |
+| **American Express** | [Apprentice, corporate card service by phone](https://stuket.in/jobs/apprentice-american-express-qkpi7k6u?utm_source=github) | Gurugram | 3 January, end of the day |
+
+American Express, all five: a finished bachelor's degree (the ads name no subject), not more than 5 years between your highest degree and the joining date, and no government apprenticeship before. The ads don't name the pay. [Save this search](https://stuket.in/jobs?q=apprentice&company_slug=american-express&utm_source=github&utm_medium=list&utm_campaign=amex) on Stuket and the next ones come by mail.
 
 ## Internships
 
@@ -23,7 +37,9 @@ If the list helps you, give it a star. That's how other students find it.
 | **StayVista** | [Intern - Food & Beverage](https://stuket.in/jobs/intern-food-beverage-stayvista-5f7hme5c?utm_source=github) | Mumbai | today |
 | **StayVista** | [Intern - Operations](https://stuket.in/jobs/intern-operations-stayvista-rfp5ccow?utm_source=github) | Mumbai | today |
 | **StayVista** | [Intern - Operations & Strategy](https://stuket.in/jobs/intern-operations-strategy-stayvista-gjk6yqep?utm_source=github) | Mumbai | today |
+| **Philips** | [Intern - Software developer](https://stuket.in/jobs/intern-software-developer-philips-acf46mbh?utm_source=github) | Chennai | today |
 | **Emerson** | [Intern](https://stuket.in/jobs/intern-emerson-sf3nkmkp?utm_source=github) | Pune | today |
+| **Apna** | [Content Writer Intern](https://stuket.in/jobs/content-writer-intern-apna-xe7d6a6h?utm_source=github) | Bengaluru | today |
 | **The Cigna Group** | [User Experience Design -Co-Op/Intern (Non-US Only)- HIH](https://stuket.in/jobs/user-experience-design-co-op-intern-non-us-only-hih-the-cigna-group-skrquh7f?utm_source=github) | Hyderabad | 1 d |
 | **Raptee-energy** | [Integration & Testing - Intern](https://stuket.in/jobs/integration-testing-intern-raptee-energy-djaonf7f?utm_source=github) | Chennai | 1 d |
 | **Quantum Strides LLC** | [AI Chatbot Developer Intern](https://stuket.in/jobs/ai-chatbot-developer-intern-quantum-strides-llc-jwpiw4ir?utm_source=github) | Chennai | 1 d |
@@ -43,7 +59,6 @@ If the list helps you, give it a star. That's how other students find it.
 | **Frigate Engineering Services** | [Pre-Sales Engineering Intern](https://stuket.in/jobs/pre-sales-engineering-intern-frigate-engineering-services-7gqexc5n?utm_source=github) | Koothappar | 2 d |
 | **Frigate Engineering Services** | [Technology & Artificial Intelligence Intern](https://stuket.in/jobs/technology-artificial-intelligence-intern-frigate-engineering-services-jcp4ebwc?utm_source=github) | Koothappar | 2 d |
 | **ECONZ IT SERVICES** | [RevOps Intern](https://stuket.in/jobs/revops-intern-econz-it-services-private-limited-zfbalp7l?utm_source=github) | Bengaluru | 2 d |
-| **Cigna Healthcare** | [HIH - Co-Op/Intern (Non-US Only)](https://stuket.in/jobs/hih-co-op-intern-non-us-only-cigna-healthcare-jy3nqjd7?utm_source=github) | Hyderabad | 2 d |
 | **ixigo** | [Product Analyst - Intern](https://stuket.in/jobs/product-analyst-intern-ixigo-n2u5hbl5?utm_source=github) | Delhi, Gurugram | 3 d |
 | **Raise holding** | [Growth Intern - fuzz](https://stuket.in/jobs/growth-intern-fuzz-raise-holding-f5d3smcd?utm_source=github) | Mumbai | 3 d |
 | **Quantiphi** | [Intern - People Insights](https://stuket.in/jobs/intern-people-insights-quantiphi-3kiohvgk?utm_source=github) | Delhi, Mumbai | 3 d |
@@ -152,7 +167,6 @@ If the list helps you, give it a star. That's how other students find it.
 | **Rezolv AI** | [SDE 1 - Platform (GoLang)](https://stuket.in/jobs/sde-1-platform-golang-rezolv-ai-kmo6v3i3?utm_source=github) | Mumbai | 6 d |
 | **Rezolv AI** | [SDE 1 - VoiceAI (Python)](https://stuket.in/jobs/sde-1-voiceai-python-rezolv-ai-hw4mff6j?utm_source=github) | Mumbai | 6 d |
 | **MKS** | [Associate Analyst - SAP ABAP](https://stuket.in/jobs/associate-analyst-sap-abap-mks-inc-pbshq4xk?utm_source=github) | Gurugram | 9 d |
-| **KPMG India** | [Analyst - A1 - GTS](https://stuket.in/jobs/analyst-a1-gts-kpmg-india-tdjbopte?utm_source=github) | Hyderabad | 9 d |
 | **Fronius India** | [Trainee System Engineer](https://stuket.in/jobs/trainee-system-engineer-fronius-india-re5w4cai?utm_source=github) | Hyderabad, Secunderabad | 10 d |
 | **Academian** | [Trainee DevOps Engineer](https://stuket.in/jobs/trainee-devops-engineer-academian-cgtxph2s?utm_source=github) | Pune | 14 d |
 | **10decoders** | [Full Stack Developer (Fresher)](https://stuket.in/jobs/full-stack-developer-fresher-10decoders-7cjf42se?utm_source=github) | Madurai | 20 d |
@@ -585,6 +599,7 @@ If the list helps you, give it a star. That's how other students find it.
 | **Courtyard by Marriott** | [Room Service Order Taker](https://stuket.in/jobs/room-service-order-taker-courtyard-by-marriott-fviplc2q?utm_source=github) | Hyderabad | 16 d |
 | **THF** | [Ward Assistant](https://stuket.in/jobs/ward-assistant-thf-szwhsmrb?utm_source=github) | Ranchi, Guwahati, Dehradun | 17 d |
 | **Fairmont** | [Guest Service Associate - Hk](https://stuket.in/jobs/guest-service-associate-hk-fairmont-6eak2ate?utm_source=github) | Hyderabad | 17 d |
+| **Fairmont** | [GSA - Food and Beverage](https://stuket.in/jobs/gsa-food-and-beverage-fairmont-xpaxodl7?utm_source=github) | Gurugram | 17 d |
 | **Courtyard by Marriott** | [Front Office Associate](https://stuket.in/jobs/front-office-associate-courtyard-by-marriott-2wcpd7n2?utm_source=github) | Kochi, Ahmedabad, Amravati | 17 d |
 | **Courtyard by Marriott** | [Kitchen Store Attendant](https://stuket.in/jobs/kitchen-store-attendant-courtyard-by-marriott-zxdzd2zu?utm_source=github) | Bengaluru | 17 d |
 | **Courtyard by Marriott** | [GYM Instructor](https://stuket.in/jobs/gym-instructor-courtyard-by-marriott-efzpbx5t?utm_source=github) | Jaipur | 17 d |
@@ -645,7 +660,6 @@ If the list helps you, give it a star. That's how other students find it.
 | **Piramal Pharma** | [Apprentice - Admin Support (Legal)](https://stuket.in/jobs/apprentice-admin-support-legal-piramal-pharma-ltd-u7pvoakg?utm_source=github) | see ad | 44 d |
 | **Fairmont** | [General Maintenance Technician - Chemical Engineer](https://stuket.in/jobs/general-maintenance-technician-chemical-engineer-fairmont-dtjuzscx?utm_source=github) | Udaipur | 44 d |
 | **Accenture in India** | [Customer Contact Comms New Associate - Messaging](https://stuket.in/jobs/customer-contact-comms-new-associate-messaging-accenture-in-india-vh4eo67t?utm_source=github) | Bengaluru | 44 d |
-| **Fairmont** | [GSA - Food and Beverage](https://stuket.in/jobs/gsa-food-and-beverage-fairmont-ze5r37sf?utm_source=github) | Gurugram | 45 d |
 
 [Back to top](#india-internships-and-fresher-jobs-2027)
 
@@ -680,6 +694,6 @@ These ads take 0 years only with a master's degree or a PhD. With a bachelor's d
 
 ## Who makes this
 
-[Stuket](https://stuket.in?utm_source=github) is a search engine for jobs and internships in India, a small startup run by a student. Our crawler reads the career pages of companies; this list takes the openings of the last 45 days for people without work experience. Today it went through 28,196 open ads. The same role in several cities is one line. Titles with senior, lead or manager are left out, and so are placement agencies. Closed jobs disappear with the next update.
+[Stuket](https://stuket.in?utm_source=github) is a search engine for jobs and internships in India, a small startup run by a student. Our crawler reads the career pages of companies; this list takes the openings of the last 45 days for people without work experience. Today it went through 27,689 open ads. The same role in several cities is one line. Titles with senior, lead or manager are left out, and so are placement agencies. Closed jobs disappear with the next update.
 
 You may copy the list. A link back here is enough.

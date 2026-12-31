@@ -1,10 +1,10 @@
 # India: jobs that ask for one year of experience
 
-**696 open jobs from companies' own career pages, where the ad asks for about one year ("1+ years", "1 to 3 years"). Updated every day.**
+**695 open jobs from companies' own career pages, where the ad asks for about one year ("1+ years", "1 to 3 years"). Updated every day.**
 
-Last update: 31 December 2026, 6:41 pm (IST) · [Back to the list for freshers and students](README.md)
+Last update: 31 December 2026, 8:28 pm (IST) · [Back to the list for freshers and students](README.md)
 
-[Software](#software) (48) · [Data and AI](#data-and-ai) (35) · [Testing and QA](#testing-and-qa) (10) · [IT support, cloud, network, security](#it-support-cloud-network-security) (37) · [Core engineering](#core-engineering) (44) · [Design and product](#design-and-product) (26) · [Finance and accounts](#finance-and-accounts) (102) · [Marketing and sales](#marketing-and-sales) (77) · [HR, operations, administration](#hr-operations-administration) (96) · [Support, hotels, health and more](#support-hotels-health-and-more) (221)
+[Software](#software) (48) · [Data and AI](#data-and-ai) (35) · [Testing and QA](#testing-and-qa) (10) · [IT support, cloud, network, security](#it-support-cloud-network-security) (37) · [Core engineering](#core-engineering) (44) · [Design and product](#design-and-product) (26) · [Finance and accounts](#finance-and-accounts) (103) · [Marketing and sales](#marketing-and-sales) (77) · [HR, operations, administration](#hr-operations-administration) (95) · [Support, hotels, health and more](#support-hotels-health-and-more) (220)
 
 ## Software
 
@@ -87,7 +87,7 @@ Last update: 31 December 2026, 6:41 pm (IST) · [Back to the list for freshers a
 | **Accenture in India** | [Data Eng, Mgmt & Governance Associate](https://stuket.in/jobs/data-eng-mgmt-governance-associate-accenture-in-india-rba4papf?utm_source=github) | Bengaluru | 24 d |
 | **Guidehouse** | [Data Analyst](https://stuket.in/jobs/data-analyst-guidehouse-zomp64gn?utm_source=github) | Chennai | 27 d |
 | **Arcadis** | [Consultant - Data Management](https://stuket.in/jobs/consultant-data-management-arcadis-bdeniidh?utm_source=github) | Bengaluru, Mumbai | 27 d |
-| **Concentrix** | [Real Time Analyst](https://stuket.in/jobs/real-time-analyst-concentrix-bojgeqxv?utm_source=github) | see ad | 29 d |
+| **Concentrix** | [Real Time Analyst](https://stuket.in/jobs/real-time-analyst-concentrix-bojgeqxv?utm_source=github) | Gurugram | 29 d |
 | **Accenture in India** | [Clinical Data Svs Associate](https://stuket.in/jobs/clinical-data-svs-associate-accenture-in-india-q2nv4exo?utm_source=github) | Bengaluru | 31 d |
 | **WEQ Technologies** | [Python Developer (AI/ML) - Surat](https://stuket.in/jobs/python-developer-ai-ml-surat-weq-technologies-iecrdkpz?utm_source=github) | Surat | 35 d |
 | **Veralto** | [Data Migration Specialist](https://stuket.in/jobs/data-migration-specialist-veralto-lom2ocbn?utm_source=github) | Bengaluru | 37 d |
@@ -209,8 +209,9 @@ Last update: 31 December 2026, 6:41 pm (IST) · [Back to the list for freshers a
 
 | Company | Role | Place | Posted |
 |---|---|---|---|
+| **Bosswallah Technologies** | [Anchor - Malayalam](https://stuket.in/jobs/anchor-malayalam-bosswallah-technologies-private-limited-z4ajaurw?utm_source=github) | Bengaluru | today |
 | **Speed Engineering Solutions** | [J_1387 - Creo Illustrator Engineer](https://stuket.in/jobs/j-1387-creo-illustrator-engineer-speed-engineering-solutions-giziqyxg?utm_source=github) | Pune | 7 d |
-| **Emerson** | [Strategic Planner](https://stuket.in/jobs/strategic-planner-emerson-ttp26bta?utm_source=github) | Mumbai, Pune | 9 d |
+| **Emerson** | [Strategic Planner](https://stuket.in/jobs/strategic-planner-emerson-ttp26bta?utm_source=github) | Mumbai | 9 d |
 | **Marsh** | [Research Associate - Competitive Intelligence](https://stuket.in/jobs/research-associate-competitive-intelligence-marsh-kr4nfuhz?utm_source=github) | Gurugram | 10 d |
 | **American Express** | [Associate-Digital Product Management](https://stuket.in/jobs/associate-digital-product-management-american-express-qfyn6zgx?utm_source=github) | Gurugram | 10 d |
 | **Weekday** | [Interior Designer](https://stuket.in/jobs/interior-designer-weekday-47s5im3l?utm_source=github) | Ranchi | 13 d |
@@ -234,12 +235,12 @@ Last update: 31 December 2026, 6:41 pm (IST) · [Back to the list for freshers a
 | **Nagarro** | [Analyst](https://stuket.in/jobs/analyst-nagarro-d3w2ulzg?utm_source=github) | Gurugram | 35 d |
 | **PwC Acceleration Center India** | [Associate - Deals - Private Equity Value Creation (PEVC)](https://stuket.in/jobs/associate-deals-private-equity-value-creation-pevc-pwc-acceleration-center-india-2fv2ddbj?utm_source=github) | Bengaluru | 43 d |
 | **Keywords Studios** | [Audio Description Script Writer - Hindi](https://stuket.in/jobs/audio-description-script-writer-hindi-keywords-studios-ypfrldy4?utm_source=github) | Bengaluru, Delhi, Hyderabad | 44 d |
-| **iCreative Technologies & Aktiv Softwar** | [Jr Graphic Designer](https://stuket.in/jobs/jr-graphic-designer-icreative-technologies-aktiv-software-luzr2z2w?utm_source=github) | Ahmedabad | 45 d |
 
 ## Finance and accounts
 
 | Company | Role | Place | Posted |
 |---|---|---|---|
+| **MUFG** | [Research Analyst, Investor Relations](https://stuket.in/jobs/research-analyst-investor-relations-mufg-wqcme3g2?utm_source=github) | see ad | today |
 | **MUFG** | [Associate, Operations](https://stuket.in/jobs/associate-operations-mufg-wvebjvcp?utm_source=github) | see ad | 1 d |
 | **KPMG India** | [Analyst-KDNI](https://stuket.in/jobs/analyst-kdni-kpmg-india-ya4ixppa?utm_source=github) | Bengaluru | 1 d |
 | **Fairmont** | [Finance Executive @ ibis Navi Mumbai](https://stuket.in/jobs/finance-executive-ibis-navi-mumbai-fairmont-r2h2eklm?utm_source=github) | Navi Mumbai | 1 d |
@@ -441,7 +442,6 @@ Last update: 31 December 2026, 6:41 pm (IST) · [Back to the list for freshers a
 | **BrowserStack** | [TA Consultant](https://stuket.in/jobs/ta-consultant-browserstack-7jci2xru?utm_source=github) | Mumbai | 3 d |
 | **Bolt.Earth** | [Associate - Purchase](https://stuket.in/jobs/associate-purchase-bolt-earth-5mpcnk4i?utm_source=github) | Bengaluru | 3 d |
 | **ASSA ABLOY Group** | [Talent Acquisition Specialist](https://stuket.in/jobs/talent-acquisition-specialist-assa-abloy-group-isnqtlur?utm_source=github) | Pune | 5 d |
-| **Courtyard by Marriott** | [Purchaser](https://stuket.in/jobs/purchaser-courtyard-by-marriott-a47wje53?utm_source=github) | see ad | 6 d |
 | **Dow** | [Campus 2027 - Supply Chain Rotational Program](https://stuket.in/jobs/campus-2027-supply-chain-rotational-program-dow-ojgtnvam?utm_source=github) | Mumbai | 8 d |
 | **Dow** | [Integrated Supply Chain (ISC) Improvement Specialist](https://stuket.in/jobs/integrated-supply-chain-isc-improvement-specialist-dow-or4inyhn?utm_source=github) | Navi Mumbai | 8 d |
 | **Accenture in India** | [Total Rewards Associate](https://stuket.in/jobs/total-rewards-associate-accenture-in-india-n5vgmbjc?utm_source=github) | Mumbai, Bengaluru | 8 d |
@@ -587,7 +587,6 @@ Last update: 31 December 2026, 6:41 pm (IST) · [Back to the list for freshers a
 | **Guidehouse** | [Coder - IP DRG](https://stuket.in/jobs/coder-ip-drg-guidehouse-di7id7l4?utm_source=github) | Hyderabad | 9 d |
 | **Fairmont** | [Commi - Indian @ibis Thane](https://stuket.in/jobs/commi-indian-ibis-thane-fairmont-ihzo7eiu?utm_source=github) | Mumbai | 9 d |
 | **Eptura** | [Support Engineer](https://stuket.in/jobs/support-engineer-eptura-fnhr5ec5?utm_source=github) | Delhi, Gurugram | 9 d |
-| **Dow** | [Customer Service Specialist](https://stuket.in/jobs/customer-service-specialist-dow-oifs4f76?utm_source=github) | Navi Mumbai | 9 d |
 | **Courtyard by Marriott** | [South Indian Commis - I](https://stuket.in/jobs/south-indian-commis-i-courtyard-by-marriott-72rhxhih?utm_source=github) | see ad | 9 d |
 | **Courtyard by Marriott** | [Indian Commis-I](https://stuket.in/jobs/indian-commis-i-courtyard-by-marriott-2fmoy5gg?utm_source=github) | see ad | 9 d |
 | **Courtyard by Marriott** | [Wellness Executive - JW Marriott Bengaluru Prestige Golfshire Resort & Spa](https://stuket.in/jobs/wellness-executive-jw-marriott-bengaluru-prestige-golfshire-resort-spa-courtyard-by-marriott-6vohjrfh?utm_source=github) | Bengaluru | 9 d |
@@ -720,7 +719,7 @@ Last update: 31 December 2026, 6:41 pm (IST) · [Back to the list for freshers a
 | **Fairmont** | [Multi Technician](https://stuket.in/jobs/multi-technician-fairmont-xae54rhz?utm_source=github) | Jaipur, Chennai, Delhi | 31 d |
 | **Accenture in India** | [Health Admin Services Associate](https://stuket.in/jobs/health-admin-services-associate-accenture-in-india-yn6pv4dn?utm_source=github) | Bengaluru, Chennai | 31 d |
 | **Accenture in India** | [IT Customer Service Associate](https://stuket.in/jobs/it-customer-service-associate-accenture-in-india-3ztxcipl?utm_source=github) | Gurugram, Hyderabad | 31 d |
-| **Courtyard by Marriott** | [Guest Relation Executive.](https://stuket.in/jobs/guest-relation-executive-courtyard-by-marriott-45ocyktz?utm_source=github) | Mahabaleshwar | 32 d |
+| **Courtyard by Marriott** | [Guest Relation Executive.](https://stuket.in/jobs/guest-relation-executive-courtyard-by-marriott-45ocyktz?utm_source=github) | Mahabaleshwar, Raipur | 32 d |
 | **Courtyard by Marriott** | [Guest Service Associate- F & B](https://stuket.in/jobs/guest-service-associate-f-b-courtyard-by-marriott-r3oewczs?utm_source=github) | see ad | 33 d |
 | **The Cigna Group** | [Pharma Claims Representative](https://stuket.in/jobs/pharma-claims-representative-the-cigna-group-v4j2ljuy?utm_source=github) | Bengaluru | 34 d |
 | **Cigna Healthcare** | [Pharma Claims Representative](https://stuket.in/jobs/pharma-claims-representative-cigna-healthcare-ghyx7m2a?utm_source=github) | Bengaluru | 34 d |
