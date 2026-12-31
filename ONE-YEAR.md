@@ -1,10 +1,10 @@
 # India: jobs that ask for one year of experience
 
-**670 open jobs from companies' own career pages, where the ad asks for about one year ("1+ years", "1 to 3 years"). Updated every day.**
+**696 open jobs from companies' own career pages, where the ad asks for about one year ("1+ years", "1 to 3 years"). Updated every day.**
 
-Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers and students](README.md)
+Last update: 31 December 2026, 6:41 pm (IST) · [Back to the list for freshers and students](README.md)
 
-[Software](#software) (45) · [Data and AI](#data-and-ai) (33) · [Testing and QA](#testing-and-qa) (10) · [IT support, cloud, network, security](#it-support-cloud-network-security) (33) · [Core engineering](#core-engineering) (43) · [Design and product](#design-and-product) (27) · [Finance and accounts](#finance-and-accounts) (99) · [Marketing and sales](#marketing-and-sales) (73) · [HR, operations, administration](#hr-operations-administration) (92) · [Support, hotels, health and more](#support-hotels-health-and-more) (215)
+[Software](#software) (48) · [Data and AI](#data-and-ai) (35) · [Testing and QA](#testing-and-qa) (10) · [IT support, cloud, network, security](#it-support-cloud-network-security) (37) · [Core engineering](#core-engineering) (44) · [Design and product](#design-and-product) (26) · [Finance and accounts](#finance-and-accounts) (102) · [Marketing and sales](#marketing-and-sales) (77) · [HR, operations, administration](#hr-operations-administration) (96) · [Support, hotels, health and more](#support-hotels-health-and-more) (221)
 
 ## Software
 
@@ -34,10 +34,12 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Remidio** | [Full Stack Engineer](https://stuket.in/jobs/full-stack-engineer-remidio-qurqlbla?utm_source=github) | Bengaluru | 16 d |
 | **Johnson & Johnson** | [Junior SAP Datasphere Developer](https://stuket.in/jobs/junior-sap-datasphere-developer-johnson-johnson-lu32mu3h?utm_source=github) | Hyderabad, Secunderabad | 16 d |
 | **The Hackett Group** | [Associate Consultant/Consultant- OIC Developer](https://stuket.in/jobs/associate-consultant-consultant-oic-developer-the-hackett-group-z4wimssr?utm_source=github) | see ad | 20 d |
+| **PwC Acceleration Center India** | [AES Guidewire BillingCenter Developer Associate](https://stuket.in/jobs/aes-guidewire-billingcenter-developer-associate-pwc-acceleration-center-india-242zsxkg?utm_source=github) | Bengaluru | 22 d |
 | **PhonePe** | [Site Reliability Engineer - AWS (1 to 4 Years) - Bangalore](https://stuket.in/jobs/site-reliability-engineer-aws-1-to-4-years-bangalore-phonepe-rolf3n4x?utm_source=github) | Bengaluru | 23 d |
 | **PhonePe** | [Site Reliability Engineer - Big Data (1 to 3 Years)](https://stuket.in/jobs/site-reliability-engineer-big-data-1-to-3-years-phonepe-opotjreo?utm_source=github) | Bengaluru | 23 d |
 | **HUDLE** | [Mobile App Developer SDE- I](https://stuket.in/jobs/mobile-app-developer-sde-i-hudle-jsjhcccx?utm_source=github) | Delhi | 23 d |
 | **Accenture in India** | [Web Developer Associate](https://stuket.in/jobs/web-developer-associate-accenture-in-india-wpntqfut?utm_source=github) | Mumbai | 23 d |
+| **Moody's** | [Associate Systems Engineer](https://stuket.in/jobs/associate-systems-engineer-moody-s-4lwmeor7?utm_source=github) | Bengaluru | 24 d |
 | **Logitech** | [Firmware Engineer](https://stuket.in/jobs/firmware-engineer-logitech-ee2o6c3v?utm_source=github) | Chennai | 24 d |
 | **PhonePe** | [Software Engineer - iOS](https://stuket.in/jobs/software-engineer-ios-phonepe-za7snivk?utm_source=github) | Bengaluru | 28 d |
 | **BIG OH TECH** | [Associate Full Stack Developer (Node with Angular or React)](https://stuket.in/jobs/associate-full-stack-developer-node-with-angular-or-react-big-oh-tech-naggr4f6?utm_source=github) | Noida | 28 d |
@@ -54,12 +56,14 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Parexel** | [Software Engineer](https://stuket.in/jobs/software-engineer-parexel-eo2sxhsy?utm_source=github) | Hyderabad, Noida, Secunderabad | 38 d |
 | **PriceLabs** | [Infrastructure Engineer (Linux / SRE) (Remote)](https://stuket.in/jobs/infrastructure-engineer-linux-sre-remote-pricelabs-pli52avd?utm_source=github) | see ad | 41 d |
 | **Quantiphi** | [Integration Specialist - Workday](https://stuket.in/jobs/integration-specialist-workday-quantiphi-5yzq6oe3?utm_source=github) | Mumbai | 42 d |
-| **Universal Electronics** | [Cloud Software Engineer](https://stuket.in/jobs/cloud-software-engineer-universal-electronics-inc-a6ibx7fg?utm_source=github) | Bengaluru | 45 d |
+| **MUFG** | [Associate Developer, JAVA](https://stuket.in/jobs/associate-developer-java-mufg-gbmide2c?utm_source=github) | see ad | 42 d |
+| **MUFG** | [.NET Developer](https://stuket.in/jobs/net-developer-mufg-weblxma3?utm_source=github) | see ad | 42 d |
 
 ## Data and AI
 
 | Company | Role | Place | Posted |
 |---|---|---|---|
+| **NielsenIQ** | [Research Executive](https://stuket.in/jobs/research-executive-nielseniq-u3qzkwww?utm_source=github) | Mumbai | today |
 | **ISS STOXX** | [Climate Adaptation - Analyst](https://stuket.in/jobs/climate-adaptation-analyst-iss-stoxx-gfzao3gy?utm_source=github) | Mumbai | 2 d |
 | **Grow Solutions** | [Data Analyst](https://stuket.in/jobs/data-analyst-grow-solutions-g7s6hmay?utm_source=github) | Surat | 3 d |
 | **Cybrilla** | [Mutual funds- Operation and Data Analyst](https://stuket.in/jobs/operations-executive-cybrilla-grai6att?utm_source=github) | Bengaluru | 3 d |
@@ -84,6 +88,7 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Guidehouse** | [Data Analyst](https://stuket.in/jobs/data-analyst-guidehouse-zomp64gn?utm_source=github) | Chennai | 27 d |
 | **Arcadis** | [Consultant - Data Management](https://stuket.in/jobs/consultant-data-management-arcadis-bdeniidh?utm_source=github) | Bengaluru, Mumbai | 27 d |
 | **Concentrix** | [Real Time Analyst](https://stuket.in/jobs/real-time-analyst-concentrix-bojgeqxv?utm_source=github) | see ad | 29 d |
+| **Accenture in India** | [Clinical Data Svs Associate](https://stuket.in/jobs/clinical-data-svs-associate-accenture-in-india-q2nv4exo?utm_source=github) | Bengaluru | 31 d |
 | **WEQ Technologies** | [Python Developer (AI/ML) - Surat](https://stuket.in/jobs/python-developer-ai-ml-surat-weq-technologies-iecrdkpz?utm_source=github) | Surat | 35 d |
 | **Veralto** | [Data Migration Specialist](https://stuket.in/jobs/data-migration-specialist-veralto-lom2ocbn?utm_source=github) | Bengaluru | 37 d |
 | **NYU SOFT SOLUTIONS** | [MIS & Accounts Executive](https://stuket.in/jobs/mis-accounts-executive-nyu-soft-solutions-llp-qua533vn?utm_source=github) | Ahmedabad | 37 d |
@@ -98,6 +103,7 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 
 | Company | Role | Place | Posted |
 |---|---|---|---|
+| **NielsenIQ** | [Software Test Engineer](https://stuket.in/jobs/software-test-engineer-nielseniq-gdmehppt?utm_source=github) | Chennai | 1 d |
 | **DP World** | [Performance Engineer I](https://stuket.in/jobs/performance-engineer-i-dp-world-avwqso2b?utm_source=github) | Hyderabad | 1 d |
 | **Ethos** | [Quality Assurance Associate](https://stuket.in/jobs/quality-assurance-associate-ethos-btriuqj4?utm_source=github) | Bengaluru | 3 d |
 | **DRG Analytics & Insights** | [Quality Assurance Engineer](https://stuket.in/jobs/quality-assurance-engineer-drg-analytics-insights-private-limited-rrk53uqf?utm_source=github) | Bengaluru | 4 d |
@@ -106,14 +112,15 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Bosch** | [System test Engineer Electrification](https://stuket.in/jobs/system-test-engineer-electrification-bosch-mfowz6mx?utm_source=github) | Coimbatore | 16 d |
 | **Seventh Triangle** | [Engineer- Quality Assurance](https://stuket.in/jobs/engineer-quality-assurance-seventh-triangle-ncbn5tms?utm_source=github) | Noida | 22 d |
 | **Quest Global** | [Regulatory - Waste Management & Manifest QA/QC Engineer](https://stuket.in/jobs/regulatory-waste-management-manifest-qa-qc-engineer-quest-global-ctderkto?utm_source=github) | Bengaluru, Pune | 23 d |
-| **codewinglet** | [QA (Manual + Automation) Engineer (SDET)](https://stuket.in/jobs/qa-manual-automation-engineer-sdet-codewinglet-lisnxmou?utm_source=github) | Surat | 37 d |
 | **SS SUPPLY CHAIN SOLUTION** | [SDET1](https://stuket.in/jobs/sdet1-ss-supply-chain-solution-pvt-ltd-t5drhpx2?utm_source=github) | Gurugram | 38 d |
 
 ## IT support, cloud, network, security
 
 | Company | Role | Place | Posted |
 |---|---|---|---|
+| **NielsenIQ** | [Junior Technology Support Engineer](https://stuket.in/jobs/junior-technology-support-engineer-nielseniq-tmhlq7yh?utm_source=github) | Pune | today |
 | **PwC Acceleration Center India** | [MS - IT Infra/Cloud - Associate 2-Windows- operate](https://stuket.in/jobs/ms-it-infra-cloud-associate-2-windows-operate-pwc-acceleration-center-india-hpcv3i7i?utm_source=github) | Bengaluru | 1 d |
+| **Perforce** | [IT Support Engineer](https://stuket.in/jobs/it-support-engineer-perforce-s5rbvbhn?utm_source=github) | Pune | 1 d |
 | **PwC Acceleration Center India** | [MS - IT Infra/Cloud - Associate-Network- operate](https://stuket.in/jobs/ms-it-infra-cloud-associate-network-operate-pwc-acceleration-center-india-xqltve6n?utm_source=github) | Bengaluru | 2 d |
 | **Nuventure** | [SOC Analyst](https://stuket.in/jobs/soc-analyst-nuventure-axreyb6y?utm_source=github) | Kochi | 2 d |
 | **Consilio LLC** | [Engineer,NOC](https://stuket.in/jobs/engineer-noc-consilio-llc-ybmqbrea?utm_source=github) | Bengaluru | 2 d |
@@ -139,6 +146,7 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **PwC Acceleration Center India** | [Workday Finance - Associate](https://stuket.in/jobs/workday-finance-associate-pwc-acceleration-center-india-3u4j4nre?utm_source=github) | Bengaluru | 35 d |
 | **FIS** | [Information Security Analyst](https://stuket.in/jobs/information-security-analyst-fis-x5ivtdmv?utm_source=github) | see ad | 36 d |
 | **Tyson Foods** | [Associate Analyst Application support MDM](https://stuket.in/jobs/associate-analyst-application-support-mdm-tyson-foods-6ekzwrq5?utm_source=github) | Bengaluru | 37 d |
+| **OpSec Security Group** | [Associate Analyst - IN](https://stuket.in/jobs/associate-analyst-in-opsec-security-group-5tn43462?utm_source=github) | Coimbatore | 37 d |
 | **PwC Acceleration Center India** | [AES Oracle Finance -P2P - Associate](https://stuket.in/jobs/aes-oracle-finance-p2p-associate-pwc-acceleration-center-india-wl5jh2v5?utm_source=github) | see ad | 38 d |
 | **PwC Acceleration Center India** | [Oracle Finance - AFCS - Associate](https://stuket.in/jobs/oracle-finance-afcs-associate-pwc-acceleration-center-india-rbmz3l5g?utm_source=github) | see ad | 38 d |
 | **Anglo-Eastern Ship Management** | [IT Technical Assistant](https://stuket.in/jobs/it-technical-assistant-anglo-eastern-ship-management-gvq6arkn?utm_source=github) | Navi Mumbai | 38 d |
@@ -146,20 +154,24 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **PwC Acceleration Center India** | [SCM -Inv-RF Smart - Associate](https://stuket.in/jobs/scm-inv-rf-smart-associate-pwc-acceleration-center-india-jwbgk5tg?utm_source=github) | Bengaluru | 41 d |
 | **Accenture in India** | [Packaged App Development Associate](https://stuket.in/jobs/packaged-app-development-associate-accenture-in-india-upoz3ihc?utm_source=github) | Bengaluru | 42 d |
 | **Veralto** | [Software Support Engineer - I](https://stuket.in/jobs/software-support-engineer-i-veralto-qwybrksh?utm_source=github) | Bengaluru | 43 d |
+| **Esko** | [Software Support Engineer - I](https://stuket.in/jobs/software-support-engineer-i-esko-xbjhan2u?utm_source=github) | Bengaluru | 43 d |
 
 ## Core engineering
 
 | Company | Role | Place | Posted |
 |---|---|---|---|
+| **Flowserve Corporation** | [Mechanical Engineer, Associate](https://stuket.in/jobs/mechanical-engineer-associate-flowserve-corporation-cvwtqbmb?utm_source=github) | Chennai | today |
 | **Vivantify Technology Solutions India** | [Geotechnical Engineer](https://stuket.in/jobs/geotechnical-engineer-vivantify-technology-solutions-india-pvt-ltd-xbnk5zjc?utm_source=github) | Pune | 1 d |
 | **Brewbay Innovations** | [Coffee Quality Specialist](https://stuket.in/jobs/coffee-quality-specialist-brewbay-innovations-axde3twm?utm_source=github) | Mumbai | 1 d |
 | **Sid's Farm** | [Production Executive](https://stuket.in/jobs/production-executive-sid-s-farm-dyh2wvlb?utm_source=github) | Pune | 2 d |
+| **Indovance** | [Structural Drafter](https://stuket.in/jobs/structural-drafter-indovance-private-limited-2n5nf3so?utm_source=github) | Pune | 2 d |
 | **Applus** | [CFD Engineer](https://stuket.in/jobs/cfd-engineer-applus-wocwjmbs?utm_source=github) | Pune | 3 d |
 | **YASH GROUP OF INDUSTRIES** | [MAINTENANCE- Core Shop Machine: Cold Box Core Making Machine](https://stuket.in/jobs/maintenance-core-shop-machine-cold-box-core-making-machine-yash-group-of-industries-53hjjncn?utm_source=github) | Satara, Wai | 6 d |
 | **Mold-Masters** | [Heat Treat Operator](https://stuket.in/jobs/heat-treat-operator-mold-masters-limited-6xfnmln5?utm_source=github) | Coimbatore | 6 d |
 | **Varun Beverages** | [SYRUP ROOM OPERATOR](https://stuket.in/jobs/syrup-room-operator-varun-beverages-ltd-xmu6fbvt?utm_source=github) | Pathankot | 7 d |
 | **Speed Engineering Solutions** | [J_1392 - Engine Product Development Engineer (MATLAB)](https://stuket.in/jobs/j-1392-engine-product-development-engineer-matlab-speed-engineering-solutions-lz5whsgf?utm_source=github) | Pune | 7 d |
-| **MSD** | [Associate. Specialist, Manufacturing Automation](https://stuket.in/jobs/associate-specialist-manufacturing-automation-msd-kt5gwvek?utm_source=github) | Hyderabad | 7 d |
+| **MSD** | [Associate. Specialist, Manufacturing Automation](https://stuket.in/jobs/associate-specialist-manufacturing-automation-msd-kt5gwvek?utm_source=github) | Hyderabad, Secunderabad | 7 d |
+| **Indovance** | [Steel Modeler and Detailer](https://stuket.in/jobs/steel-modeler-and-detailer-indovance-private-limited-apa2qsgw?utm_source=github) | Pune | 7 d |
 | **Speed Engineering Solutions** | [J_1385 - Diesel Engine Performance & Validation Engineer](https://stuket.in/jobs/j-1385-diesel-engine-performance-validation-engineer-speed-engineering-solutions-jv5ckflx?utm_source=github) | Pune | 8 d |
 | **Quest Global** | [Marine - Integrity Engineer](https://stuket.in/jobs/marine-integrity-engineer-quest-global-fhsx75uf?utm_source=github) | Bengaluru | 9 d |
 | **Group Bayport** | [IQA Executive - Inward/Inprocess](https://stuket.in/jobs/iqa-executive-inward-inprocess-group-bayport-ojtj3vdt?utm_source=github) | Gandhinagar | 9 d |
@@ -167,7 +179,6 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **SJ CONTRACTS** | [JUNIOR ENGINEER - QUALITY](https://stuket.in/jobs/junior-engineer-quality-sj-contracts-jcogiomc?utm_source=github) | see ad | 14 d |
 | **GE Aerospace** | [Manufacturing Engineering Development Program – Pune 2027](https://stuket.in/jobs/manufacturing-engineering-development-program-pune-2027-ge-aerospace-z4yugeiz?utm_source=github) | Pune | 16 d |
 | **Bosch** | [IN_RBIC_Senior Engineer_FLM_ChkP/MFO2.1](https://stuket.in/jobs/in-rbic-senior-engineer-flm-chkp-mfo2-1-bosch-wpjnieao?utm_source=github) | see ad | 17 d |
-| **Speed Engineering Solutions** | [J_1373 - GT-POWER Simulation Engineer](https://stuket.in/jobs/j-1373-gt-power-simulation-engineer-speed-engineering-solutions-c7zkqkgp?utm_source=github) | Pune | 18 d |
 | **Genrobotic Innovations** | [QC Engineer](https://stuket.in/jobs/qc-engineer-genrobotic-innovations-private-limited-4fmi4cy6?utm_source=github) | Thiruvananthapuram | 20 d |
 | **Zimmer Biomet** | [Quality Engineer I](https://stuket.in/jobs/quality-engineer-i-zimmer-biomet-jz32oizq?utm_source=github) | Bengaluru | 21 d |
 | **Quest Global** | [Lab Technician-Composites](https://stuket.in/jobs/lab-technician-composites-quest-global-e5f2dq7e?utm_source=github) | Bengaluru | 21 d |
@@ -193,7 +204,6 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Speed Engineering Solutions** | [J_1337 - Mechanical Design Engineer (Creo Casting)](https://stuket.in/jobs/j-1337-mechanical-design-engineer-creo-casting-speed-engineering-solutions-ghy22tdm?utm_source=github) | Pune | 44 d |
 | **Speed Engineering Solutions** | [J_1335 - Mechanical Design Engineer (Creo Sheetmetal)](https://stuket.in/jobs/j-1335-mechanical-design-engineer-creo-sheetmetal-speed-engineering-solutions-4kq7vfu2?utm_source=github) | Pune | 44 d |
 | **Bosch** | [IN_Bosch Rexroth India_Engineer / Executive _ Engineering Change Management & Project Co-ordina](https://stuket.in/jobs/in-bosch-rexroth-india-engineer-executive-engineering-change-management-project-co-ordination-bosch-wx3zf423?utm_source=github) | Sanand | 44 d |
-| **Bosch** | [System integration exhaust treatment](https://stuket.in/jobs/system-integration-exhaust-treatment-bosch-sc6gzydy?utm_source=github) | Bengaluru | 45 d |
 
 ## Design and product
 
@@ -205,7 +215,6 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **American Express** | [Associate-Digital Product Management](https://stuket.in/jobs/associate-digital-product-management-american-express-qfyn6zgx?utm_source=github) | Gurugram | 10 d |
 | **Weekday** | [Interior Designer](https://stuket.in/jobs/interior-designer-weekday-47s5im3l?utm_source=github) | Ranchi | 13 d |
 | **PwC Acceleration Center India** | [Assurance - Financial Markets - Valuation Process Analyst - Associate](https://stuket.in/jobs/assurance-financial-markets-valuation-process-analyst-associate-pwc-acceleration-center-india-acn5lkqa?utm_source=github) | Bengaluru | 13 d |
-| **Blackbaud India** | [Luminate Online Business Analyst-2](https://stuket.in/jobs/luminate-online-business-analyst-2-blackbaud-india-ososemih?utm_source=github) | Hyderabad, Secunderabad | 14 d |
 | **Bosch** | [Associate _ Project Management Associate](https://stuket.in/jobs/associate-project-management-associate-bosch-fr7dqtft?utm_source=github) | Coimbatore | 16 d |
 | **DHL** | [Project Analyst](https://stuket.in/jobs/project-analyst-dhl-phftza5n?utm_source=github) | Chennai | 20 d |
 | **Marsh** | [Oliver Wyman - Business Analyst (SQL & Excel) - Hyderabad](https://stuket.in/jobs/oliver-wyman-business-analyst-sql-excel-hyderabad-marsh-jrzz3woq?utm_source=github) | Hyderabad | 21 d |
@@ -231,18 +240,20 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 
 | Company | Role | Place | Posted |
 |---|---|---|---|
+| **MUFG** | [Associate, Operations](https://stuket.in/jobs/associate-operations-mufg-wvebjvcp?utm_source=github) | see ad | 1 d |
 | **KPMG India** | [Analyst-KDNI](https://stuket.in/jobs/analyst-kdni-kpmg-india-ya4ixppa?utm_source=github) | Bengaluru | 1 d |
 | **Fairmont** | [Finance Executive @ ibis Navi Mumbai](https://stuket.in/jobs/finance-executive-ibis-navi-mumbai-fairmont-r2h2eklm?utm_source=github) | Navi Mumbai | 1 d |
 | **U.S. Bank** | [Trial Loan Specialist](https://stuket.in/jobs/trial-loan-specialist-u-s-bank-kf7dt5az?utm_source=github) | Chennai | 2 d |
 | **Dr. Reddy's Laboratories** | [Finance Associate](https://stuket.in/jobs/finance-associate-dr-reddy-s-laboratories-ssgz5m72?utm_source=github) | Hyderabad | 2 d |
 | **Courtyard by Marriott** | [Receiving Executive](https://stuket.in/jobs/receiving-executive-courtyard-by-marriott-in6kta66?utm_source=github) | see ad | 2 d |
 | **Courtyard by Marriott** | [Cashier-Accounting](https://stuket.in/jobs/cashier-accounting-courtyard-by-marriott-fj7gospo?utm_source=github) | Jaipur | 2 d |
-| **Marsh** | [Specialist - Actuarial](https://stuket.in/jobs/specialist-actuarial-marsh-vvdq5yfc?utm_source=github) | Mumbai | 3 d |
+| **CityGreens** | [Accounts Executive](https://stuket.in/jobs/accounts-executive-citygreens-cgwcr2nt?utm_source=github) | Bengaluru | 2 d |
 | **Kotak Securities** | [Relationship Manager_Loan Against Property_0412_3548_1099861_HRR](https://stuket.in/jobs/relationship-manager-loan-against-property-0412-3548-1099861-hrr-kotak-securities-ltd-mq2sdgat?utm_source=github) | Jaipur | 3 d |
 | **Kotak Mahindra Bank** | [Relationship Manager_Loan Against Property_0412_3548_1099861_HRR](https://stuket.in/jobs/relationship-manager-loan-against-property-0412-3548-1099861-hrr-kotak-mahindra-bank-fujimhjz?utm_source=github) | Jaipur | 3 d |
 | **Accenture in India** | [Business Advisory Associate](https://stuket.in/jobs/business-advisory-associate-accenture-in-india-fkfpxq6v?utm_source=github) | Navi Mumbai, Noida, Hyderabad | 3 d |
 | **LSEG** | [Associate - Accounts Payable (Fixed Term)](https://stuket.in/jobs/associate-accounts-payable-fixed-term-lseg-mj3harsb?utm_source=github) | Bengaluru | 7 d |
 | **Empower India** | [DB Benefits Administrator - Implementations](https://stuket.in/jobs/db-benefits-administrator-implementations-empower-india-37ws7v7h?utm_source=github) | see ad | 7 d |
+| **American Express** | [Analyst-Control Management](https://stuket.in/jobs/analyst-control-management-american-express-gkoglo5o?utm_source=github) | Gurugram | 7 d |
 | **Siemens Healthineers** | [MIS & Controlling Professional](https://stuket.in/jobs/mis-controlling-professional-siemens-healthineers-amjaxqjc?utm_source=github) | Bengaluru | 8 d |
 | **DBS Bank** | [Assistant Officer, Personal Banker Officer, CASA, Consumer Banking Group](https://stuket.in/jobs/assistant-officer-personal-banker-officer-casa-consumer-banking-group-dbs-bank-jixjcqy5?utm_source=github) | Alappuzha, Mandya | 8 d |
 | **Cushman & Wakefield** | [Executive - Finance](https://stuket.in/jobs/executive-finance-cushman-wakefield-4bhwwf3w?utm_source=github) | Bengaluru, Nagpur | 8 d |
@@ -257,7 +268,8 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Frontline Managed Services** | [eBilling Specialist - GOA](https://stuket.in/jobs/ebilling-specialist-goa-frontline-managed-services-qqy2edvx?utm_source=github) | see ad | 9 d |
 | **Vialto** | [Associate - Global Mobility Tax](https://stuket.in/jobs/associate-global-mobility-tax-vialto-qsrpizc5?utm_source=github) | Mumbai | 10 d |
 | **Kotak Securities** | [Collections Executive_Agri-Fin-Dealer Funding(DF) _0412__1045139_HRR](https://stuket.in/jobs/collections-executive-agri-fin-dealer-funding-df-0412-1045139-hrr-kotak-securities-ltd-ilv5n4fh?utm_source=github) | see ad | 12 d |
-| **Kotak Mahindra Bank** | [Collections Executive_Agri-Fin-Dealer Funding(DF) _0412__1045139_HRR](https://stuket.in/jobs/collections-executive-agri-fin-dealer-funding-df-0412-1045139-hrr-kotak-mahindra-bank-wz2ghza6?utm_source=github) | see ad | 12 d |
+| **Kotak Mahindra Bank** | [Collections Executive_Agri-Fin-Dealer Funding(DF) _0412__1045139_HRR](https://stuket.in/jobs/collections-executive-agri-fin-dealer-funding-df-0412-1045139-hrr-kotak-mahindra-bank-wz2ghza6?utm_source=github) | Sholapur | 12 d |
+| **MUFG** | [SRA Analyst, Investor Relations](https://stuket.in/jobs/sra-analyst-investor-relations-mufg-npxfi5fz?utm_source=github) | see ad | 13 d |
 | **KPMG India** | [Analyst-FTE](https://stuket.in/jobs/analyst-fte-kpmg-india-4vbpzd2o?utm_source=github) | Bengaluru | 13 d |
 | **Premium Aerotec** | [VIE - Finance Transformation Specialist (ALL GENDER)](https://stuket.in/jobs/vie-finance-transformation-specialist-all-gender-premium-aerotec-6l7nrxib?utm_source=github) | Bengaluru, Delhi | 14 d |
 | **KPMG India** | [Associate Consultant - SFS](https://stuket.in/jobs/associate-consultant-sfs-kpmg-india-itwei2um?utm_source=github) | Gurugram | 14 d |
@@ -270,7 +282,6 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Commonwealth Bank** | [Associate Analyst](https://stuket.in/jobs/associate-analyst-commonwealth-bank-hzwcwudf?utm_source=github) | Bengaluru | 15 d |
 | **Pointo** | [Accountant](https://stuket.in/jobs/accountant-pointo-hfhe63i6?utm_source=github) | Barakpur | 16 d |
 | **Courtyard by Marriott** | [Store Executive](https://stuket.in/jobs/store-executive-courtyard-by-marriott-74mxmoyc?utm_source=github) | Hyderabad, Indore, Amritsar | 16 d |
-| **Alter Domus** | [Fund Accountant - EMEA](https://stuket.in/jobs/fund-accountant-emea-alter-domus-xu4qy64c?utm_source=github) | Hyderabad | 16 d |
 | **Harris Computer** | [Associate Payment Posting](https://stuket.in/jobs/associate-payment-posting-harris-computer-tpyg72iv?utm_source=github) | Mumbai | 17 d |
 | **Harris Computer** | [Credit Balance Review.](https://stuket.in/jobs/credit-balance-review-harris-computer-xv4rhsjm?utm_source=github) | Mumbai | 17 d |
 | **Courtyard by Marriott** | [Finance Executive- Accounts Payable](https://stuket.in/jobs/finance-executive-accounts-payable-courtyard-by-marriott-o632omhx?utm_source=github) | see ad | 17 d |
@@ -279,6 +290,7 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Courtyard by Marriott** | [Controller-Food & Beverage](https://stuket.in/jobs/controller-food-beverage-courtyard-by-marriott-yad4mrvy?utm_source=github) | Pune | 19 d |
 | **Courtyard by Marriott** | [F&B Controls](https://stuket.in/jobs/f-b-controls-courtyard-by-marriott-qsjhwk3t?utm_source=github) | see ad | 19 d |
 | **Tech Data APAC** | [Collection Analyst](https://stuket.in/jobs/collection-analyst-tech-data-apac-po5cpodr?utm_source=github) | Ahmedabad | 20 d |
+| **TD SYNNEX** | [Collection Analyst](https://stuket.in/jobs/collection-analyst-td-synnex-hogeea6y?utm_source=github) | Ahmedabad | 20 d |
 | **PwC Acceleration Center India** | [Finance & Accounting Analyst - Associate](https://stuket.in/jobs/finance-accounting-analyst-associate-pwc-acceleration-center-india-acmygxhq?utm_source=github) | Bengaluru | 20 d |
 | **PwC Acceleration Center India** | [Partnership Tax Associate -- Managed Services](https://stuket.in/jobs/partnership-tax-associate-managed-services-pwc-acceleration-center-india-7poxt6ug?utm_source=github) | Bengaluru | 20 d |
 | **NOV** | [Intercompany Specialist](https://stuket.in/jobs/intercompany-specialist-nov-rdno7q6f?utm_source=github) | Kochi | 20 d |
@@ -290,13 +302,15 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Clarivate** | [Cash Applications Associate](https://stuket.in/jobs/cash-applications-associate-clarivate-rj22pfll?utm_source=github) | Noida | 21 d |
 | **PwC Acceleration Center India** | [Deals Advisory - Low Code - Associate](https://stuket.in/jobs/deals-advisory-low-code-associate-pwc-acceleration-center-india-ryp67xnl?utm_source=github) | Hyderabad | 22 d |
 | **PwC Acceleration Center India** | [Exempt organization_Experenced Associates](https://stuket.in/jobs/exempt-organization-experenced-associates-pwc-acceleration-center-india-ry57z3vx?utm_source=github) | Kolkata | 23 d |
-| **Citco** | [Fund Services. Analyst Loan Operations](https://stuket.in/jobs/fund-services-analyst-loan-operations-citco-sjppovhw?utm_source=github) | see ad | 23 d |
+| **Courtyard by Marriott** | [Finance Associate](https://stuket.in/jobs/finance-associate-courtyard-by-marriott-jrt5637l?utm_source=github) | Sriperumbudur, Pune | 23 d |
+| **Citco** | [Fund Services. Analyst Loan Operations](https://stuket.in/jobs/fund-services-analyst-loan-operations-citco-sjppovhw?utm_source=github) | Hyderabad, Mumbai | 23 d |
 | **Weaver and Tidwell India** | [Property Tax - Associate](https://stuket.in/jobs/property-tax-associate-weaver-and-tidwell-india-llp-2t7brsgi?utm_source=github) | Bengaluru | 24 d |
 | **RSM US** | [Tax Associate 2, Private Company, Canada Tax](https://stuket.in/jobs/tax-associate-2-private-company-canada-tax-rsm-us-llp-klg5wsoz?utm_source=github) | Gurugram, Kolkata | 24 d |
 | **Courtyard by Marriott** | [Account Receivable Executive](https://stuket.in/jobs/account-receivable-executive-courtyard-by-marriott-at32xurt?utm_source=github) | Ahmedabad, Jaisalmer | 24 d |
 | **Autoliv** | [Advanced Specialist (Internal Control)](https://stuket.in/jobs/advanced-specialist-internal-control-autoliv-d2hpug7u?utm_source=github) | Bengaluru | 24 d |
 | **Courtyard by Marriott** | [Receiving Associate](https://stuket.in/jobs/receiving-associate-courtyard-by-marriott-6r43b5ay?utm_source=github) | Indore, Bengaluru | 26 d |
 | **WNS Global Services** | [Contract Employee - REF118591I (Recruitment Sourcing - 3rd Party Payroll)](https://stuket.in/jobs/contract-employee-ref118591i-recruitment-sourcing-3rd-party-payroll-wns-global-services-li2akeci?utm_source=github) | Mumbai | 27 d |
+| **Kotak Securities** | [Sky Phygital - Relationship Manager_Sky Channel_0207_1805_1006556](https://stuket.in/jobs/sky-phygital-relationship-manager-sky-channel-0207-1805-1006556-kotak-securities-ltd-sl2e2yw3?utm_source=github) | Pune, Delhi, Mohali | 27 d |
 | **Kotak Mahindra Bank** | [Sky Phygital - Relationship Manager_Sky Channel_0207_1805_1006556](https://stuket.in/jobs/sky-phygital-relationship-manager-sky-channel-0207-1805-1006556-kotak-mahindra-bank-4c32iq4h?utm_source=github) | Pune, Delhi, Mohali | 27 d |
 | **GALLAGHER AND MOHAN** | [Financial Analyst](https://stuket.in/jobs/financial-analyst-gallagher-and-mohan-gczeptyz?utm_source=github) | Delhi | 27 d |
 | **Courtyard by Marriott** | [Cluster Project Executive](https://stuket.in/jobs/cluster-project-executive-courtyard-by-marriott-z47sr6px?utm_source=github) | Pune | 27 d |
@@ -307,7 +321,6 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Cohere Health** | [Accountant](https://stuket.in/jobs/accountant-cohere-health-d6rie2wa?utm_source=github) | Hyderabad, Secunderabad | 28 d |
 | **Accenture in India** | [HR Service Delivery Associate](https://stuket.in/jobs/hr-service-delivery-associate-accenture-in-india-54lkihym?utm_source=github) | Bengaluru, Navi Mumbai, Mumbai | 28 d |
 | **PwC Acceleration Center India** | [International Tax-- Managed Services-Associate](https://stuket.in/jobs/international-tax-managed-services-associate-pwc-acceleration-center-india-5sfjovv3?utm_source=github) | Bengaluru | 29 d |
-| **Opella** | [Internal Controls Testing Analyst](https://stuket.in/jobs/internal-controls-testing-analyst-opella-622ygpjc?utm_source=github) | Hyderabad | 29 d |
 | **Courtyard by Marriott** | [Dir-Finance-D](https://stuket.in/jobs/dir-finance-d-courtyard-by-marriott-fohe2dho?utm_source=github) | Surat | 29 d |
 | **Courtyard by Marriott** | [Food & Beverage-Controller](https://stuket.in/jobs/food-beverage-controller-courtyard-by-marriott-ujisr52n?utm_source=github) | Mumbai, Amritsar, Bengaluru | 29 d |
 | **Courtyard by Marriott** | [Finance Executive (Accounts Payable background)](https://stuket.in/jobs/finance-executive-accounts-payable-background-courtyard-by-marriott-ify6utdk?utm_source=github) | see ad | 29 d |
@@ -315,7 +328,6 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Harris Computer** | [Payment Associate](https://stuket.in/jobs/payment-associate-harris-computer-4kokjmrt?utm_source=github) | Mumbai | 31 d |
 | **Fairmont** | [Income Auditor](https://stuket.in/jobs/income-auditor-fairmont-awrqagg7?utm_source=github) | Candolim, Coimbatore, Bengaluru | 33 d |
 | **Courtyard by Marriott** | [Multi-Property Accounts Payable Executive](https://stuket.in/jobs/multi-property-accounts-payable-executive-courtyard-by-marriott-vhozaakw?utm_source=github) | Ahmedabad | 33 d |
-| **Courtyard by Marriott** | [Finance Associate](https://stuket.in/jobs/finance-associate-courtyard-by-marriott-bs56k63p?utm_source=github) | Hyderabad, Sriperumbudur, Pune | 34 d |
 | **PhonePe** | [Financial Analyst, Business Finance](https://stuket.in/jobs/financial-analyst-business-finance-phonepe-kzpsva2m?utm_source=github) | Bengaluru | 36 d |
 | **Accenture in India** | [Internal Audit Analyst](https://stuket.in/jobs/internal-audit-analyst-accenture-in-india-id5rlrkx?utm_source=github) | Bengaluru | 36 d |
 | **Courtyard by Marriott** | [Finance Associate - F&B Controls](https://stuket.in/jobs/finance-associate-f-b-controls-courtyard-by-marriott-6udlibfm?utm_source=github) | Amritsar, Mumbai | 37 d |
@@ -327,20 +339,23 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **PwC Acceleration Center India** | [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://stuket.in/jobs/assurance-financial-markets-valuation-private-equity-private-credit-associate-pwc-acceleration-center-india-3xyndkl3?utm_source=github) | Kolkata | 41 d |
 | **Accenture in India** | [Capital Markets Services Associate](https://stuket.in/jobs/capital-markets-services-associate-accenture-in-india-cowmdekd?utm_source=github) | Mumbai, Bengaluru, Chennai | 41 d |
 | **Saxo Bank** | [Post Trade Analyst](https://stuket.in/jobs/post-trade-analyst-saxo-bank-jvxg4gfk?utm_source=github) | Gurugram | 42 d |
+| **Accenture in India** | [Order to Cash Operations Associate](https://stuket.in/jobs/order-to-cash-operations-associate-accenture-in-india-6rqtd5kv?utm_source=github) | Bengaluru, Chennai, Gurugram | 42 d |
 | **Vialto** | [Global Mobility Services - Tax Associate](https://stuket.in/jobs/global-mobility-services-tax-associate-vialto-awh7sr3w?utm_source=github) | Bengaluru | 43 d |
-| **Accenture in India** | [Record to Report Ops Associate](https://stuket.in/jobs/record-to-report-ops-associate-accenture-in-india-wjztj3ft?utm_source=github) | Noida, Pune, Bengaluru | 43 d |
-| **Accenture in India** | [Order to Cash Operations Associate](https://stuket.in/jobs/order-to-cash-operations-associate-accenture-in-india-y7k5bhj2?utm_source=github) | Bengaluru, Chennai, Gurugram | 45 d |
+| **Accenture in India** | [Record to Report Ops Associate](https://stuket.in/jobs/record-to-report-ops-associate-accenture-in-india-wjztj3ft?utm_source=github) | Pune, Bengaluru, Gurugram | 43 d |
 
 ## Marketing and sales
 
 | Company | Role | Place | Posted |
 |---|---|---|---|
+| **codewinglet** | [Performance Marketer - B2B SaaS](https://stuket.in/jobs/performance-marketing-executive-codewinglet-zufrmg6g?utm_source=github) | Surat | today |
+| **JUARA IT SOLUTIONS** | [Digital Marketing Executive](https://stuket.in/jobs/digital-marketing-executive-juara-it-solutions-bdlpwjil?utm_source=github) | Chennai | 1 d |
 | **GSK** | [Business Executive – Calicut](https://stuket.in/jobs/business-executive-calicut-gsk-4tvg464h?utm_source=github) | Mumbai | 1 d |
 | **Arting Digital** | [Digital Marketing Executive](https://stuket.in/jobs/digital-marketing-executive-arting-digital-private-limited-wrdi75cl?utm_source=github) | Bengaluru | 1 d |
 | **Kotak Securities** | [MIS - Co-ordinator-Branch Banking-Sales](https://stuket.in/jobs/mis-co-ordinator-branch-banking-sales-kotak-securities-ltd-ulildk5d?utm_source=github) | Jaipur | 2 d |
 | **Kotak Mahindra Bank** | [MIS - Co-ordinator-Branch Banking-Sales](https://stuket.in/jobs/mis-co-ordinator-branch-banking-sales-kotak-mahindra-bank-oljrn3mv?utm_source=github) | Jaipur | 2 d |
-| **BrowserStack** | [Account Executive - Inbound Sales](https://stuket.in/jobs/account-executive-inbound-sales-browserstack-34fx7ua5?utm_source=github) | see ad | 2 d |
+| **BrowserStack** | [Account Executive - Inbound Sales](https://stuket.in/jobs/account-executive-inbound-sales-browserstack-34fx7ua5?utm_source=github) | Gurugram | 2 d |
 | **Tech Data APAC** | [Inside Sales Representative](https://stuket.in/jobs/inside-sales-representative-tech-data-apac-slhk2jhi?utm_source=github) | Delhi | 3 d |
+| **TD SYNNEX** | [Inside Sales Representative](https://stuket.in/jobs/inside-sales-representative-td-synnex-322ijk4a?utm_source=github) | Delhi | 3 d |
 | **OpenGov** | [Sales Development Representative (SDR) (Night Shift)](https://stuket.in/jobs/sales-development-representative-sdr-night-shift-opengov-ujysh6in?utm_source=github) | Pune | 4 d |
 | **Courtyard by Marriott** | [Events Coordinator](https://stuket.in/jobs/events-coordinator-courtyard-by-marriott-5tnf3b45?utm_source=github) | Agra | 5 d |
 | **Barosi** | [Telesales Executive - D2C](https://stuket.in/jobs/telesales-executive-d2c-barosi-h65o2lkf?utm_source=github) | Gurugram | 5 d |
@@ -354,7 +369,7 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Techfaya Innovations** | [Sales Process Associate (Voice-US)](https://stuket.in/jobs/sales-process-associate-voice-us-techfaya-innovations-pvt-ltd-axbde5st?utm_source=github) | Thiruvananthapuram | 9 d |
 | **Solvative** | [Digital Marketing Specialist- B2B](https://stuket.in/jobs/digital-marketing-specialist-b2b-solvative-75lmapsz?utm_source=github) | Ahmedabad | 9 d |
 | **Courtyard by Marriott** | [AsstDir-Catering Sales](https://stuket.in/jobs/asstdir-catering-sales-courtyard-by-marriott-jfgzwoas?utm_source=github) | Hyderabad | 9 d |
-| **NetCom Learning** | [Sales Development Representative - US](https://stuket.in/jobs/sales-development-representative-us-netcom-learning-hzqoa44u?utm_source=github) | Bengaluru | 10 d |
+| **NetCom Learning** | [Sales Development Representative - US](https://stuket.in/jobs/sales-development-representative-us-netcom-learning-hzqoa44u?utm_source=github) | Bengaluru, Hyderabad | 10 d |
 | **Identixweb** | [Business Development Executive](https://stuket.in/jobs/business-development-executive-identixweb-7ltkn67o?utm_source=github) | Ahmedabad | 10 d |
 | **DAZN** | [Paid Social Executive](https://stuket.in/jobs/paid-social-executive-dazn-gcc6hqw5?utm_source=github) | Hyderabad | 10 d |
 | **Tech Data APAC** | [Partner Success Specialist](https://stuket.in/jobs/partner-success-specialist-tech-data-apac-zlcyg4ld?utm_source=github) | Mumbai | 13 d |
@@ -367,10 +382,11 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **SANeForce** | [Business Development Executive](https://stuket.in/jobs/business-development-executive-saneforce-vbetpqqs?utm_source=github) | Chennai | 16 d |
 | **Legrand** | [AM/DM - Sales Support](https://stuket.in/jobs/am-dm-sales-support-legrand-5qjohwzq?utm_source=github) | Noida | 16 d |
 | **Kotak Securities** | [Assistant Product Sales Manager_BRANCH BANKING_0733_0871_1034509](https://stuket.in/jobs/assistant-product-sales-manager-branch-banking-0733-0871-1034509-kotak-securities-ltd-xehlpugs?utm_source=github) | Surat | 16 d |
-| **Kotak Mahindra Bank** | [Assistant Product Sales Manager_BRANCH BANKING_0733_0871_1034509](https://stuket.in/jobs/assistant-product-sales-manager-branch-banking-0733-0871-1034509-kotak-mahindra-bank-pz7yzaqb?utm_source=github) | Surat | 16 d |
+| **Kotak Mahindra Bank** | [Assistant Product Sales Manager_BRANCH BANKING_0733_0871_1034509](https://stuket.in/jobs/assistant-product-sales-manager-branch-banking-0733-0871-1034509-kotak-mahindra-bank-pz7yzaqb?utm_source=github) | Surat, Rajkot | 16 d |
 | **Courtyard by Marriott** | [Digital Marketing Executive](https://stuket.in/jobs/digital-marketing-executive-courtyard-by-marriott-daod3i5n?utm_source=github) | Vadodara | 16 d |
 | **Brainwonders** | [Digital Marketing Executive](https://stuket.in/jobs/digital-marketing-executive-brainwonders-bzlfkmvy?utm_source=github) | Bengaluru | 16 d |
 | **Arting Digital** | [Sales Development Representative (SDR)](https://stuket.in/jobs/sales-development-representative-sdr-arting-digital-private-limited-sbetmlr7?utm_source=github) | Noida | 16 d |
+| **Apna** | [Virtual Account Managment](https://stuket.in/jobs/virtual-account-managment-apna-4xe235az?utm_source=github) | Bengaluru | 16 d |
 | **Genrobotic Innovations** | [Marketing Executive](https://stuket.in/jobs/marketing-executive-genrobotic-innovations-private-limited-7t6ue5yu?utm_source=github) | Thiruvananthapuram | 17 d |
 | **Courtyard by Marriott** | [Marketing Executive](https://stuket.in/jobs/marketing-executive-courtyard-by-marriott-36b5ryq4?utm_source=github) | Ahmedabad, Bengaluru, Kochi | 17 d |
 | **CloudThat** | [Sales Operations Executive](https://stuket.in/jobs/sales-operations-executive-cloudthat-26gxu6n3?utm_source=github) | Bengaluru | 17 d |
@@ -381,11 +397,13 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Esko** | [Software Support Content Writer](https://stuket.in/jobs/software-support-content-writer-esko-3vkjccek?utm_source=github) | Bengaluru | 21 d |
 | **Paytm Payments Services** | [KAM: Associate: Oil & Gas: Mumbai](https://stuket.in/jobs/kam-associate-oil-gas-mumbai-paytm-payments-services-cx43g5sq?utm_source=github) | Mumbai | 22 d |
 | **Tech Data APAC** | [Inside Sales Representative- Broadcom](https://stuket.in/jobs/inside-sales-representative-broadcom-tech-data-apac-awwjzwey?utm_source=github) | Delhi, Mumbai | 23 d |
+| **TD SYNNEX** | [Inside Sales Representative- Broadcom](https://stuket.in/jobs/inside-sales-representative-broadcom-td-synnex-a4creztb?utm_source=github) | Delhi, Mumbai | 23 d |
 | **Courtyard by Marriott** | [AsstDir-Sales I](https://stuket.in/jobs/asstdir-sales-i-courtyard-by-marriott-ckweiu75?utm_source=github) | Bhopal | 23 d |
 | **Tech Data APAC** | [Sales Enablement Specialist](https://stuket.in/jobs/sales-enablement-specialist-tech-data-apac-qpyucqiy?utm_source=github) | Chennai, Delhi, Mumbai | 24 d |
 | **Razorpay** | [Associate, Performance Marketing](https://stuket.in/jobs/associate-performance-marketing-razorpay-wktlur23?utm_source=github) | Bengaluru | 24 d |
 | **Mosaic Wellness** | [Influencer Marketing - UAE](https://stuket.in/jobs/influencer-marketing-uae-mosaic-wellness-olbtssqx?utm_source=github) | Thane | 24 d |
 | **Fairmont** | [Sales Executive - Catering Sales](https://stuket.in/jobs/sales-executive-catering-sales-fairmont-pc5t7ald?utm_source=github) | Mumbai | 24 d |
+| **Viva Composite Panel** | [Tele Caller](https://stuket.in/jobs/tele-caller-viva-composite-panel-bvnoge6d?utm_source=github) | Chennai | 26 d |
 | **Weekday** | [Creative Strategist](https://stuket.in/jobs/creative-strategist-weekday-7wnjpsyc?utm_source=github) | Bengaluru | 27 d |
 | **JungleWorks** | [Business Development Executive - Brands](https://stuket.in/jobs/business-development-executive-brands-jungleworks-ckyc437h?utm_source=github) | Mohali | 28 d |
 | **Accenture in India** | [Quality Auditing Associate](https://stuket.in/jobs/quality-auditing-associate-accenture-in-india-ai5kiqcv?utm_source=github) | Mumbai, Hyderabad | 28 d |
@@ -395,7 +413,6 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Gsource Technologies** | [Business Development Executive](https://stuket.in/jobs/business-development-executive-gsource-technologies-inc-j6htmpiv?utm_source=github) | Pune | 30 d |
 | **Firework** | [Business Development & Partnerships Analyst](https://stuket.in/jobs/business-development-partnerships-analyst-firework-euc3xu4l?utm_source=github) | see ad | 30 d |
 | **Amura Marketing Technologies** | [Executive - Paid Media](https://stuket.in/jobs/executive-paid-media-amura-marketing-technologies-dyuouzi2?utm_source=github) | Pune | 31 d |
-| **VC NUTRIFOODS** | [Customer care & Business Development Executive](https://stuket.in/jobs/customer-care-business-development-executive-vc-nutrifoods-private-limited-fzfr7ds5?utm_source=github) | Vijayawada | 34 d |
 | **Kotak Securities** | [Sales Manager_Loan Against Shares_0434_0551_1063827](https://stuket.in/jobs/sales-manager-loan-against-shares-0434-0551-1063827-kotak-securities-ltd-ud6gcoz2?utm_source=github) | Hyderabad, Gurugram, Surat | 35 d |
 | **Kotak Mahindra Bank** | [Sales Manager_Loan Against Shares_0434_0551_1063827](https://stuket.in/jobs/sales-manager-loan-against-shares-0434-0551-1063827-kotak-mahindra-bank-idyntv7p?utm_source=github) | Hyderabad, Gurugram, Surat | 35 d |
 | **Study Group** | [Sales & Student Advisor – Arabic Speaker](https://stuket.in/jobs/conversions-advisor-arabic-speaker-study-group-3i5yyc6v?utm_source=github) | Noida | 36 d |
@@ -407,16 +424,15 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Ginni Systems** | [Digital Content and Communications Executive](https://stuket.in/jobs/digital-content-and-communications-executive-ginni-systems-ltd-s3jfvm45?utm_source=github) | Bengaluru | 43 d |
 | **Ginni Systems** | [Marketing Operations Analyst](https://stuket.in/jobs/marketing-operations-analyst-ginni-systems-ltd-7d77t3hd?utm_source=github) | Bengaluru, Gurugram | 43 d |
 | **Courtyard by Marriott** | [Dir-Sales I](https://stuket.in/jobs/dir-sales-i-courtyard-by-marriott-gpwpgdhd?utm_source=github) | Shillong | 44 d |
-| **Geonix** | [GI_REQ_332_LFR Executive - Mumbai](https://stuket.in/jobs/gi-req-332-lfr-executive-mumbai-geonix-7lkwnkaz?utm_source=github) | Mumbai | 45 d |
 
 ## HR, operations, administration
 
 | Company | Role | Place | Posted |
 |---|---|---|---|
+| **TDF Diamonds & Gold** | [Admin](https://stuket.in/jobs/admin-tdf-diamonds-gold-mufgedaa?utm_source=github) | see ad | today |
 | **Disney Experiences** | [Talent Coordinator](https://stuket.in/jobs/talent-coordinator-disney-experiences-s5ykca4f?utm_source=github) | Mumbai | 2 d |
 | **Airbound** | [Facility & Admin Associate](https://stuket.in/jobs/facility-admin-associate-airbound-uxis3p64?utm_source=github) | Bengaluru | 2 d |
 | **Zensar Technologies** | [Non Voice - Data Entry](https://stuket.in/jobs/non-voice-data-entry-zensar-technologies-zh43hzb2?utm_source=github) | see ad | 3 d |
-| **Thomson Reuters** | [Talent Acquisition Coordinator (Contract Role)](https://stuket.in/jobs/talent-acquisition-coordinator-contract-role-thomson-reuters-jtejrsye?utm_source=github) | Hyderabad | 3 d |
 | **Sun King** | [Warehouse Support - Varanasi](https://stuket.in/jobs/warehouse-support-varanasi-sun-king-2ug27q56?utm_source=github) | Balangir, Delhi | 3 d |
 | **RSM US** | [TESS Specialist (fill date: 22 Fe 2027)](https://stuket.in/jobs/tess-specialist-fill-date-22-fe-2027-rsm-us-llp-y5gat4gx?utm_source=github) | Hyderabad | 3 d |
 | **POORNATHA** | [Office Admin](https://stuket.in/jobs/office-admin-poornatha-bhyeddna?utm_source=github) | Chennai | 3 d |
@@ -434,6 +450,7 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Foxsense Innovations** | [HR Operations Specialist](https://stuket.in/jobs/hr-operations-specialist-foxsense-innovations-7uab5uho?utm_source=github) | Coimbatore | 9 d |
 | **CrowdStrike** | [Associate HR Services Partner](https://stuket.in/jobs/associate-hr-services-partner-crowdstrike-t57p7tbx?utm_source=github) | Pune | 9 d |
 | **ABANS GROUP** | [Receptionist - Andheri](https://stuket.in/jobs/receptionist-andheri-abans-group-ilhjqzf7?utm_source=github) | Mumbai | 9 d |
+| **WebPT India** | [HRIS Analyst](https://stuket.in/jobs/hris-analyst-webpt-india-private-limited-vbblojib?utm_source=github) | Hyderabad | 10 d |
 | **Premium Aerotec** | [Navigation Data Delivery Analyst](https://stuket.in/jobs/navigation-data-delivery-analyst-premium-aerotec-xjtuatql?utm_source=github) | Bengaluru | 10 d |
 | **Lyzr AI** | [Legal Associate – India](https://stuket.in/jobs/legal-associate-india-lyzr-ai-dkclfdhy?utm_source=github) | Bengaluru | 10 d |
 | **AMINU** | [Documentation & Operations Coordinator (Production Support)](https://stuket.in/jobs/documentation-operations-coordinator-production-support-aminu-3o7jvs4q?utm_source=github) | Mumbai | 10 d |
@@ -442,6 +459,7 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Vialto** | [Immigration Specialist](https://stuket.in/jobs/immigration-specialist-vialto-gwha7o4f?utm_source=github) | Mumbai | 13 d |
 | **Courtyard by Marriott** | [Agent-Purchasing](https://stuket.in/jobs/agent-purchasing-courtyard-by-marriott-khowdzcu?utm_source=github) | see ad | 13 d |
 | **BIG OH TECH** | [Operations Executive](https://stuket.in/jobs/operations-executive-big-oh-tech-fa6b7eom?utm_source=github) | Noida | 13 d |
+| **Accenture in India** | [IT Service Management Associate](https://stuket.in/jobs/it-service-management-associate-accenture-in-india-6zq6pltd?utm_source=github) | Bengaluru | 13 d |
 | **Genrobotic Innovations** | [Associate – Legal ( 1 -2 Years)](https://stuket.in/jobs/associate-legal-1-2-years-genrobotic-innovations-private-limited-dyuivlwb?utm_source=github) | Thiruvananthapuram | 14 d |
 | **Fairmont** | [Front Office Executive](https://stuket.in/jobs/front-office-executive-fairmont-wrgy2ch3?utm_source=github) | Mumbai, Guwahati, Kochi | 14 d |
 | **AUBURN DIGITAL SOLUTIONS** | [HR Executive](https://stuket.in/jobs/hr-executive-auburn-digital-solutions-xgzfzpt4?utm_source=github) | Mumbai | 14 d |
@@ -450,17 +468,20 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **DHL** | [Executive – Regional Network Control Centre](https://stuket.in/jobs/executive-regional-network-control-centre-dhl-5dmzqyka?utm_source=github) | Bengaluru | 15 d |
 | **Amantya Technologies** | [Resource Management Executive](https://stuket.in/jobs/resource-management-executive-amantya-technologies-ddvtutci?utm_source=github) | Gurugram | 15 d |
 | **Wesco** | [Buyer](https://stuket.in/jobs/buyer-wesco-3wgcwjvi?utm_source=github) | Chennai | 16 d |
+| **Salad Days** | [Junior Executive](https://stuket.in/jobs/junior-executive-salad-days-izeertrs?utm_source=github) | Bengaluru, Hyderabad | 16 d |
+| **Dr. B. Lal Clinical Laboratory** | [Engagement Officer](https://stuket.in/jobs/engagement-officer-dr-b-lal-clinical-laboratory-ykvkqmtw?utm_source=github) | Jaipur | 16 d |
 | **DBS Bank** | [Assistant Officer, Operations, Digi Online Operations, Consumer Banking, Technology and Operati](https://stuket.in/jobs/assistant-officer-operations-digi-online-operations-consumer-banking-technology-and-operations-dbs-bank-erbvlspf?utm_source=github) | see ad | 16 d |
 | **Courtyard by Marriott** | [Coord-Human Resources](https://stuket.in/jobs/coord-human-resources-courtyard-by-marriott-pid4ln3r?utm_source=github) | Jaipur | 16 d |
 | **Courtyard by Marriott** | [Human Resources Executive](https://stuket.in/jobs/human-resources-executive-courtyard-by-marriott-a4k7tbjb?utm_source=github) | Hyderabad, Chandigarh, Chennai | 16 d |
 | **Concentrix** | [Associate, Planning & Scheduling](https://stuket.in/jobs/associate-planning-scheduling-concentrix-oxdoxczp?utm_source=github) | Bengaluru | 16 d |
+| **Ugaoo Agritech** | [Returns Executive](https://stuket.in/jobs/returns-executive-ugaoo-agritech-pvt-ltd-cnywtyfl?utm_source=github) | Pune | 17 d |
+| **Ugaoo Agritech** | [Putaway Executive](https://stuket.in/jobs/putaway-executive-ugaoo-agritech-pvt-ltd-teguiwnh?utm_source=github) | Pune | 17 d |
 | **HH Global** | [Special Project Analyst](https://stuket.in/jobs/special-project-analyst-hh-global-7wxyx2xb?utm_source=github) | Mumbai | 17 d |
 | **Fairmont** | [People And Culture Executive](https://stuket.in/jobs/people-and-culture-executive-fairmont-kimhyyos?utm_source=github) | Lucknow | 17 d |
 | **Courtyard by Marriott** | [Human Resources Coordinator](https://stuket.in/jobs/human-resources-coordinator-courtyard-by-marriott-y2tvodd6?utm_source=github) | Chandigarh | 17 d |
 | **Rentokil Initial** | [Executive - Import /Export](https://stuket.in/jobs/executive-import-export-rentokil-initial-2rlrp4si?utm_source=github) | Mumbai | 19 d |
 | **Pointo** | [HR & Admin Executive](https://stuket.in/jobs/hr-admin-executive-pointo-2bhdrlaz?utm_source=github) | Barakpur | 19 d |
 | **KAPTURE CX** | [Travel Desk Executive](https://stuket.in/jobs/travel-desk-executive-kapture-cx-5tc3o6d4?utm_source=github) | Bengaluru | 20 d |
-| **Courtyard by Marriott** | [Training Coordinator](https://stuket.in/jobs/training-coordinator-courtyard-by-marriott-lvf6lewv?utm_source=github) | see ad | 20 d |
 | **KAPTURE CX** | [Analyst – Platform Operations](https://stuket.in/jobs/analyst-platform-operations-kapture-cx-tiumxlzo?utm_source=github) | Delhi | 21 d |
 | **The Association of People with Disabil** | [Coordinator - Placement](https://stuket.in/jobs/coordinator-placement-the-association-of-people-with-disability-wtjoafyp?utm_source=github) | Raichur | 22 d |
 | **Practice by Numbers** | [Recruiter](https://stuket.in/jobs/recruiter-practice-by-numbers-7xnjzhex?utm_source=github) | Gurugram | 22 d |
@@ -504,16 +525,23 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **WSP** | [Administrative Support Specialist](https://stuket.in/jobs/administrative-support-specialist-wsp-s3riiezk?utm_source=github) | Bengaluru | 44 d |
 | **ICG Medical** | [Healthcare Recruiter (Travel)](https://stuket.in/jobs/healthcare-recruiter-travel-icg-medical-gpnij5mw?utm_source=github) | Noida | 44 d |
 | **Etraveli Group** | [Analyst - WFM](https://stuket.in/jobs/analyst-wfm-etraveli-group-fyqua3ip?utm_source=github) | Pune, Mumbai | 44 d |
-| **Accenture in India** | [IT Service Management Associate](https://stuket.in/jobs/it-service-management-associate-accenture-in-india-wyvid2fo?utm_source=github) | Bengaluru | 45 d |
 
 ## Support, hotels, health and more
 
 | Company | Role | Place | Posted |
 |---|---|---|---|
+| **NielsenIQ** | [Customer Success Specialist](https://stuket.in/jobs/customer-success-specialist-nielseniq-vi4prvro?utm_source=github) | Gurugram | today |
+| **Courtyard by Marriott** | [Finance Host](https://stuket.in/jobs/finance-host-courtyard-by-marriott-no2h5evj?utm_source=github) | see ad | today |
+| **Courtyard by Marriott** | [Demi Chef De Partie (Continental)](https://stuket.in/jobs/demi-chef-de-partie-continental-courtyard-by-marriott-dtunfpf7?utm_source=github) | Bengaluru | today |
+| **Courtyard by Marriott** | [Demi Chef De Partie (Tandoor)](https://stuket.in/jobs/demi-chef-de-partie-tandoor-courtyard-by-marriott-ktydmeer?utm_source=github) | Bengaluru | today |
+| **Courtyard by Marriott** | [Commis (Indian)](https://stuket.in/jobs/commis-indian-courtyard-by-marriott-ug4xgsjp?utm_source=github) | Bengaluru | today |
+| **Courtyard by Marriott** | [Commis (Tandoor)](https://stuket.in/jobs/commis-tandoor-courtyard-by-marriott-n62d3xp3?utm_source=github) | Bengaluru | today |
+| **Courtyard by Marriott** | [Training Executive](https://stuket.in/jobs/training-executive-courtyard-by-marriott-voprsghm?utm_source=github) | Pune | today |
 | **Ingka External** | [Store co-worker I-Part Time-Konanakunte Cross](https://stuket.in/jobs/store-co-worker-i-part-time-konanakunte-cross-ingka-external-a4mdfelp?utm_source=github) | Bengaluru | 1 d |
 | **Fairmont** | [Commis I - Continental Cuisine](https://stuket.in/jobs/commis-i-continental-cuisine-fairmont-gt23rqw3?utm_source=github) | Chennai | 1 d |
 | **Courtyard by Marriott** | [Bartender - JW Marriott Bengaluru Prestige Golfshire Resort & Spa](https://stuket.in/jobs/bartender-jw-marriott-bengaluru-prestige-golfshire-resort-spa-courtyard-by-marriott-nq2k77i5?utm_source=github) | Bengaluru | 1 d |
 | **Courtyard by Marriott** | [Commi Asian](https://stuket.in/jobs/commi-asian-courtyard-by-marriott-c3oark47?utm_source=github) | Mumbai | 1 d |
+| **Courtyard by Marriott** | [Commi](https://stuket.in/jobs/commi-courtyard-by-marriott-chfbmx2o?utm_source=github) | Mumbai | 1 d |
 | **NielsenIQ** | [Training Associate](https://stuket.in/jobs/training-associate-nielseniq-jqv6rbsy?utm_source=github) | Pune | 2 d |
 | **Courtyard by Marriott** | [CDP -Indian](https://stuket.in/jobs/cdp-indian-courtyard-by-marriott-u3f5vfg6?utm_source=github) | Lucknow | 2 d |
 | **Courtyard by Marriott** | [DCDP-INDIAN](https://stuket.in/jobs/dcdp-indian-courtyard-by-marriott-oanaiwa5?utm_source=github) | Lucknow | 2 d |
@@ -531,13 +559,12 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **AGA KHAN RURAL SUPPORT PROGRAMME (INDI** | [Development Organiser (Technical)](https://stuket.in/jobs/development-organiser-technical-aga-khan-rural-support-programme-india-karw7egb?utm_source=github) | Vyara | 3 d |
 | **(Unicent International School - Kondap** | [ICT Teacher Primary (Grades 2-4) - Female](https://stuket.in/jobs/ict-teacher-primary-grades-2-4-female-unicent-international-school-kondapur-br-oo533gln?utm_source=github) | Hyderabad | 3 d |
 | **Fairmont** | [Guest Service Ambassador - Housekeeping](https://stuket.in/jobs/guest-service-ambassador-housekeeping-fairmont-5v6kycl7?utm_source=github) | Udaipur | 5 d |
-| **Courtyard by Marriott** | [Commis - Asian](https://stuket.in/jobs/commis-asian-courtyard-by-marriott-h42f6ni3?utm_source=github) | Dehradun | 5 d |
+| **Courtyard by Marriott** | [Commis - Asian](https://stuket.in/jobs/commis-asian-courtyard-by-marriott-h42f6ni3?utm_source=github) | Dehradun, Bengaluru | 5 d |
 | **Barosi** | [D2C Customer Support](https://stuket.in/jobs/customer-support-sales-barosi-nms5ktxu?utm_source=github) | Gurugram | 5 d |
 | **TTEC** | [Customer Service Representative – English Voice](https://stuket.in/jobs/customer-service-representative-english-voice-ttec-fuczeh5l?utm_source=github) | see ad | 6 d |
 | **TTEC** | [Customer Service Representative](https://stuket.in/jobs/customer-service-representative-ttec-32lbieh6?utm_source=github) | see ad | 6 d |
 | **Mold-Masters** | [Technician Brazing preparation](https://stuket.in/jobs/technician-brazing-preparation-mold-masters-limited-dsxjobhu?utm_source=github) | Coimbatore | 6 d |
 | **Courtyard by Marriott** | [Coord-Housekeeping](https://stuket.in/jobs/coord-housekeeping-courtyard-by-marriott-i5vly6ol?utm_source=github) | Mussoorie | 6 d |
-| **Accenture in India** | [Clinical Data Svs Associate](https://stuket.in/jobs/clinical-data-svs-associate-accenture-in-india-bnl3k6jm?utm_source=github) | Bengaluru | 6 d |
 | **Quantiphi** | [Support Engineers - ML](https://stuket.in/jobs/support-engineers-ml-quantiphi-iwwmiq4s?utm_source=github) | Thiruvananthapuram | 7 d |
 | **Fairmont** | [Demi Chef De Partie @ Ibis Mumbai BKC](https://stuket.in/jobs/demi-chef-de-partie-ibis-mumbai-bkc-fairmont-lugpmj27?utm_source=github) | Mumbai | 7 d |
 | **Fairmont** | [Guest Relation Executive](https://stuket.in/jobs/guest-relation-executive-fairmont-lnrnfqcu?utm_source=github) | Hyderabad | 7 d |
@@ -565,11 +592,12 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Courtyard by Marriott** | [Indian Commis-I](https://stuket.in/jobs/indian-commis-i-courtyard-by-marriott-2fmoy5gg?utm_source=github) | see ad | 9 d |
 | **Courtyard by Marriott** | [Wellness Executive - JW Marriott Bengaluru Prestige Golfshire Resort & Spa](https://stuket.in/jobs/wellness-executive-jw-marriott-bengaluru-prestige-golfshire-resort-spa-courtyard-by-marriott-6vohjrfh?utm_source=github) | Bengaluru | 9 d |
 | **Courtyard by Marriott** | [Learning & Development Associate](https://stuket.in/jobs/learning-development-associate-courtyard-by-marriott-zuxta3os?utm_source=github) | Delhi | 9 d |
-| **Courtyard by Marriott** | [General Cashier](https://stuket.in/jobs/general-cashier-courtyard-by-marriott-zzccspev?utm_source=github) | Pune | 9 d |
+| **Courtyard by Marriott** | [General Cashier](https://stuket.in/jobs/general-cashier-courtyard-by-marriott-zzccspev?utm_source=github) | Pune, Delhi | 9 d |
 | **Cognita Schools** | [Primary -ICT](https://stuket.in/jobs/primary-ict-cognita-schools-wli2azyu?utm_source=github) | see ad | 9 d |
 | **Cognita Schools** | [Assistant Teacher - Primary](https://stuket.in/jobs/assistant-teacher-primary-cognita-schools-2wdt5ok2?utm_source=github) | Hyderabad | 9 d |
 | **Cognita Schools** | [Daycare Teacher](https://stuket.in/jobs/daycare-teacher-cognita-schools-4ewx3ep4?utm_source=github) | Hyderabad | 9 d |
 | **The Antara Foundation** | [Field Coordinator - Chhindwara](https://stuket.in/jobs/field-coordinator-chhindwara-the-antara-foundation-lfgn27x2?utm_source=github) | Morena | 10 d |
+| **Hexaware Technologies** | [Customer Service Domestic Quality Analyst-BPS](https://stuket.in/jobs/customer-service-domestic-quality-analyst-bps-hexaware-technologies-hnfhyw3i?utm_source=github) | see ad | 10 d |
 | **Fluke Corporation** | [Support Analyst](https://stuket.in/jobs/support-analyst-fluke-corporation-ipslp6h2?utm_source=github) | Bengaluru | 10 d |
 | **Fairmont** | [Guest Service Associate @ ibis Thane](https://stuket.in/jobs/guest-service-associate-ibis-thane-fairmont-6kmc65xu?utm_source=github) | Thane | 10 d |
 | **Fairmont** | [Chef De Partie - Indian](https://stuket.in/jobs/chef-de-partie-indian-fairmont-jtmeqp3v?utm_source=github) | Delhi | 10 d |
@@ -586,12 +614,13 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Fairmont** | [Guest Relation Associate - Fairmont Agra](https://stuket.in/jobs/guest-relation-associate-fairmont-agra-fairmont-bds5surs?utm_source=github) | Agra | 12 d |
 | **Fairmont** | [Guest Service Associate Front Office - Fairmont Agra](https://stuket.in/jobs/guest-service-associate-front-office-fairmont-agra-fairmont-pd42j5bn?utm_source=github) | Agra | 12 d |
 | **Fairmont** | [Commis - Fairmont Agra](https://stuket.in/jobs/commis-fairmont-agra-fairmont-324ft2pz?utm_source=github) | Agra | 12 d |
+| **TD SYNNEX** | [Partner Success Specialist](https://stuket.in/jobs/partner-success-specialist-td-synnex-nlrz2uhr?utm_source=github) | Mumbai | 13 d |
 | **Quantiphi** | [Support Engineers - CBE](https://stuket.in/jobs/support-engineers-cbe-quantiphi-wqu7qa3k?utm_source=github) | Thiruvananthapuram | 13 d |
 | **Kotak Securities** | [Technical Manager_Product-Support-Housing Technical Department_Chhatrapati Sambhajinagar](https://stuket.in/jobs/technical-manager-product-support-housing-technical-department-chhatrapati-sambhajinagar-kotak-securities-ltd-ieg3yck4?utm_source=github) | see ad | 13 d |
 | **Kotak Mahindra Bank** | [Technical Manager_Product-Support-Housing Technical Department_Chhatrapati Sambhajinagar](https://stuket.in/jobs/technical-manager-product-support-housing-technical-department-chhatrapati-sambhajinagar-kotak-mahindra-bank-t72dqdzd?utm_source=github) | see ad | 13 d |
 | **GSK** | [Area Medical Advisor, Specialty, Hepatology](https://stuket.in/jobs/area-medical-advisor-specialty-hepatology-gsk-v2e5ydzz?utm_source=github) | Bengaluru | 13 d |
 | **Fairmont** | [Guest Service Associate - F&B - Fairmont Agra](https://stuket.in/jobs/guest-service-associate-f-b-fairmont-agra-fairmont-xh34crjn?utm_source=github) | Agra | 13 d |
-| **Courtyard by Marriott** | [Culinary Associate](https://stuket.in/jobs/culinary-associate-courtyard-by-marriott-vs53cv6g?utm_source=github) | Indore, Mumbai | 13 d |
+| **Courtyard by Marriott** | [Culinary Associate](https://stuket.in/jobs/culinary-associate-courtyard-by-marriott-vs53cv6g?utm_source=github) | Bengaluru, Indore, Mumbai | 13 d |
 | **Courtyard by Marriott** | [Laundry Executive](https://stuket.in/jobs/laundry-executive-courtyard-by-marriott-zacmantk?utm_source=github) | Ahmedabad, Bengaluru, Mumbai | 13 d |
 | **Courtyard by Marriott** | [Housekeeping Executive](https://stuket.in/jobs/housekeeping-executive-courtyard-by-marriott-j76uzrk5?utm_source=github) | Bengaluru, Chennai, Delhi | 13 d |
 | **Cornerstone OnDemand** | [Product Support Specialist](https://stuket.in/jobs/product-support-specialist-cornerstone-ondemand-ydpkvd22?utm_source=github) | Hyderabad, Mumbai, Pune | 13 d |
@@ -603,6 +632,7 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Courtyard by Marriott** | [Guest Service Associate - Food & Beverage Service](https://stuket.in/jobs/guest-service-associate-food-beverage-service-courtyard-by-marriott-crptm7yj?utm_source=github) | Chennai, Kochi | 14 d |
 | **Anglo-Eastern Ship Management** | [QHSE Officer - JR428](https://stuket.in/jobs/qhse-officer-jr428-anglo-eastern-ship-management-jae6xg3j?utm_source=github) | Delhi | 14 d |
 | **The Association of People with Disabil** | [Physiotherapist](https://stuket.in/jobs/physiotherapist-the-association-of-people-with-disability-khcprdp7?utm_source=github) | Anekal, Bengaluru | 15 d |
+| **Increff** | [Integration Support Engineer](https://stuket.in/jobs/integration-support-engineer-increff-7vwoxxbi?utm_source=github) | Bengaluru | 15 d |
 | **Courtyard by Marriott** | [Learning & Development Executive](https://stuket.in/jobs/learning-development-executive-courtyard-by-marriott-qyzzj57k?utm_source=github) | Pune | 15 d |
 | **Courtyard by Marriott** | [Spa Therapist](https://stuket.in/jobs/spa-therapist-courtyard-by-marriott-5emhshsd?utm_source=github) | Chennai, Kochi, Pune | 15 d |
 | **SANeForce** | [Customer Success Executive](https://stuket.in/jobs/customer-success-executive-saneforce-zg3qa2xf?utm_source=github) | Chennai | 16 d |
@@ -620,7 +650,6 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Kotak Mahindra Bank** | [Team Member - MIS_Working Capital_0650_1419_1087461](https://stuket.in/jobs/team-member-mis-working-capital-0650-1419-1087461-kotak-mahindra-bank-hqhpo3k4?utm_source=github) | see ad | 17 d |
 | **Etraveli Group** | [Travel Agent - Firstline](https://stuket.in/jobs/travel-agent-firstline-etraveli-group-uqrjova2?utm_source=github) | Pune, Mumbai | 17 d |
 | **Etraveli Group** | [Travel agent - Schedule change](https://stuket.in/jobs/travel-agent-schedule-change-etraveli-group-6oxfa66t?utm_source=github) | Mumbai, Pune | 17 d |
-| **Courtyard by Marriott** | [Front Office Agent](https://stuket.in/jobs/front-office-agent-courtyard-by-marriott-pahaqza6?utm_source=github) | Pune | 17 d |
 | **Brainwonders** | [Science Teacher (Physics / Chemistry / Biology)](https://stuket.in/jobs/science-teacher-physics-chemistry-biology-brainwonders-72gvmz6y?utm_source=github) | Bengaluru | 17 d |
 | **Brainwonders** | [Mathematics Teacher](https://stuket.in/jobs/mathematics-teacher-brainwonders-hhxnkqz3?utm_source=github) | Bengaluru | 17 d |
 | **Kotak Securities** | [Sky Service Distribution - RM_Sky Channel-Contact Centre Inbound_Noida](https://stuket.in/jobs/sky-service-distribution-rm-sky-channel-contact-centre-inbound-noida-kotak-securities-ltd-q6yif3wk?utm_source=github) | Noida | 18 d |
@@ -640,7 +669,7 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Courtyard by Marriott** | [Sous Chef - Banquet](https://stuket.in/jobs/sous-chef-banquet-courtyard-by-marriott-hrfeapxb?utm_source=github) | see ad | 21 d |
 | **Accenture in India** | [Customer Contact Comms Associate - Messaging](https://stuket.in/jobs/customer-contact-comms-associate-messaging-accenture-in-india-dlqg7w6c?utm_source=github) | Navi Mumbai, Mumbai, Pune | 21 d |
 | **20 Microns** | [Fitter](https://stuket.in/jobs/fitter-20-microns-limited-z3b2v35h?utm_source=github) | Bhuj | 21 d |
-| **Plante Moran** | [Proposal Writer & Coordinator - Mumbai](https://stuket.in/jobs/proposal-writer-coordinator-mumbai-plante-moran-bmqtbl62?utm_source=github) | Mumbai | 22 d |
+| **Plante Moran** | [Proposal Writer & Coordinator - Mumbai](https://stuket.in/jobs/proposal-writer-coordinator-mumbai-plante-moran-bmqtbl62?utm_source=github) | Goregaon, Mumbai | 22 d |
 | **NielsenIQ** | [Digital Content & Learning Technology Specialist](https://stuket.in/jobs/digital-content-learning-technology-specialist-nielseniq-4mqvf4bc?utm_source=github) | Pune | 22 d |
 | **Kotak Securities** | [Sky Service Distribution - RM_Sky Channel-Contact Centre Inbound_Bengaluru](https://stuket.in/jobs/sky-service-distribution-rm-sky-channel-contact-centre-inbound-bengaluru-kotak-securities-ltd-gbe2r3ss?utm_source=github) | see ad | 22 d |
 | **Kotak Securities** | [Technical Manager_Product-Support-Housing Technical Department_Visakhapatnam](https://stuket.in/jobs/technical-manager-product-support-housing-technical-department-visakhapatnam-kotak-securities-ltd-4rtqahqc?utm_source=github) | Visakhapatnam | 22 d |
@@ -649,7 +678,7 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Kotak Mahindra Bank** | [Technical Manager_Product-Support-Housing Technical Department_Visakhapatnam](https://stuket.in/jobs/technical-manager-product-support-housing-technical-department-visakhapatnam-kotak-mahindra-bank-owy66qcx?utm_source=github) | Visakhapatnam | 22 d |
 | **Kotak Mahindra Bank** | [Technical Manager_Product-Support-Housing Technical Department_Ahmedabad](https://stuket.in/jobs/technical-manager-product-support-housing-technical-department-ahmedabad-kotak-mahindra-bank-x4x4f5yh?utm_source=github) | Ahmedabad | 22 d |
 | **Courtyard by Marriott** | [Commis-South](https://stuket.in/jobs/commis-south-courtyard-by-marriott-u6opzd5n?utm_source=github) | Kochi | 22 d |
-| **Courtyard by Marriott** | [Commis Tandoor/Pastry](https://stuket.in/jobs/commis-tandoor-pastry-courtyard-by-marriott-4uo3tzpi?utm_source=github) | see ad | 22 d |
+| **Courtyard by Marriott** | [Housekeeping Associate](https://stuket.in/jobs/housekeeping-associate-courtyard-by-marriott-j44wkweh?utm_source=github) | Bengaluru, Mumbai, Chennai | 22 d |
 | **Gsource Technologies** | [Customer Success Executive](https://stuket.in/jobs/customer-success-executive-gsource-technologies-inc-dqsc4zxd?utm_source=github) | Pune | 23 d |
 | **Kotak Securities** | [Technical Manager_Product-Support-Housing Technical Department_Chennai](https://stuket.in/jobs/technical-manager-product-support-housing-technical-department-chennai-kotak-securities-ltd-f6r6owk2?utm_source=github) | Chennai | 24 d |
 | **Kotak Mahindra Bank** | [Technical Manager_Product-Support-Housing Technical Department_Chennai](https://stuket.in/jobs/technical-manager-product-support-housing-technical-department-chennai-kotak-mahindra-bank-4f2mnp3u?utm_source=github) | Chennai | 24 d |
@@ -663,18 +692,19 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **THF** | [Social Protection Officer](https://stuket.in/jobs/social-protection-officer-thf-cxtvsptf?utm_source=github) | Hoshiarpur, Alwar | 27 d |
 | **NetCom Learning** | [Customer Success Executive](https://stuket.in/jobs/customer-success-executive-netcom-learning-u7yixmmm?utm_source=github) | Delhi, Gandhinagar | 27 d |
 | **Fairmont** | [Commis I - Western](https://stuket.in/jobs/commis-i-western-fairmont-oe762y3d?utm_source=github) | Gandhinagar | 27 d |
-| **Courtyard by Marriott** | [COMMIS-CONTINENTAL](https://stuket.in/jobs/commis-continental-courtyard-by-marriott-uuc6kqmm?utm_source=github) | Shillong | 27 d |
+| **Courtyard by Marriott** | [COMMIS-CONTINENTAL](https://stuket.in/jobs/commis-continental-courtyard-by-marriott-uuc6kqmm?utm_source=github) | Shillong, Bengaluru | 27 d |
 | **Courtyard by Marriott** | [Guest Service Associate - F&B Service](https://stuket.in/jobs/guest-service-associate-f-b-service-courtyard-by-marriott-eeilqmp3?utm_source=github) | Hyderabad, Bengaluru, Chennai | 27 d |
 | **Courtyard by Marriott** | [Training & Development Executive](https://stuket.in/jobs/training-development-executive-courtyard-by-marriott-vwp2bvlc?utm_source=github) | Bengaluru | 27 d |
 | **ADP** | [Majors BPO Buffer 172821](https://stuket.in/jobs/majors-bpo-buffer-172821-adp-bmukpvmb?utm_source=github) | Hyderabad, Pune | 27 d |
 | **ixigo** | [Executive - Customer Experience](https://stuket.in/jobs/executive-customer-experience-ixigo-lcfiq62b?utm_source=github) | Gurugram | 28 d |
 | **Veradigm®** | [Associate Support Consultant](https://stuket.in/jobs/associate-support-consultant-veradigm-r-2q3lopds?utm_source=github) | Pune | 28 d |
 | **Fairmont** | [Guest Service Associate - F&B service](https://stuket.in/jobs/guest-service-associate-f-b-service-fairmont-4b3ftfci?utm_source=github) | Lucknow, Chennai, Candolim | 28 d |
-| **Courtyard by Marriott** | [Front Office Executive](https://stuket.in/jobs/front-office-executive-courtyard-by-marriott-ncw6nacw?utm_source=github) | Hyderabad, Bengaluru, Mumbai | 28 d |
+| **Courtyard by Marriott** | [Front Office Executive](https://stuket.in/jobs/front-office-executive-courtyard-by-marriott-ncw6nacw?utm_source=github) | Hyderabad, Agra, Ahmedabad | 28 d |
 | **Accenture in India** | [Trust & Safety Associate](https://stuket.in/jobs/trust-safety-associate-accenture-in-india-vwytgdna?utm_source=github) | Hyderabad, Navi Mumbai, Bengaluru | 28 d |
 | **THF** | [Health Educator](https://stuket.in/jobs/health-educator-thf-cdvx76ep?utm_source=github) | Alwar | 29 d |
 | **Kotak Securities** | [Technical Manager_Product-Support_0627_1780_1015701_HRR](https://stuket.in/jobs/technical-manager-product-support-0627-1780-1015701-hrr-kotak-securities-ltd-slz3itgc?utm_source=github) | Pune, Nagpur, Nashik | 29 d |
 | **Kotak Mahindra Bank** | [Technical Manager_Product-Support_0627_1780_1015701_HRR](https://stuket.in/jobs/technical-manager-product-support-0627-1780-1015701-hrr-kotak-mahindra-bank-iek3upyc?utm_source=github) | Pune, Nagpur, Nashik | 29 d |
+| **Fairmont** | [GSA Food & Beverage](https://stuket.in/jobs/gsa-food-beverage-fairmont-qwvupp2d?utm_source=github) | Coimbatore | 29 d |
 | **Fairmont** | [Commi I Tandoor](https://stuket.in/jobs/commi-i-tandoor-fairmont-z3hlefyq?utm_source=github) | Lucknow | 29 d |
 | **Fairmont** | [Commi I Indian](https://stuket.in/jobs/commi-i-indian-fairmont-6byywrcx?utm_source=github) | Lucknow | 29 d |
 | **Fairmont** | [Commi I Bakery](https://stuket.in/jobs/commi-i-bakery-fairmont-mt7ka2o7?utm_source=github) | Lucknow | 29 d |
@@ -695,16 +725,17 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **The Cigna Group** | [Pharma Claims Representative](https://stuket.in/jobs/pharma-claims-representative-the-cigna-group-v4j2ljuy?utm_source=github) | Bengaluru | 34 d |
 | **Cigna Healthcare** | [Pharma Claims Representative](https://stuket.in/jobs/pharma-claims-representative-cigna-healthcare-ghyx7m2a?utm_source=github) | Bengaluru | 34 d |
 | **Fairmont** | [Security Associate (FTC)](https://stuket.in/jobs/security-associate-ftc-fairmont-omw7fjsg?utm_source=github) | Hyderabad | 35 d |
-| **Courtyard by Marriott** | [Guest Relations Executive](https://stuket.in/jobs/guest-relations-executive-courtyard-by-marriott-hfuitnbp?utm_source=github) | Bhopal, Ahmedabad, Bengaluru | 35 d |
+| **Courtyard by Marriott** | [Guest Relations Executive](https://stuket.in/jobs/guest-relations-executive-courtyard-by-marriott-hfuitnbp?utm_source=github) | Bhopal, Mahabaleshwar, Ahmedabad | 35 d |
 | **Accenture in India** | [Customer Service Associate](https://stuket.in/jobs/customer-service-associate-accenture-in-india-on6wro35?utm_source=github) | Gurugram, Chennai, Bengaluru | 35 d |
 | **Fairmont** | [Reservations Executive](https://stuket.in/jobs/reservations-executive-fairmont-ryq726yp?utm_source=github) | Mumbai, Jaipur, Hyderabad | 37 d |
-| **Courtyard by Marriott** | [Events Executive](https://stuket.in/jobs/events-executive-courtyard-by-marriott-qaulhydd?utm_source=github) | Pune, Surat, Mumbai | 37 d |
+| **Courtyard by Marriott** | [Events Executive](https://stuket.in/jobs/events-executive-courtyard-by-marriott-qaulhydd?utm_source=github) | Pune, Surat | 37 d |
 | **The Association of People with Disabil** | [Trainer – Employer Led Training](https://stuket.in/jobs/trainer-employer-led-training-the-association-of-people-with-disability-hrbjlsfl?utm_source=github) | Pune | 38 d |
 | **Kotak Securities** | [Sky Service Distribution - RM_Sky Channel_0109_1461_1004333](https://stuket.in/jobs/sky-service-distribution-rm-sky-channel-0109-1461-1004333-kotak-securities-ltd-hsito3hz?utm_source=github) | see ad | 38 d |
 | **Kotak Mahindra Bank** | [Sky Service Distribution - RM_Sky Channel_0109_1461_1004333](https://stuket.in/jobs/sky-service-distribution-rm-sky-channel-0109-1461-1004333-kotak-mahindra-bank-zuycu4oa?utm_source=github) | see ad | 38 d |
 | **Courtyard by Marriott** | [Commi - Continential](https://stuket.in/jobs/commi-continential-courtyard-by-marriott-my7jntsj?utm_source=github) | Belagavi | 38 d |
 | **Courtyard by Marriott** | [F&B Service - Associate](https://stuket.in/jobs/f-b-service-associate-courtyard-by-marriott-rxsrrzvh?utm_source=github) | Chennai, Jaipur, Ahmedabad | 38 d |
 | **KS Bakers** | [Store Executive](https://stuket.in/jobs/store-executive-ks-bakers-bidqtups?utm_source=github) | Hyderabad | 40 d |
+| **Fairmont** | [GSA-Housekeeping](https://stuket.in/jobs/gsa-housekeeping-fairmont-s5lwlwhp?utm_source=github) | Panjim, Vagator, Hyderabad | 40 d |
 | **Conneqt** | [Customer Relationship Executive](https://stuket.in/jobs/customer-relationship-executive-conneqt-gupdfzpr?utm_source=github) | Coimbatore, Vijayawada, Indore | 40 d |
 | **Study Group** | [Conversions Advisor](https://stuket.in/jobs/conversions-advisor-study-group-gglzwbqu?utm_source=github) | Noida | 41 d |
 | **Kotak Securities** | [Technical Manager_Product-Support-Housing Technical Department_Hyderabad](https://stuket.in/jobs/technical-manager-product-support-housing-technical-department-hyderabad-kotak-securities-ltd-miaraok4?utm_source=github) | Hyderabad | 41 d |
@@ -714,14 +745,9 @@ Last update: 31 December 2026, 8:03 am (IST) · [Back to the list for freshers a
 | **Courtyard by Marriott** | [Spa Therapist (Expat)](https://stuket.in/jobs/spa-therapist-expat-courtyard-by-marriott-q4rtseej?utm_source=github) | see ad | 41 d |
 | **CloudLIMS** | [Jr. Implementation Specialist](https://stuket.in/jobs/jr-implementation-specialist-cloudlims-hjthqk75?utm_source=github) | Indore | 41 d |
 | **Accenture in India** | [Workforce Services Associate](https://stuket.in/jobs/workforce-services-associate-accenture-in-india-jsvf6sz2?utm_source=github) | Bengaluru, Navi Mumbai | 41 d |
+| **Unity** | [Travel Specialist](https://stuket.in/jobs/travel-specialist-unity-4x555ipw?utm_source=github) | Bengaluru | 42 d |
+| **Hexaware Technologies** | [Telecom Team Member-BPS](https://stuket.in/jobs/telecom-team-member-bps-hexaware-technologies-yjjuhpjy?utm_source=github) | see ad | 42 d |
 | **Courtyard by Marriott** | [Commis I - Cafeteria & Banquets](https://stuket.in/jobs/commis-i-cafeteria-banquets-courtyard-by-marriott-wz25ga6a?utm_source=github) | Agra, Chennai, Kochi | 42 d |
 | **Accenture in India** | [Customer Service Associate - Messaging](https://stuket.in/jobs/customer-service-associate-messaging-accenture-in-india-vhc4662x?utm_source=github) | Bengaluru | 43 d |
 | **StayVista** | [Female Massage Therapist](https://stuket.in/jobs/female-massage-therapist-stayvista-o5dgj2bn?utm_source=github) | Lonavla | 44 d |
 | **Ethos** | [Brand Reputation Associate](https://stuket.in/jobs/brand-reputation-associate-ethos-kickbgaz?utm_source=github) | Bengaluru | 44 d |
-| **YRG** | [Counsellor – Opioid Substitution Therapy (OST)](https://stuket.in/jobs/counsellor-opioid-substitution-therapy-ost-yrg-qhiu4izw?utm_source=github) | Aizawl | 45 d |
-| **PriceLabs** | [Revenue Analyst (Customer-facing)](https://stuket.in/jobs/revenue-analyst-customer-facing-pricelabs-j7ynvu6v?utm_source=github) | Delhi | 45 d |
-| **Fairmont** | [GSA - Food & Beverage](https://stuket.in/jobs/gsa-food-beverage-fairmont-zdbv5hjf?utm_source=github) | Vijayawada, Coimbatore | 45 d |
-| **Fairmont** | [Guest Relations Associate - Front Office](https://stuket.in/jobs/guest-relations-associate-front-office-fairmont-ksrphetb?utm_source=github) | Visakhapatnam | 45 d |
-| **Courtyard by Marriott** | [Mixologist](https://stuket.in/jobs/mixologist-courtyard-by-marriott-iieczbca?utm_source=github) | Mumbai | 45 d |
-| **Courtyard by Marriott** | [Events Cordinator](https://stuket.in/jobs/events-cordinator-courtyard-by-marriott-pwdd6tby?utm_source=github) | see ad | 45 d |
-| **Courtyard by Marriott** | [Culinary Associate (Pan Asian)](https://stuket.in/jobs/culinary-associate-pan-asian-courtyard-by-marriott-mn6dylkj?utm_source=github) | Mumbai | 45 d |
