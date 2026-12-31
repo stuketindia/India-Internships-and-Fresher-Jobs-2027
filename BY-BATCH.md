@@ -1,8 +1,8 @@
 # India: jobs that name your batch (2027, 2026, 2025, 2024)
 
-**227 open jobs and internships in India whose ad names a year of passing out: [2027 batch](#2027-batch) (39) · [2026 batch](#2026-batch) (188) · [2025 batch](#2025-batch) (164) · [2024 batch](#2024-batch) (115)**
+**226 open jobs and internships in India whose ad names a year of passing out: [2027 batch](#2027-batch) (38) · [2026 batch](#2026-batch) (187) · [2025 batch](#2025-batch) (164) · [2024 batch](#2024-batch) (115)**
 
-Last update: 31 December 2026, 6:41 pm (IST) · [Back to the internships and fresher jobs](README.md) · [Walk-in interviews](WALK-INS.md)
+Last update: 31 December 2026, 7:44 pm (IST) · [Back to the internships and fresher jobs](README.md) · [Walk-in interviews](WALK-INS.md)
 
 - **Which ones are for you?** [Drop your CV](https://stuket.in/onboarding?utm_source=github&utm_medium=list&utm_campaign=matches_batch) and see the open jobs that fit it, with a percentage for each. 30 seconds, free, no form.
 - A program reads the ads of company career pages and job sites and keeps those that say "2026 batch", "2025 pass out" or similar. Read the ad before you apply: many also want a certain degree, marks or a city.
@@ -20,7 +20,6 @@ Last update: 31 December 2026, 6:41 pm (IST) · [Back to the internships and fre
 | **WTW** | [Early Careers: 2027 Graduate Actuarial Analyst - Retirement Consulting-Gurugram](https://stuket.in/jobs/early-careers-2027-graduate-actuarial-analyst-retirement-consulting-gurugram-wtw-w3tg7a2h?utm_source=github&utm_campaign=batch) | Gurugram | 2027 | 6 d |
 | **Nxtwave Disruptive Technologies** | [Artificial Intelligence Engineer](https://stuket.in/jobs/artificial-intelligence-engineer-nxtwave-disruptive-technologies-ubtqqwuh?utm_source=github&utm_campaign=batch) | Ahmedabad | 2025 to 2027 | 7 d |
 | **Loyalty Juggernaut** | [Marketing and Communications Specialist (Campus Hiring, Batch of 2027)](https://stuket.in/jobs/marketing-and-communications-specialist-campus-hiring-batch-of-2027-loyalty-juggernaut-zd2sksec?utm_source=github&utm_campaign=batch) | Hyderabad | 2027 | 10 d |
-| **Capgemini** | [Software Engineer (Capgemini Exceller 2026-27 Dev Commit / Alpha Stack)](https://stuket.in/jobs/software-engineer-capgemini-exceller-2026-27-dev-commit-alpha-stack-capgemini-3tuh3ohk?utm_source=github&utm_campaign=batch) | India | 2026, 2027 | 12 d |
 | **Mahindra Research Valley** | [Engineer Trainee](https://stuket.in/jobs/engineer-trainee-mahindra-research-valley-fcjuxna5?utm_source=github&utm_campaign=batch) | Chennai | 2027 | 12 d |
 | **Exide Industries** | [Management Trainee Human Resources](https://stuket.in/jobs/management-trainee-human-resources-exide-industries-limited-aaovvapp?utm_source=github&utm_campaign=batch) | Kolkata | 2026, 2027 | 14 d |
 | **General Mills** | [F27 Commerce Graduate Interns](https://stuket.in/jobs/f27-commerce-graduate-interns-general-mills-fpyj3ks7?utm_source=github&utm_campaign=batch) | Powai | 2027 | 15 d |
@@ -93,7 +92,6 @@ Last update: 31 December 2026, 6:41 pm (IST) · [Back to the internships and fre
 | **Muthoot Capital Services** | [Branch Gold Loan Executive](https://stuket.in/jobs/branch-gold-loan-executive-muthoot-capital-services-saeihyhn?utm_source=github&utm_campaign=batch) | Hyderabad | 2023 to 2026 | 12 d |
 | **Muthoot Capital Services** | [Business Developer -Internship](https://stuket.in/jobs/business-developer-internship-muthoot-capital-services-i4ubjzph?utm_source=github&utm_campaign=batch) | Pune | 2024 to 2026 | 12 d |
 | **Sagility** | [Mega Walk-in Drive For Freshers in Sagility - Non Voice Coimbatore](https://stuket.in/jobs/mega-walk-in-drive-for-freshers-in-sagility-non-voice-coimbatore-sagility-7u4tqtz2?utm_source=github&utm_campaign=batch) | Coimbatore | 2024 to 2026 | 12 d |
-| **Capgemini** | [Software Engineer (Capgemini Exceller 2026-27 Dev Commit / Alpha Stack)](https://stuket.in/jobs/software-engineer-capgemini-exceller-2026-27-dev-commit-alpha-stack-capgemini-3tuh3ohk?utm_source=github&utm_campaign=batch) | India | 2026, 2027 | 12 d |
 | **Muthoot Finance** | [Internship Trainee](https://stuket.in/jobs/internship-trainee-muthoot-finance-orhul3wv?utm_source=github&utm_campaign=batch) | Tumakuru | 2024 to 2026 | 14 d |
 | **The Muthoot Group** | [Home Loan Officer](https://stuket.in/jobs/home-loan-officer-the-muthoot-group-sebnusxw?utm_source=github&utm_campaign=batch) | Ahmedabad | 2024 to 2026 | 14 d |
 | **Exide Industries** | [Management Trainee Human Resources](https://stuket.in/jobs/management-trainee-human-resources-exide-industries-limited-aaovvapp?utm_source=github&utm_campaign=batch) | Kolkata | 2026, 2027 | 14 d |
