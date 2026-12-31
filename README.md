@@ -2,9 +2,11 @@
 
 **434 jobs for freshers and 123 internships at 229 companies, open now. Every one comes from the company's own career page. Updated every day.**
 
-Last update: 31 December 2026, 8:28 pm (IST) · American Express, Razorpay, Johnson Controls, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe and more
+Last update: 31 December 2026, 8:47 pm (IST) · American Express, Razorpay, Johnson Controls, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe and more
 
 [Internships](#internships) (123) · [Software](#software) (12) · [Data and AI](#data-and-ai) (14) · [Testing and QA](#testing-and-qa) (3) · [IT support, cloud, network, security](#it-support-cloud-network-security) (21) · [Core engineering](#core-engineering) (45) · [Design and product](#design-and-product) (20) · [Finance and accounts](#finance-and-accounts) (54) · [Marketing and sales](#marketing-and-sales) (45) · [HR, operations, administration](#hr-operations-administration) (100) · [Support, hotels, health and more](#support-hotels-health-and-more) (120)
+
+**New:** [Off-campus hiring, who is open and who is closed](OFF-CAMPUS-STATUS.md): Cognizant, Accenture, TCS, Infosys, IBM and more, read on their own pages
 
 **More pages:** [Jobs that name your batch: 2027, 2026, 2025](BY-BATCH.md) · [CA articleship and industrial training, by city](CA-ARTICLESHIP.md) · [Walk-in interviews this week](WALK-INS.md), with date, time and address · [13 more for freshers with a master's degree](#for-freshers-with-a-masters-degree) · [695 jobs that ask for one year](ONE-YEAR.md)
 
