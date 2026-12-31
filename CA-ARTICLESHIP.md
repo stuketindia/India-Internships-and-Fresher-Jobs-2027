@@ -2,13 +2,13 @@
 
 **201 openings for CA, CMA and CS students, by city, with the stipend where the ad names it. Updated every day.**
 
-Last update: 31 December 2026, 4:52 pm (IST) · [Fresher jobs and internships](README.md) · [Jobs that name your batch](BY-BATCH.md)
+Last update: 31 December 2026, 5:32 pm (IST) · [Fresher jobs and internships](README.md) · [Jobs that name your batch](BY-BATCH.md)
 
 [Industrial training and CA internships in companies](#industrial-training-and-ca-internships-in-companies) (44) · [Delhi NCR](#delhi-ncr) (29) · [Mumbai and Thane](#mumbai-and-thane) (16) · [Bengaluru](#bengaluru) (16) · [Hyderabad](#hyderabad) (4) · [Pune](#pune) (8) · [Gujarat](#gujarat) (16) · [Kolkata and West Bengal](#kolkata-and-west-bengal) (6) · [Chennai and Tamil Nadu](#chennai-and-tamil-nadu) (3) · [Rajasthan](#rajasthan) (2) · [Kerala](#kerala) (3) · [Uttar Pradesh](#uttar-pradesh) (2) · [Madhya Pradesh](#madhya-pradesh) (1) · [Rest of Maharashtra](#rest-of-maharashtra) (10) · [Other places](#other-places) (11) · [CMA and CS training](#cma-and-cs-training) (30)
 
 - The ads come from company career pages and job sites, from the last 30 days. A link opens the full ad on [Stuket](https://stuket.in?utm_source=github&utm_campaign=ca), without an account.
 - Industrial training, ICAI's rules: 9 to 12 months in the second year of practical training (new scheme), at least ₹15,000 a month, and you tell your principal at least three months before you start. Sources: [ICAI's answers on articleship](https://icai-call-sahayata.icai.org/wp-content/uploads/2025/03/Articleship-FAQ-NEW-20-08-2024-2.pdf), [rules since January 2026](https://taxguru.in/chartered-accountant/icai-revises-industrial-training-empanelment-criteria-1st-january-2026.html).
-- Most companies want both groups of CA Inter. Read the ad first.
+- Some companies want both groups of CA Inter cleared. Read the ad before you apply.
 - **New places by mail or Telegram:** open [this search](https://stuket.in/jobs?q=articleship&countries=IN&utm_source=github&utm_campaign=ca_alert), add your city, and press "Save this search" in the filters. Free, with an account.
 - Never pay anybody for an articleship.
 
