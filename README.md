@@ -6,7 +6,7 @@ Last update: 31 December 2026, 8:03 am (IST) · American Express, Razorpay, John
 
 [Internships](#internships) (113) · [Software](#software) (12) · [Data and AI](#data-and-ai) (13) · [Testing and QA](#testing-and-qa) (4) · [IT support, cloud, network, security](#it-support-cloud-network-security) (20) · [Core engineering](#core-engineering) (41) · [Design and product](#design-and-product) (20) · [Finance and accounts](#finance-and-accounts) (51) · [Marketing and sales](#marketing-and-sales) (42) · [HR, operations, administration](#hr-operations-administration) (99) · [Support, hotels, health and more](#support-hotels-health-and-more) (115)
 
-**More pages:** [Jobs that name your batch: 2027, 2026, 2025](BY-BATCH.md) · [Walk-in interviews this week](WALK-INS.md), with date, time and address · [14 more for freshers with a master's degree](#for-freshers-with-a-masters-degree) · [670 jobs that ask for one year](ONE-YEAR.md)
+**More pages:** [Jobs that name your batch: 2027, 2026, 2025](BY-BATCH.md) · [CA articleship and industrial training, by city](CA-ARTICLESHIP.md) · [Walk-in interviews this week](WALK-INS.md), with date, time and address · [14 more for freshers with a master's degree](#for-freshers-with-a-masters-degree) · [670 jobs that ask for one year](ONE-YEAR.md)
 
 - No account needed. A link opens the full ad on [Stuket](https://stuket.in?utm_source=github); "Apply" there leads to the company's own page.
 - "Freshers" means the ad itself says so: fresher, fresh graduate, no experience needed, 0 years, trainee or apprentice. A program reads the ads, so check yours before you apply, and [tell us](../../issues) when something is wrong or a company is missing.
