@@ -1,10 +1,10 @@
 # CA articleship and industrial training vacancies in India, open now
 
-**186 openings for CA, CMA and CS students, by city, with the stipend where the ad names it. Updated every day.**
+**217 openings for CA, CMA and CS students, by city, with the stipend where the ad names it. Updated every day.**
 
-Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](README.md) · [Jobs that name your batch](BY-BATCH.md)
+Last update: 31 December 2026, 4:40 pm (IST) · [Fresher jobs and internships](README.md) · [Jobs that name your batch](BY-BATCH.md)
 
-[Industrial training in companies](#industrial-training-in-companies) (42) · [Delhi NCR](#delhi-ncr) (23) · [Mumbai and Thane](#mumbai-and-thane) (13) · [Bengaluru](#bengaluru) (19) · [Hyderabad](#hyderabad) (5) · [Pune](#pune) (9) · [Gujarat](#gujarat) (15) · [Kolkata and West Bengal](#kolkata-and-west-bengal) (5) · [Chennai and Tamil Nadu](#chennai-and-tamil-nadu) (4) · [Rajasthan](#rajasthan) (2) · [Kerala](#kerala) (2) · [Uttar Pradesh](#uttar-pradesh) (1) · [Madhya Pradesh](#madhya-pradesh) (1) · [Rest of Maharashtra](#rest-of-maharashtra) (11) · [Other places](#other-places) (10) · [CMA and CS training](#cma-and-cs-training) (24)
+[Industrial training in companies](#industrial-training-in-companies) (42) · [Delhi NCR](#delhi-ncr) (33) · [Mumbai and Thane](#mumbai-and-thane) (21) · [Bengaluru](#bengaluru) (20) · [Hyderabad](#hyderabad) (5) · [Pune](#pune) (11) · [Gujarat](#gujarat) (18) · [Kolkata and West Bengal](#kolkata-and-west-bengal) (6) · [Chennai and Tamil Nadu](#chennai-and-tamil-nadu) (5) · [Rajasthan](#rajasthan) (2) · [Kerala](#kerala) (3) · [Uttar Pradesh](#uttar-pradesh) (2) · [Madhya Pradesh](#madhya-pradesh) (1) · [Rest of Maharashtra](#rest-of-maharashtra) (12) · [Other places](#other-places) (11) · [CMA and CS training](#cma-and-cs-training) (25)
 
 - The ads come from company career pages and job sites, from the last 30 days. A link opens the full ad on [Stuket](https://stuket.in?utm_source=github&utm_campaign=ca), without an account.
 - For industrial training most companies want both groups of CA Inter and a place in your last year of articleship. Read the ad first.
@@ -30,8 +30,8 @@ Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](R
 | **SKF Group** | [CA Industrial Trainee](https://stuket.in/jobs/ca-industrial-trainee-skf-group-mt4ivtip?utm_source=github&utm_campaign=ca) | Pune |  | 7 d |
 | **Glean** | [CA Industrial Trainee](https://stuket.in/jobs/ca-industrial-trainee-glean-zfsd4yph?utm_source=github&utm_campaign=ca) | Bengaluru |  | 7 d |
 | **HSBC** | [CA Industrial Trainee](https://stuket.in/jobs/ca-industrial-trainee-hsbc-eyi3w75t?utm_source=github&utm_campaign=ca) | Bengaluru |  | 7 d |
-| **HSBC** | [CA Industrial Trainee](https://stuket.in/jobs/ca-industrial-trainee-hsbc-fh37jrsv?utm_source=github&utm_campaign=ca) | Maharashtra |  | 7 d |
 | **EY** | [Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls -](https://stuket.in/jobs/industrial-trainee-business-consulting-risk-national-cns-risk-process-controls-new-del-ey-gn2jheef?utm_source=github&utm_campaign=ca) | Delhi |  | 7 d |
+| **HSBC** | [CA Industrial Trainee](https://stuket.in/jobs/ca-industrial-trainee-hsbc-fh37jrsv?utm_source=github&utm_campaign=ca) | Maharashtra |  | 7 d |
 | **EY** | [Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process Controls - N](https://stuket.in/jobs/industrial-trainee-business-consulting-risk-national-cns-risk-process-controls-new-del-ernst-young-f4nr3j3z?utm_source=github&utm_campaign=ca) | Delhi |  | 7 d |
 | **Navi** | [Industrial Trainee](https://stuket.in/jobs/industrial-trainee-navi-lr2sotf3?utm_source=github&utm_campaign=ca) | Bengaluru |  | 8 d |
 | **Majestic Basmati Rice** | [Company Secretary (ICSI) – Industrial Trainee](https://stuket.in/jobs/company-secretary-icsi-industrial-trainee-majestic-basmati-rice-pvt-ltd-j75u33fz?utm_source=github&utm_campaign=ca) | Bhopal | as per the institute | 8 d |
@@ -65,8 +65,11 @@ Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](R
 | **Rrayze Business Solutions** | [Articled Assistant](https://stuket.in/jobs/articled-assistant-rrayze-business-solutions-cwzvfuao?utm_source=github&utm_campaign=ca) | Gurugram |  | 1 d |
 | **KGMC India** | [CA Articled Trainee](https://stuket.in/jobs/ca-articled-trainee-kgmc-india-vitqnxgl?utm_source=github&utm_campaign=ca) | Gurugram |  | 2 d |
 | **Suraj Garg And Associates** | [CA Article Assistants Both Groups Cleared](https://stuket.in/jobs/ca-article-assistants-both-groups-cleared-suraj-garg-and-associates-chartered-accountants-z2vwnh7y?utm_source=github&utm_campaign=ca) | Delhi |  | 2 d |
+| **MANV and Associates** | [Articled Assistant](https://stuket.in/jobs/articled-assistant-manv-and-associates-rjxlha7q?utm_source=github&utm_campaign=ca) | Gurgaon |  | 3 d |
 | **Suraj Garg and Associates** | [CA Article Assistants – Both Groups Cleared](https://stuket.in/jobs/ca-article-assistants-both-groups-cleared-suraj-garg-and-associates-chartered-accountants-iblqcci6?utm_source=github&utm_campaign=ca) | New Delhi |  | 3 d |
+| **R&A Associates** | [Accountant (Articleship)](https://stuket.in/jobs/accountant-articleship-r-a-associates-fkjxirqy?utm_source=github&utm_campaign=ca) | Faridabad |  | 3 d |
 | **Bubber Jindal & Co (Chartered Accountant Fir** | [CA Article Assistant](https://stuket.in/jobs/ca-article-assistant-bubber-jindal-co-chartered-accountant-firm-ksptt36b?utm_source=github&utm_campaign=ca) | Delhi |  | 3 d |
+| **Saawariya & Co** | [CA Article Trainee](https://stuket.in/jobs/ca-article-trainee-saawariya-co-rwj3mf5d?utm_source=github&utm_campaign=ca) | Delhi |  | 3 d |
 | **Cusec Consulting LLP** | [CA Article Assistant](https://stuket.in/jobs/ca-article-assistant-cusec-consulting-llp-mx6uukuv?utm_source=github&utm_campaign=ca) | Gurugram |  | 4 d |
 | **Anshit Singhal & Associates** | [Articled Assistant](https://stuket.in/jobs/articled-assistant-anshit-singhal-associates-5yg7m3cl?utm_source=github&utm_campaign=ca) | Noida |  | 5 d |
 | **R Shyam and Associates** | [CA Article Trainee](https://stuket.in/jobs/ca-article-trainee-r-shyam-and-associates-6tvfq3in?utm_source=github&utm_campaign=ca) | Delhi |  | 7 d |
@@ -75,34 +78,49 @@ Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](R
 | **KGMC India** | [CA Article](https://stuket.in/jobs/ca-article-kgmc-india-czl3u5sz?utm_source=github&utm_campaign=ca) | Gurugram |  | 7 d |
 | **S.K. Bajpai & Company** | [Article Trainee](https://stuket.in/jobs/article-trainee-s-k-bajpai-company-vvpzqkdk?utm_source=github&utm_campaign=ca) | Noida |  | 7 d |
 | **D. P. Kapoor & Co** | [Article Assistant](https://stuket.in/jobs/article-assistant-d-p-kapoor-co-chartered-accountants-3leqplzy?utm_source=github&utm_campaign=ca) | Delhi |  | 7 d |
+| **MSDK and COMPANY** | [Articled Assistant](https://stuket.in/jobs/articled-assistant-msdk-and-company-ojxsbzr2?utm_source=github&utm_campaign=ca) | Delhi |  | 8 d |
 | **Kaks Financial Management Consultancy** | [CA Article Assistant](https://stuket.in/jobs/ca-article-assistant-kaks-financial-management-consultancy-jtwdqduj?utm_source=github&utm_campaign=ca) | Delhi |  | 8 d |
 | **CoSage Advisors** | [Article Trainee](https://stuket.in/jobs/article-trainee-cosage-advisors-qifyhqcc?utm_source=github&utm_campaign=ca) | Noida |  | 8 d |
+| **S A Shrivastav & Co** | [Accountant (Articleship)](https://stuket.in/jobs/accountant-articleship-s-a-shrivastav-co-bqotyffz?utm_source=github&utm_campaign=ca) | Noida |  | 8 d |
 | **NumberTree LLP** | [CA Article Trainee](https://stuket.in/jobs/ca-article-trainee-numbertree-llp-g56ild23?utm_source=github&utm_campaign=ca) | Delhi | ₹10,000 | 8 d |
+| **ASA** | [Article Trainee - Expat Tax](https://stuket.in/jobs/article-trainee-expat-tax-asa-mtxpjkhr?utm_source=github&utm_campaign=ca) | Delhi |  | 8 d |
 | **D R S G and Associates LLP** | [CA Articleship Trainee - Accounting & Reporting](https://stuket.in/jobs/ca-articleship-trainee-accounting-reporting-d-r-s-g-and-associates-llp-6jsd55qa?utm_source=github&utm_campaign=ca) | Delhi |  | 9 d |
 | **InCorp India** | [CA Articleship - IBC](https://stuket.in/jobs/ca-articleship-ibc-incorp-india-jycq2vgj?utm_source=github&utm_campaign=ca) | Delhi |  | 9 d |
+| **D Y P Jain And Co. Llp** | [Article Trainee](https://stuket.in/jobs/article-trainee-d-y-p-jain-and-co-llp-chartered-accountants-nmsuyeus?utm_source=github&utm_campaign=ca) | Delhi |  | 13 d |
 | **Getmyca consulants** | [CA Article Assistant](https://stuket.in/jobs/ca-article-assistant-getmyca-consulants-private-limited-33y52fqg?utm_source=github&utm_campaign=ca) | Delhi |  | 14 d |
 | **Pabs & Co** | [CA Article Trainee](https://stuket.in/jobs/ca-article-trainee-pabs-co-xamkn3jc?utm_source=github&utm_campaign=ca) | Delhi |  | 14 d |
 | **Masar & Co** | [CA Article Assistant](https://stuket.in/jobs/ca-article-assistant-masar-co-dlakj73w?utm_source=github&utm_campaign=ca) | Noida | ₹10,000 | 14 d |
+| **Letscreatecompany.Com** | [Company Secretary Intern](https://stuket.in/jobs/company-secretary-intern-letscreatecompany-com-a6uwmr6z?utm_source=github&utm_campaign=ca) | Noida |  | 14 d |
 | **Vidhistha Ventures Edge** | [Required CA Articles Trainee for Greater Kailash-1 Delhi](https://stuket.in/jobs/required-ca-articles-trainee-for-greater-kailash-1-delhi-vidhistha-ventures-edge-j36exzsv?utm_source=github&utm_campaign=ca) | Delhi | ₹12,000 | 17 d |
 | **Vidhistha Ventures Edge** | [Required CA Article Trainees for Sector 142 Noida](https://stuket.in/jobs/required-ca-article-trainees-for-sector-142-noida-vidhistha-ventures-edge-4co4clku?utm_source=github&utm_campaign=ca) | Noida | ₹12,000 | 17 d |
+| **Rakchamps & Co. Llp** | [Article TraineesCA Final](https://stuket.in/jobs/article-traineesca-final-rakchamps-co-llp-pmaxbtnn?utm_source=github&utm_campaign=ca) | Delhi |  | 23 d |
+| **Batra & Associates** | [CA Article Trainee](https://stuket.in/jobs/ca-article-trainee-batra-associates-6y64rdrj?utm_source=github&utm_campaign=ca) | Noida |  | 24 d |
 
 ## Mumbai and Thane
 
 | Firm or company | Opening | Place | Stipend a month | Posted |
 |---|---|---|---|---|
 | **Pkf Sridhar & Santhanam Llp** | [Article Trainee](https://stuket.in/jobs/article-trainee-pkf-sridhar-santhanam-llp-k5rxn72c?utm_source=github&utm_campaign=ca) | Mumbai |  | 2 d |
+| **H H Dedhia & Assoc** | [Article Trainee](https://stuket.in/jobs/article-trainee-h-h-dedhia-assoc-rfpgixsd?utm_source=github&utm_campaign=ca) | Mumbai |  | 2 d |
 | **Procter & Gamble** | [CA Internship](https://stuket.in/jobs/ca-internship-procter-gamble-vbcjtejg?utm_source=github&utm_campaign=ca) | Mumbai City |  | 3 d |
+| **Jain Periwal & Co** | [Articled Assistant](https://stuket.in/jobs/articled-assistant-jain-periwal-co-xj77be2v?utm_source=github&utm_campaign=ca) | Mumbai |  | 4 d |
 | **JMR & Associates LLP** | [CA Articleship - Intermediate Cleared / CA Aspirant](https://stuket.in/jobs/ca-articleship-intermediate-cleared-ca-aspirant-jmr-associates-llp-chartered-accountants-vrq4phre?utm_source=github&utm_campaign=ca) | Mumbai |  | 6 d |
 | **Bhumita Consultancy** | [Article Assistant](https://stuket.in/jobs/article-assistant-bhumita-consultancy-x6dv5y5s?utm_source=github&utm_campaign=ca) | Mumbai City | ₹8,000 | 7 d |
 | **Sahil Agarwal & Company** | [CA Article Trainee - Audit and Tax](https://stuket.in/jobs/ca-article-trainee-audit-and-tax-sahil-agarwal-company-5awmpmmt?utm_source=github&utm_campaign=ca) | Mumbai |  | 7 d |
+| **Avp Hr Solutions** | [Accountant - Internal Accounting, Articleship, Accounting Standards](https://stuket.in/jobs/accountant-internal-accounting-articleship-accounting-standards-avp-hr-solutions-private-limited-iq3wg2v5?utm_source=github&utm_campaign=ca) | Mumbai City |  | 7 d |
+| **Kishore G Choudhary & Co** | [CA Articled Assistant](https://stuket.in/jobs/ca-articled-assistant-kishore-g-choudhary-co-cloxipu7?utm_source=github&utm_campaign=ca) | Mumbai City |  | 7 d |
 | **Kodo Technologies** | [CA Intern](https://stuket.in/jobs/ca-intern-kodo-technologies-vwzofdxj?utm_source=github&utm_campaign=ca) | Mumbai City |  | 8 d |
 | **Lloyds Realty Developers** | [CA Article Trainee Internship](https://stuket.in/jobs/ca-article-trainee-internship-lloyds-realty-developers-ltd-yycv5a3o?utm_source=github&utm_campaign=ca) | Mumbai |  | 8 d |
+| **K K Naulakha & Co** | [Article Trainee-bcom graduate](https://stuket.in/jobs/article-trainee-bcom-graduate-k-k-naulakha-co-pu6uoqzv?utm_source=github&utm_campaign=ca) | Mumbai |  | 8 d |
 | **Megma Services** | [CA Article Assistant - CA Article Trainee](https://stuket.in/jobs/ca-article-assistant-ca-article-trainee-megma-services-qlhqpr3t?utm_source=github&utm_campaign=ca) | Mumbai City |  | 10 d |
 | **Zecruiters Jobconnect** | [Accounts Executive - Audit Executive, Audit Assistant, Article Assistant](https://stuket.in/jobs/accounts-executive-audit-executive-audit-assistant-article-assistant-zecruiters-jobconnect-private-limited-saqs3sh7?utm_source=github&utm_campaign=ca) | Mumbai City |  | 10 d |
+| **N H J C & Company** | [Articled Assistant](https://stuket.in/jobs/articled-assistant-n-h-j-c-company-qje27ijv?utm_source=github&utm_campaign=ca) | Mumbai Metropolitan Regi |  | 10 d |
 | **HSBC** | [CA Intern (12 Months)](https://stuket.in/jobs/ca-intern-12-months-hsbc-5cshxlwn?utm_source=github&utm_campaign=ca) | Mumbai City |  | 11 d |
+| **D K C G And Associates** | [Articled Assistant](https://stuket.in/jobs/articled-assistant-d-k-c-g-and-associates-jysxhcoz?utm_source=github&utm_campaign=ca) | Mumbai |  | 11 d |
 | **Planet Solutions** | [CA Intern - CA Dropout, CA Pursuing](https://stuket.in/jobs/ca-intern-ca-dropout-ca-pursuing-planet-solutions-37ih64xm?utm_source=github&utm_campaign=ca) | Mumbai |  | 12 d |
 | **Jain V. & Co** | [Article Assistant](https://stuket.in/jobs/article-assistant-jain-v-co-chartered-accountants-mibf4rgv?utm_source=github&utm_campaign=ca) | Mumbai |  | 13 d |
 | **New Age Hr** | [Accounts Intern - CA, CA Intern, CA Intermediate](https://stuket.in/jobs/accounts-intern-ca-ca-intern-ca-intermediate-new-age-hr-3bachc4r?utm_source=github&utm_campaign=ca) | Bhiwandi |  | 15 d |
+| **JCKCA** | [Articled Assistant- Forensic Audit, Statutory Audit, Internal Audit, Concurrent](https://stuket.in/jobs/articled-assistant-forensic-audit-statutory-audit-internal-audit-concurrent-jckca-vkkx7mef?utm_source=github&utm_campaign=ca) | Mumbai City |  | 24 d |
 
 ## Bengaluru
 
@@ -126,6 +144,7 @@ Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](R
 | **ASA** | [Article Trainee- ABS](https://stuket.in/jobs/article-trainee-abs-asa-l26yfwtx?utm_source=github&utm_campaign=ca) | Bengaluru |  | 14 d |
 | **BVS Rao & Co** | [Articled Assistant](https://stuket.in/jobs/articled-assistant-bvs-rao-co-c6mfl7bh?utm_source=github&utm_campaign=ca) | Bengaluru |  | 14 d |
 | **Wise Hr India Solutions** | [Junior Accounts Assistant - Account Executive, Tally, Articleship Trainee](https://stuket.in/jobs/junior-accounts-assistant-account-executive-tally-articleship-trainee-wise-hr-india-solutions-hoyoblke?utm_source=github&utm_campaign=ca) | Bengaluru |  | 15 d |
+| **P G Bhagwat Llp** | [Articleship- Bengaluru Branch](https://stuket.in/jobs/articleship-bengaluru-branch-p-g-bhagwat-llp-rnvvaxb7?utm_source=github&utm_campaign=ca) | Bengaluru |  | 27 d |
 | **Grv & Pk** | [CA-student, CA Articles Audit Assistants](https://stuket.in/jobs/ca-student-ca-articles-audit-assistants-grv-pk-ijxmooi6?utm_source=github&utm_campaign=ca) | Bengaluru |  | 29 d |
 
 ## Hyderabad
@@ -144,12 +163,14 @@ Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](R
 |---|---|---|---|---|
 | **MatchLab Talent** | [Article Trainee](https://stuket.in/jobs/article-trainee-matchlab-talent-s2vaa4ly?utm_source=github&utm_campaign=ca) | Pune Division |  | 2 d |
 | **UBS** | [CA Intern](https://stuket.in/jobs/ca-intern-ubs-gb5keely?utm_source=github&utm_campaign=ca) | Pune Division |  | 2 d |
+| **Niks Mart** | [Accountant (Articleship)](https://stuket.in/jobs/accountant-articleship-niks-mart-v3nfw35j?utm_source=github&utm_campaign=ca) | Pune |  | 3 d |
 | **UBS** | [CA - Intern](https://stuket.in/jobs/ca-intern-ubs-h2sjzoax?utm_source=github&utm_campaign=ca) | Pune |  | 3 d |
 | **Renocrew Solutions** | [Finance Associate Intern and CA Article](https://stuket.in/jobs/finance-associate-intern-and-ca-article-renocrew-solutions-hpqbmxky?utm_source=github&utm_campaign=ca) | Pune City |  | 3 d |
 | **P G Bhagwat Llp** | [Articled Assistants](https://stuket.in/jobs/articled-assistants-p-g-bhagwat-llp-lgutyr3a?utm_source=github&utm_campaign=ca) | Pune City |  | 8 d |
 | **P G Bhagwat Llp** | [Articled Assistants](https://stuket.in/jobs/articled-assistants-p-g-bhagwat-llp-dyqros6p?utm_source=github&utm_campaign=ca) | Pune |  | 9 d |
 | **Mundhe Shaha & Co** | [CA Article Assistant](https://stuket.in/jobs/ca-article-assistant-mundhe-shaha-co-x2nqlyvj?utm_source=github&utm_campaign=ca) | Pune | ₹12,000 | 9 d |
 | **Mjs & Co Llp** | [CA Article Assistant - Audit Department](https://stuket.in/jobs/ca-article-assistant-audit-department-mjs-co-llp-s3abi74l?utm_source=github&utm_campaign=ca) | Pune |  | 9 d |
+| **Jay Shah** | [CA Article Trainee](https://stuket.in/jobs/ca-article-trainee-jay-shah-p7h52omo?utm_source=github&utm_campaign=ca) | Pune |  | 10 d |
 | **ASA** | [Article Trainee - ABS](https://stuket.in/jobs/article-trainee-abs-asa-7crybhcr?utm_source=github&utm_campaign=ca) | Pune |  | 22 d |
 
 ## Gujarat
@@ -166,10 +187,13 @@ Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](R
 | **Panch Industries** | [CA Intern](https://stuket.in/jobs/ca-intern-panch-industries-pxgodj6x?utm_source=github&utm_campaign=ca) | Gujarat |  | 7 d |
 | **Aamk & Co Llp** | [CA Article Assistant](https://stuket.in/jobs/ca-article-assistant-aamk-co-llp-r7xhh7uj?utm_source=github&utm_campaign=ca) | Gujarat |  | 7 d |
 | **Surana Maloo & Co. (Chartered Accountants)** | [Article Assistant](https://stuket.in/jobs/article-assistant-surana-maloo-co-chartered-accountants-3u7xj7la?utm_source=github&utm_campaign=ca) | Ahmedabad |  | 8 d |
+| **Rinkesh Mamrawala & Co** | [Articled Assistant](https://stuket.in/jobs/articled-assistant-rinkesh-mamrawala-co-rpazbwch?utm_source=github&utm_campaign=ca) | Surat |  | 8 d |
 | **K R Parekh And Associates** | [Article Assistant](https://stuket.in/jobs/article-assistant-k-r-parekh-and-associates-a3b37dg7?utm_source=github&utm_campaign=ca) | Ahmedabad |  | 8 d |
 | **M/s Singhal Mudit & Associates** | [Intern CA/CA Article](https://stuket.in/jobs/intern-ca-ca-article-m-s-singhal-mudit-associates-a655ucpb?utm_source=github&utm_campaign=ca) | Ahmedabad |  | 12 d |
+| **Ahalpara & Associates** | [Accountant (Articleship)](https://stuket.in/jobs/accountant-articleship-ahalpara-associates-t3xgy5bg?utm_source=github&utm_campaign=ca) | Ahmedabad |  | 15 d |
 | **Lagnesh Gohel & Co** | [CA Articleship](https://stuket.in/jobs/ca-articleship-lagnesh-gohel-co-kblid6fx?utm_source=github&utm_campaign=ca) | Ahmedabad |  | 15 d |
 | **Jcss Consulting** | [CA Article Assistant - Direct Taxation](https://stuket.in/jobs/ca-article-assistant-direct-taxation-jcss-consulting-pjwjvrid?utm_source=github&utm_campaign=ca) | Ahmedabad |  | 16 d |
+| **Forvis Mazars** | [Article Trainee Statutory Audit](https://stuket.in/jobs/article-trainee-statutory-audit-forvis-mazars-gekak6ut?utm_source=github&utm_campaign=ca) | Ahmedabad |  | 24 d |
 | **Pabs & Co** | [CA Articleship - 2 years Tenure CA Inter cleared (mandatory; both or single](https://stuket.in/jobs/ca-articleship-2-years-tenure-ca-inter-cleared-mandatory-both-or-single-pabs-co-uce2b5gk?utm_source=github&utm_campaign=ca) | Ahmedabad |  | 24 d |
 
 ## Kolkata and West Bengal
@@ -180,12 +204,14 @@ Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](R
 | **R K D S & Associates** | [CA Articleship Trainee - Statutory Audit](https://stuket.in/jobs/ca-articleship-trainee-statutory-audit-r-k-d-s-associates-chartered-accountants-5iddkre4?utm_source=github&utm_campaign=ca) | Kolkata |  | 6 d |
 | **B&T Associates** | [CA Articleship Trainee - Accounting & Reporting](https://stuket.in/jobs/ca-articleship-trainee-accounting-reporting-b-t-associates-hccqp3t6?utm_source=github&utm_campaign=ca) | Kolkata |  | 6 d |
 | **Agarwal KR and Associates** | [CA Article Trainee](https://stuket.in/jobs/ca-article-trainee-agarwal-kr-and-associates-hy63jdum?utm_source=github&utm_campaign=ca) | Kolkata |  | 8 d |
+| **Ayush Tax & Finance Consultants** | [Articled Assistant](https://stuket.in/jobs/articled-assistant-ayush-tax-finance-consultants-private-limited-opyg2ysw?utm_source=github&utm_campaign=ca) | Kolkata |  | 8 d |
 | **Luharuka & Co** | [Articled Assistant](https://stuket.in/jobs/articled-assistant-luharuka-co-svkhfpk3?utm_source=github&utm_campaign=ca) | Kolkata |  | 15 d |
 
 ## Chennai and Tamil Nadu
 
 | Firm or company | Opening | Place | Stipend a month | Posted |
 |---|---|---|---|---|
+| **Agno Talents** | [Company Secretary Articled Assistant (ICSI Trainee)](https://stuket.in/jobs/company-secretary-articled-assistant-icsi-trainee-agno-talents-adagk77c?utm_source=github&utm_campaign=ca) | Tamil Nadu |  | 4 d |
 | **S K R and Company LLP** | [CA Articles](https://stuket.in/jobs/ca-articles-s-k-r-and-company-llp-7tfwfllj?utm_source=github&utm_campaign=ca) | Chennai |  | 9 d |
 | **Kirtane & Pandit** | [CA Articleship](https://stuket.in/jobs/ca-articleship-kirtane-pandit-l6lixq3v?utm_source=github&utm_campaign=ca) | Chennai |  | 9 d |
 | **Anlr And Co** | [CA Article Assistant](https://stuket.in/jobs/ca-article-assistant-anlr-and-co-js5i6ulv?utm_source=github&utm_campaign=ca) | Tamil Nadu |  | 14 d |
@@ -203,12 +229,14 @@ Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](R
 | Firm or company | Opening | Place | Stipend a month | Posted |
 |---|---|---|---|---|
 | **Binu And Mathew** | [ARTICLE CLERK / ACCOUNTING TRAINEES](https://stuket.in/jobs/article-clerk-accounting-trainees-binu-and-mathew-chartered-accountants-inermiea?utm_source=github&utm_campaign=ca) | Kerala | as per the institute | 1 d |
+| **Krishnan and Babu** | [Article Student](https://stuket.in/jobs/article-student-krishnan-and-babu-chartered-accountants-zzqg3l2d?utm_source=github&utm_campaign=ca) | Kerala |  | 7 d |
 | **Nambiar and Thomas** | [Article Assistant](https://stuket.in/jobs/article-assistant-nambiar-and-thomas-chartered-accountants-cwpe42hr?utm_source=github&utm_campaign=ca) | Palai |  | 8 d |
 
 ## Uttar Pradesh
 
 | Firm or company | Opening | Place | Stipend a month | Posted |
 |---|---|---|---|---|
+| **V.S. Gupta &Co** | [Article Trainee](https://stuket.in/jobs/article-trainee-v-s-gupta-co-kpss2nbl?utm_source=github&utm_campaign=ca) | Meerut |  | 4 d |
 | **Dwivedi Gupta & Co** | [Article Trainee](https://stuket.in/jobs/article-trainee-dwivedi-gupta-co-swivdks3?utm_source=github&utm_campaign=ca) | Varanasi | as per the institute | 6 d |
 
 ## Madhya Pradesh
@@ -226,6 +254,7 @@ Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](R
 | **Resumek Consultancy LLP** | [CA Article Trainee/Compliance /Audit Executive](https://stuket.in/jobs/ca-article-trainee-compliance-audit-executive-resumek-consultancy-llp-phakmm7m?utm_source=github&utm_campaign=ca) | Maharashtra |  | 2 d |
 | **UBS** | [CA Intern](https://stuket.in/jobs/ca-intern-ubs-3szfny4u?utm_source=github&utm_campaign=ca) | Maharashtra |  | 2 d |
 | **Sterlingmuse** | [Article Assistant](https://stuket.in/jobs/article-assistant-sterlingmuse-private-limited-ukppxlfc?utm_source=github&utm_campaign=ca) | Maharashtra |  | 5 d |
+| **J R Jankharia and Co** | [CA Article Trainee](https://stuket.in/jobs/ca-article-trainee-j-r-jankharia-and-co-bcfcrflv?utm_source=github&utm_campaign=ca) | Maharashtra |  | 5 d |
 | **Singh Rai & Company** | [CA Article Assistant](https://stuket.in/jobs/ca-article-assistant-singh-rai-company-gfndty5o?utm_source=github&utm_campaign=ca) | Maharashtra | ₹4,000 | 6 d |
 | **Vlt** | [Article Assistant - CA Articleship](https://stuket.in/jobs/article-assistant-ca-articleship-vlt-5dtlktmn?utm_source=github&utm_campaign=ca) | Maharashtra |  | 7 d |
 | **True Infinity Consultants** | [CA Article Trainee](https://stuket.in/jobs/ca-article-trainee-true-infinity-consultants-aoq576vb?utm_source=github&utm_campaign=ca) | Maharashtra |  | 10 d |
@@ -242,6 +271,7 @@ Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](R
 | **C K Prusty & Associates** | [CA Intern](https://stuket.in/jobs/ca-intern-c-k-prusty-associates-e4dygrhi?utm_source=github&utm_campaign=ca) | Guwahati |  | 7 d |
 | **P jyoti & Co** | [Article Assistant](https://stuket.in/jobs/article-assistant-p-jyoti-co-uxi2r3j3?utm_source=github&utm_campaign=ca) | Bihar |  | 8 d |
 | **C K Prusty & Associates** | [CA Intern](https://stuket.in/jobs/ca-intern-c-k-prusty-associates-4urenwnh?utm_source=github&utm_campaign=ca) | AS |  | 13 d |
+| **Mvn Financial Advisors** | [Accountant (Articleship)](https://stuket.in/jobs/accountant-articleship-mvn-financial-advisors-private-limited-v7gbj7f5?utm_source=github&utm_campaign=ca) | Manesar |  | 14 d |
 | **Purminder Kaur and Associates** | [Article Trainee](https://stuket.in/jobs/article-trainee-purminder-kaur-and-associates-z2t2acgg?utm_source=github&utm_campaign=ca) | Chandigarh |  | 15 d |
 | **Raj Har Gopal E** | [Article Assistant (Connaught Place)](https://stuket.in/jobs/article-assistant-connaught-place-raj-har-gopal-e-mm4ptizy?utm_source=github&utm_campaign=ca) | India |  | 23 d |
 | **Joseph D & Associates** | [CA Articleship / Article Assistant](https://stuket.in/jobs/ca-articleship-article-assistant-joseph-d-associates-chartered-accountants-whfkwwir?utm_source=github&utm_campaign=ca) | India |  | 23 d |
@@ -257,10 +287,11 @@ Last update: 31 December 2026, 4:39 pm (IST) · [Fresher jobs and internships](R
 | **Prognosys Medical Systems** | [CA Intern or CMA](https://stuket.in/jobs/ca-intern-or-cma-prognosys-medical-systems-wqbmcd7q?utm_source=github&utm_campaign=ca) | Bengaluru |  | 2 d |
 | **ARU advisers** | [CMA Article Assistant](https://stuket.in/jobs/cma-article-assistant-aru-advisers-private-limited-ymysnivo?utm_source=github&utm_campaign=ca) | Bengaluru | ₹12,000 | 3 d |
 | **Gaurav Gada & Associates** | [CMA Articleship - Internship](https://stuket.in/jobs/cma-articleship-internship-gaurav-gada-associates-dnqeemx4?utm_source=github&utm_campaign=ca) | Thane |  | 3 d |
+| **P shirke and Associates** | [Company Secretary Trainee/ CS trainee/ CS Article/ CS internship](https://stuket.in/jobs/company-secretary-trainee-cs-trainee-cs-article-cs-internship-p-shirke-and-associates-ljt7dofh?utm_source=github&utm_campaign=ca) | Maharashtra |  | 3 d |
 | **Isprout** | [CMA Trainee](https://stuket.in/jobs/cma-trainee-isprout-7foibbuc?utm_source=github&utm_campaign=ca) | Telangana |  | 3 d |
 | **Pankaj R Kumar & Associates** | [CA/CMA/CS Trainee](https://stuket.in/jobs/ca-cma-cs-trainee-pankaj-r-kumar-associates-chartered-accountants-tvspt2l5?utm_source=github&utm_campaign=ca) | Dwarka |  | 4 d |
-| **Bikaji** | [CMA Trainee](https://stuket.in/jobs/cma-trainee-bikaji-ng47v2h4?utm_source=github&utm_campaign=ca) | Bikaner |  | 5 d |
 | **Anand Mehta & Co** | [Company Secretary Trainee / CS Articles](https://stuket.in/jobs/company-secretary-trainee-cs-articles-anand-mehta-co-jo46ewip?utm_source=github&utm_campaign=ca) | Mumbai |  | 5 d |
+| **Bikaji** | [CMA Trainee](https://stuket.in/jobs/cma-trainee-bikaji-ng47v2h4?utm_source=github&utm_campaign=ca) | Bikaner |  | 5 d |
 | **Fingertips** | [CMA Articleship Internship in Badlapur, Kopargaon, Vithalwadi, Ambarnath, Ulhasnagar, Karjat](https://stuket.in/jobs/cma-articleship-internship-in-badlapur-kopargaon-vithalwadi-ambarnath-ulhasnagar-karjat-thane-dombivli-kalyan-mumbai-fingertips-24ulekov?utm_source=github&utm_campaign=ca) | Kopargaon |  | 6 d |
 | **RKS Future Solution** | [CMA Trainee](https://stuket.in/jobs/cma-trainee-rks-future-solution-wskhfxdc?utm_source=github&utm_campaign=ca) | Haryana |  | 7 d |
 | **Gayathri & Associates** | [CMA Trainee](https://stuket.in/jobs/cma-trainee-gayathri-associates-ekqxwsw5?utm_source=github&utm_campaign=ca) | Tamil Nadu |  | 7 d |
