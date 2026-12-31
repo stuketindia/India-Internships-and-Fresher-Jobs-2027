@@ -2,12 +2,12 @@
 
 **226 open jobs and internships in India whose ad names a year of passing out: [2027 batch](#2027-batch) (38) · [2026 batch](#2026-batch) (187) · [2025 batch](#2025-batch) (164) · [2024 batch](#2024-batch) (115)**
 
-Last update: 31 December 2026, 8:28 pm (IST) · [Back to the internships and fresher jobs](README.md) · [Walk-in interviews](WALK-INS.md)
+Last update: 31 December 2026, 9:10 pm (IST) · [Back to the internships and fresher jobs](README.md) · [Walk-in interviews](WALK-INS.md)
 
 - **Which ones are for you?** [Drop your CV](https://stuket.in/onboarding?utm_source=github&utm_medium=list&utm_campaign=matches_batch) and see the open jobs that fit it, with a percentage for each. 30 seconds, free, no form.
 - A program reads the ads of company career pages and job sites and keeps those that say "2026 batch", "2025 pass out" or similar. Read the ad before you apply: many also want a certain degree, marks or a city.
 - No year in an ad? Then your year is usually not the problem. [All openings for freshers of the last 7 days](https://stuket.in/jobs?countries=IN&experience_years_max=0&posted_within_days=7&utm_source=github&utm_campaign=batch)
-- **New ones for your batch by mail or Telegram:** open the search for [2027](https://stuket.in/jobs?q=2027+batch&countries=IN&utm_source=github&utm_campaign=batch_alert), [2026](https://stuket.in/jobs?q=2026+batch&countries=IN&utm_source=github&utm_campaign=batch_alert) or [2025](https://stuket.in/jobs?q=2025+batch&countries=IN&utm_source=github&utm_campaign=batch_alert), and press "Save this search" in the filters. Free, with an account.
+- **New ones for your batch by mail or Telegram:** open the search for [2027](https://stuket.in/jobs?q=2027+batch&countries=IN&utm_source=github&utm_campaign=batch_alert), [2026](https://stuket.in/jobs?q=2026+batch&countries=IN&utm_source=github&utm_campaign=batch_alert) or [2025](https://stuket.in/jobs?q=2025+batch&countries=IN&utm_source=github&utm_campaign=batch_alert), and press "Save this search" beside the list (on a phone: the filter icon at the top, then "My filters"). Free, with an account.
 - Never pay anybody for a job, a referral or an interview.
 
 ## 2027 batch
