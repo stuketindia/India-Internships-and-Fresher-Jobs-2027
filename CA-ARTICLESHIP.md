@@ -1,10 +1,10 @@
 # CA articleship and industrial training vacancies in India, open now
 
-**203 openings for CA, CMA and CS students, by city, with the stipend where the ad names it. Updated every day.**
+**201 openings for CA, CMA and CS students, by city, with the stipend where the ad names it. Updated every day.**
 
 Last update: 1 January 2027, 8:07 am (IST) · [Fresher jobs and internships](README.md) · [Jobs that name your batch](BY-BATCH.md)
 
-[Industrial training and CA internships in companies](#industrial-training-and-ca-internships-in-companies) (43) · [Delhi NCR](#delhi-ncr) (31) · [Mumbai and Thane](#mumbai-and-thane) (17) · [Bengaluru](#bengaluru) (14) · [Hyderabad](#hyderabad) (4) · [Pune](#pune) (8) · [Gujarat](#gujarat) (15) · [Kolkata and West Bengal](#kolkata-and-west-bengal) (6) · [Chennai and Tamil Nadu](#chennai-and-tamil-nadu) (3) · [Rajasthan](#rajasthan) (3) · [Kerala](#kerala) (3) · [Uttar Pradesh](#uttar-pradesh) (1) · [Madhya Pradesh](#madhya-pradesh) (1) · [Rest of Maharashtra](#rest-of-maharashtra) (10) · [Other places](#other-places) (11) · [CMA and CS training](#cma-and-cs-training) (33)
+[Industrial training and CA internships in companies](#industrial-training-and-ca-internships-in-companies) (41) · [Delhi NCR](#delhi-ncr) (31) · [Mumbai and Thane](#mumbai-and-thane) (17) · [Bengaluru](#bengaluru) (14) · [Hyderabad](#hyderabad) (4) · [Pune](#pune) (8) · [Gujarat](#gujarat) (15) · [Kolkata and West Bengal](#kolkata-and-west-bengal) (6) · [Chennai and Tamil Nadu](#chennai-and-tamil-nadu) (3) · [Rajasthan](#rajasthan) (3) · [Kerala](#kerala) (3) · [Uttar Pradesh](#uttar-pradesh) (1) · [Madhya Pradesh](#madhya-pradesh) (1) · [Rest of Maharashtra](#rest-of-maharashtra) (10) · [Other places](#other-places) (11) · [CMA and CS training](#cma-and-cs-training) (33)
 
 - **Just qualified?** Infosys looks for a ["CA Fresher"](https://stuket.in/jobs/ca-fresher-infosys-jrsz3oyj?utm_source=github&utm_campaign=ca), Associate Finance, Bengaluru, 0 to 5 years. It stands on its own job portal until 31 March 2027.
 - **Which ones are for you?** [Drop your CV](https://stuket.in/onboarding?utm_source=github&utm_medium=list&utm_campaign=matches_ca) and see the open jobs that fit it, with a percentage for each. 30 seconds, free, no form.
@@ -57,8 +57,6 @@ Last update: 1 January 2027, 8:07 am (IST) · [Fresher jobs and internships](REA
 | **Finnable** | [CA Industrial Trainee](https://stuket.in/jobs/ca-industrial-trainee-finnable-ks66f7r5?utm_source=github&utm_campaign=ca) | Bengaluru |  | 13 d |
 | **Planet Solutions** | [CA Intern - CA Dropout, CA Pursuing](https://stuket.in/jobs/ca-intern-ca-dropout-ca-pursuing-planet-solutions-37ih64xm?utm_source=github&utm_campaign=ca) | Mumbai |  | 13 d |
 | **Yes Bank** | [Ca Industrial Trainee](https://stuket.in/jobs/ca-industrial-trainee-yes-bank-ltd-u5su6hzc?utm_source=github&utm_campaign=ca) | Jaipur |  | 15 d |
-| **Zetwerk** | [CA Industrial Trainee](https://stuket.in/jobs/ca-industrial-trainee-zetwerk-mkas2lbx?utm_source=github&utm_campaign=ca) | Bengaluru |  | 15 d |
-| **Sun Life Global Solutions** | [Chartered Accountancy - Industrial Trainee](https://stuket.in/jobs/chartered-accountancy-industrial-trainee-sun-life-global-solutions-bma5hwda?utm_source=github&utm_campaign=ca) | Gurugram |  | 15 d |
 | **New Age Hr** | [Accounts Intern - CA, CA Intern, CA Intermediate](https://stuket.in/jobs/accounts-intern-ca-ca-intern-ca-intermediate-new-age-hr-3bachc4r?utm_source=github&utm_campaign=ca) | Bhiwandi |  | 16 d |
 | **Godesi** | [Industrial Trainee (Finance & Accounts)](https://stuket.in/jobs/industrial-trainee-finance-accounts-godesi-uhzqlr3y?utm_source=github&utm_campaign=ca) | Bengaluru |  | 17 d |
 
