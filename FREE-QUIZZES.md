@@ -1,11 +1,14 @@
 # Free online quizzes with certificate 2027 (India), open now
 
-**7 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
+**10 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
 
-Last update: 1 January 2027, 8:07 am (IST) · [Back to the list of internships and fresher jobs](README.md)
+Last update: 1 January 2027, 12:32 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
 
 | Quiz | By | Questions | Time | You get | Open until |
 |---|---|---|---|---|---|
+| **[AI Basics Quiz 2027: chatbots, deepfakes, what AI makes up](https://stuketindia.github.io/quiz/ai/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[Computer and Cyber Safety Quiz 2027: Excel, passwords, online fraud](https://stuketindia.github.io/quiz/computer/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[Aptitude and Reasoning Quiz 2027, like in placement tests](https://stuketindia.github.io/quiz/aptitude/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[AI and Jobs Quiz 2027](https://unstop.com/o/4iwyaRL?ref=jan1JlIF)** | Stuket, that's us | 15 | 7 minutes | certificate for passing both rounds | 24 January |
 | **[Job Readiness Challenge 2027: job ads, offers, salary, fake jobs](https://unstop.com/p/job-readiness-challenge-2027-15-questions-and-your-cv-stuketin-1908917?utm_source=github&utm_medium=list&utm_campaign=contests)** | Stuket, that's us | 15 | 7 minutes | certificate for passing both rounds | 17 January |
 | [Olympic History and Values National Quiz, for ages 15 to 29](https://internshala.com/competitions/olympic-history-and-values-national-quiz/) | Sports Authority of India, on the MY Bharat portal | 20 | 20 minutes | certificate of participation | 12 January |
@@ -17,8 +20,8 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the list of internships a
 ## Good to know
 
 - All of them are free. If somebody asks for money for the certificate of a free quiz, it isn't the real page.
-- MyGov quizzes are for all Indian citizens; you sign in with your phone number or e-mail and can take each quiz once. Our own two are on Unstop, for everybody who is 18 or older, every course.
-- We make this list and two of the quizzes on it. Ours stand on top and say so.
+- MyGov quizzes are for all Indian citizens; you sign in with your phone number or e-mail and can take each quiz once. Ours are for everybody who is 18 or older, every course: for the ones with the certificate at once you need a free Stuket account, for the two contests an account on Unstop.
+- We make this list and some of the quizzes on it. Ours stand on top and say so.
 - On a CV one line is enough: name of the quiz, who ran it, month and year. A certificate of taking part shows interest. What gets you invited is the skill behind it, so put a small project next to it.
 - Is one missing, or has one closed early? [Tell us](../../issues).
 

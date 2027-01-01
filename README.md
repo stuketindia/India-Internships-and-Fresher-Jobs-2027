@@ -2,11 +2,11 @@
 
 **433 jobs for freshers and 128 internships at 237 companies, open now. Every one comes from the company's own career page. Updated every day.**
 
-Last update: 1 January 2027, 11:41 am (IST) · American Express, Razorpay, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe, General Mills and more
+Last update: 1 January 2027, 12:33 pm (IST) · American Express, Razorpay, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe, General Mills and more
 
 [Internships](#internships) (128) · [Software](#software) (12) · [Data and AI](#data-and-ai) (15) · [Testing and QA](#testing-and-qa) (3) · [IT support, cloud, network, security](#it-support-cloud-network-security) (20) · [Core engineering](#core-engineering) (45) · [Design and product](#design-and-product) (20) · [Finance and accounts](#finance-and-accounts) (51) · [Marketing and sales](#marketing-and-sales) (46) · [HR, operations, administration](#hr-operations-administration) (102) · [Support, hotels, health and more](#support-hotels-health-and-more) (119)
 
-**Free quizzes with certificate:** [the ones open now](FREE-QUIZZES.md), among them our own [AI and Jobs Quiz 2027](https://unstop.com/o/4iwyaRL?ref=jan1JlIF): 15 questions, 7 minutes, every course, until 24 January
+**Free certificate in 3 minutes:** our [AI quiz](https://stuketindia.github.io/quiz/ai/?ref=github), [aptitude quiz](https://stuketindia.github.io/quiz/aptitude/?ref=github) and [computer and cyber safety quiz](https://stuketindia.github.io/quiz/computer/?ref=github), 10 questions each, certificate at once · [more free quizzes by others](FREE-QUIZZES.md)
 
 **New:** [Off-campus hiring, who is open and who is closed](OFF-CAMPUS-STATUS.md): Cognizant, Accenture, TCS, Infosys, IBM and more, read on their own pages
 
