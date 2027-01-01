@@ -1,8 +1,8 @@
 # Free online quizzes with certificate 2027 (India), open now
 
-**28 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
+**29 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
 
-Last update: 1 January 2027, 3:11 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
+Last update: 1 January 2027, 4:23 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
 
 | Quiz | By | Questions | Time | You get | Open until |
 |---|---|---|---|---|---|
@@ -14,6 +14,7 @@ Last update: 1 January 2027, 3:11 pm (IST) · [Back to the list of internships a
 | **[Republic Day and Constitution Quiz 2027 (26 January)](https://stuketindia.github.io/quiz/republic/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[गणतंत्र दिवस और संविधान क्विज़ 2027, in Hindi](https://stuketindia.github.io/quiz/republic-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[AI Basics Quiz 2027: chatbots, deepfakes, what AI makes up](https://stuketindia.github.io/quiz/ai/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[AI அடிப்படை க்விஸ் 2027, in Tamil](https://stuketindia.github.io/quiz/ai-ta/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[Computer and Cyber Safety Quiz 2027: Excel, passwords, online fraud](https://stuketindia.github.io/quiz/computer/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[Aptitude and Reasoning Quiz 2027, like in placement tests](https://stuketindia.github.io/quiz/aptitude/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[Python Basics Quiz 2027](https://stuketindia.github.io/quiz/python/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
