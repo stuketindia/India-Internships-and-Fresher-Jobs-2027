@@ -1,13 +1,14 @@
 # Free online quizzes with certificate 2027 (India), open now
 
-**25 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
+**26 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
 
-Last update: 1 January 2027, 2:41 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
+Last update: 1 January 2027, 3:02 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
 
 | Quiz | By | Questions | Time | You get | Open until |
 |---|---|---|---|---|---|
 | **[National Youth Day Quiz 2027 (12 January)](https://stuketindia.github.io/quiz/youth/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[राष्ट्रीय युवा दिवस क्विज़ 2027, in Hindi](https://stuketindia.github.io/quiz/youth-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[জাতীয় যুব দিবস কুইজ 2027, in Bengali](https://stuketindia.github.io/quiz/youth-bn/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[National Voters' Day Quiz 2027 (25 January)](https://stuketindia.github.io/quiz/voters/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[राष्ट्रीय मतदाता दिवस क्विज़ 2027, in Hindi](https://stuketindia.github.io/quiz/voters-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[Republic Day and Constitution Quiz 2027 (26 January)](https://stuketindia.github.io/quiz/republic/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
