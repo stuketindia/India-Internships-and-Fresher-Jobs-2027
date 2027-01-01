@@ -1,8 +1,8 @@
 # India: jobs that name your batch (2027, 2026, 2025, 2024)
 
-**236 open jobs and internships in India whose ad names a year of passing out: [2027 batch](#2027-batch) (63) · [2026 batch](#2026-batch) (197) · [2025 batch](#2025-batch) (170) · [2024 batch](#2024-batch) (121)**
+**240 open jobs and internships in India whose ad names a year of passing out: [2027 batch](#2027-batch) (63) · [2026 batch](#2026-batch) (201) · [2025 batch](#2025-batch) (175) · [2024 batch](#2024-batch) (124)**
 
-Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresher jobs](README.md) · [Walk-in interviews](WALK-INS.md)
+Last update: 1 January 2027, 11:58 am (IST) · [Back to the internships and fresher jobs](README.md) · [Walk-in interviews](WALK-INS.md)
 
 - **Which ones are for you?** [Drop your CV](https://stuket.in/onboarding?utm_source=github&utm_medium=list&utm_campaign=matches_batch) and see the open jobs that fit it, with a percentage for each. 30 seconds, free, no form.
 - A program reads the ads of company career pages and job sites and keeps those that say "2026 batch", "2025 pass out" or similar. Read the ad before you apply: many also want a certain degree, marks or a city.
@@ -14,10 +14,10 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresh
 
 | Company | Role | Place | Batches in the ad | Posted |
 |---|---|---|---|---|
+| **Thoucentric** | [AI/ML Campus Intern](https://stuket.in/jobs/ai-ml-campus-intern-thoucentric-5xlirfrh?utm_source=github&utm_campaign=batch) | Bengaluru | 2027 | 1 d |
 | **Loyalty Juggernaut** | [Associate Product Manager (Campus Hiring, Batch of 2027)](https://stuket.in/jobs/associate-product-manager-campus-hiring-batch-of-2027-loyalty-juggernaut-5ou5fxcs?utm_source=github&utm_campaign=batch) | Hyderabad | 2027 | 2 d |
-| **Thoucentric** | [AI/ML Campus Intern](https://stuket.in/jobs/ai-ml-campus-intern-thoucentric-vhnl7iyr?utm_source=github&utm_campaign=batch) | Bengaluru | 2027 | 2 d |
 | **Muthoot Capital Services** | [Internship Trainee](https://stuket.in/jobs/internship-trainee-muthoot-capital-services-v5cru7es?utm_source=github&utm_campaign=batch) | Tumakuru | 2024 to 2027 | 4 d |
-| **Brick & Bolt** | [Intern - Full stack Development](https://stuket.in/jobs/intern-full-stack-development-brick-bolt-nhlwu6sb?utm_source=github&utm_campaign=batch) | Bengaluru | 2027 | 4 d |
+| **Brick & Bolt** | [Intern - Full stack Development](https://stuket.in/jobs/intern-full-stack-development-brick-bolt-zuytarzv?utm_source=github&utm_campaign=batch) | Bengaluru | 2025 to 2027 | 4 d |
 | **WTW** | [Early Careers : 2027 Actuarial Analyst - Graduate Program Insurance Consulting & Technolog](https://stuket.in/jobs/early-careers-2027-actuarial-analyst-graduate-program-insurance-consulting-technology-gurugram-wtw-hnc46vv7?utm_source=github&utm_campaign=batch) | Gurugram | 2027 | 5 d |
 | **WTW** | [Early Careers: 2027 Graduate Actuarial Analyst - Retirement Consulting-Gurugram](https://stuket.in/jobs/early-careers-2027-graduate-actuarial-analyst-retirement-consulting-gurugram-wtw-w3tg7a2h?utm_source=github&utm_campaign=batch) | Gurugram | 2027 | 7 d |
 | **Muthoot Finance** | [Business Developer (Internship)](https://stuket.in/jobs/business-developer-internship-muthoot-finance-wmna6fdf?utm_source=github&utm_campaign=batch) | Ernakulam | 2024 to 2027 | 8 d |
@@ -30,6 +30,7 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresh
 | **Exide Industries** | [Management Trainee Human Resources](https://stuket.in/jobs/management-trainee-human-resources-exide-industries-limited-aaovvapp?utm_source=github&utm_campaign=batch) | Kolkata | 2026, 2027 | 15 d |
 | **General Mills** | [F27 Commerce Graduate Interns](https://stuket.in/jobs/f27-commerce-graduate-interns-general-mills-fpyj3ks7?utm_source=github&utm_campaign=batch) | Powai | 2027 | 16 d |
 | **Zycus** | [Trainee - Marketing Executive](https://stuket.in/jobs/trainee-marketing-executive-zycus-rufk3j3y?utm_source=github&utm_campaign=batch) | Bengaluru | 2027 | 16 d |
+| **Loyalty Juggernaut** | [Marketing and Loyalty Analytics Specialist (Campus Hiring, Batch of 2027)](https://stuket.in/jobs/marketing-and-loyalty-analytics-specialist-campus-hiring-batch-of-2027-loyalty-juggernaut-6tefxi22?utm_source=github&utm_campaign=batch) | Hyderabad | 2027 | 19 d |
 | **Talent Acquaintance** | [Data Analyst MIS Executive Work From Home Remote](https://stuket.in/jobs/data-analyst-mis-executive-work-from-home-remote-talent-acquaintance-u2sgbciq?utm_source=github&utm_campaign=batch) | Kolkata | 2023 to 2027 | 2 d |
 | **Talent Acquaintance** | [Back Office Executive Work From Home Remote](https://stuket.in/jobs/back-office-executive-work-from-home-remote-talent-acquaintance-k7tyabif?utm_source=github&utm_campaign=batch) | Chandigarh | 2023 to 2027 | 2 d |
 | **Talent Acquaintance** | [Digital Media Specialist Social Media Work From Home Remote](https://stuket.in/jobs/digital-media-specialist-social-media-work-from-home-remote-talent-acquaintance-tw5ffqe7?utm_source=github&utm_campaign=batch) | New Delhi | 2023 to 2027 | 2 d |
@@ -63,7 +64,6 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresh
 | **Aeren IT Solutions** | [Campus Placement](https://stuket.in/jobs/campus-placement-aeren-it-solutions-private-limited-kmlefeyk?utm_source=github&utm_campaign=batch) | Chandigarh | 2025 to 2027 | 10 d |
 | **Atidan Technologies** | [Software Trainee](https://stuket.in/jobs/software-trainee-atidan-technologies-hoqyhwax?utm_source=github&utm_campaign=batch) | Mumbai | 2026, 2027 | 10 d |
 | **Tyroo** | [GTM Fellowship](https://stuket.in/jobs/gtm-fellowship-tyroo-rtiucg4g?utm_source=github&utm_campaign=batch) | Gurugram | 2027 | 10 d |
-| **Bank of America** | [Software Engineer](https://stuket.in/jobs/software-engineer-bank-of-america-idits5al?utm_source=github&utm_campaign=batch) | Mumbai / Hyderabad / Chenn | 2026, 2027 | 12 d |
 | **Paypal** | [Data Scientist](https://stuket.in/jobs/data-scientist-paypal-zvx6n6sh?utm_source=github&utm_campaign=batch) | Chennai / Bangalore | 2026, 2027 | 12 d |
 | **Qualcomm** | [Software Engineer](https://stuket.in/jobs/software-engineer-qualcomm-tmln7qwu?utm_source=github&utm_campaign=batch) | Hyderabad / Bangalore / Ch | 2025 to 2027 | 13 d |
 | **Sourcelink Technologies** | [Internship Programme](https://stuket.in/jobs/internship-programme-sourcelink-technologies-private-limited-ek447qe6?utm_source=github&utm_campaign=batch) | Odisha | 2027 | 14 d |
@@ -87,11 +87,14 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresh
 | **Thoucentric** | [Intern](https://stuket.in/jobs/intern-thoucentric-trutoqqd?utm_source=github&utm_campaign=batch) | Pune | 2026 | 1 d |
 | **SBI General Insurance** | [Walk-in Graduate Freshers- Agency Development Executive](https://stuket.in/jobs/walk-in-graduate-freshers-agency-development-executive-sbi-general-insurance-sckaprok?utm_source=github&utm_campaign=batch) | Kolkata | 2024 to 2026 | 2 d |
 | **Muthoot Finance** | [Branch Gold Loan Executive](https://stuket.in/jobs/branch-gold-loan-executive-muthoot-finance-h5bq65oe?utm_source=github&utm_campaign=batch) | Hyderabad | 2023 to 2026 | 3 d |
+| **Infosys** | [.NET Full Stack Developer](https://stuket.in/jobs/net-full-stack-developer-infosys-tgx5fbtb?utm_source=github&utm_campaign=batch) | Bangalore | 2024 to 2026 | 3 d |
+| **Infosys** | [Python Full Stack Developer](https://stuket.in/jobs/python-full-stack-developer-infosys-5wmxsb3s?utm_source=github&utm_campaign=batch) | PAN India | 2024 to 2026 | 3 d |
 | **Infosys** | [Python Full Stack Developer(1-2 yrs)-Pan India](https://stuket.in/jobs/python-full-stack-developer-1-2-yrs-pan-india-infosys-nfcmz3bp?utm_source=github&utm_campaign=batch) | Hyderabad | 2024 to 2026 | 3 d |
 | **Infosys** | [Java Full Stack Developer(1-2 yrs)-Pan India](https://stuket.in/jobs/java-full-stack-developer-1-2-yrs-pan-india-infosys-kk5v2kdk?utm_source=github&utm_campaign=batch) | Hyderabad | 2024 to 2026 | 3 d |
 | **Infosys** | [.Net Full Stack Developer(1-2 yrs)-Pan India](https://stuket.in/jobs/net-full-stack-developer-1-2-yrs-pan-india-infosys-u3ool5v4?utm_source=github&utm_campaign=batch) | Hyderabad | 2024 to 2026 | 3 d |
 | **Nxtwave Disruptive Technologies** | [Junior Software Engineer](https://stuket.in/jobs/junior-software-engineer-nxtwave-disruptive-technologies-zrjqirdl?utm_source=github&utm_campaign=batch) | Ahmedabad | 2024 to 2026 | 4 d |
 | **Muthoot Capital Services** | [Internship Trainee](https://stuket.in/jobs/internship-trainee-muthoot-capital-services-v5cru7es?utm_source=github&utm_campaign=batch) | Tumakuru | 2024 to 2027 | 4 d |
+| **Brick & Bolt** | [Intern - Full stack Development](https://stuket.in/jobs/intern-full-stack-development-brick-bolt-zuytarzv?utm_source=github&utm_campaign=batch) | Bengaluru | 2025 to 2027 | 4 d |
 | **Muthoot Capital Services** | [Branch Intern Gold-Loan Executive](https://stuket.in/jobs/branch-intern-gold-loan-executive-muthoot-capital-services-jfslbn6b?utm_source=github&utm_campaign=batch) | Vijayawada | 2023 to 2026 | 5 d |
 | **phoenix contact (i)** | [Apprentice](https://stuket.in/jobs/apprentice-phoenix-contact-i-pvt-ltd-txugztm7?utm_source=github&utm_campaign=batch) | Palwal | 2024 to 2026 | 6 d |
 | **ICICI Bank** | [E-Relationship Manager - MBA Freshers -20242026 Batch](https://stuket.in/jobs/e-relationship-manager-mba-freshers-20242026-batch-icici-bank-limited-3jyucvim?utm_source=github&utm_campaign=batch) | Delhi | 2024 to 2026 | 7 d |
@@ -247,12 +250,12 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresh
 | **Inn4Smart Solutions** | [Full Stack Developer – Fresher (Java + React)](https://stuket.in/jobs/full-stack-developer-fresher-java-react-inn4smart-solutions-73aafh47?utm_source=github&utm_campaign=batch) | Haryana | 2025, 2026 | 11 d |
 | **Creative Hands HR** | [IT/NON IT Job openings in Chennai /Bengaluru/Hyderabad](https://stuket.in/jobs/it-non-it-job-openings-in-chennai-bengaluru-hyderabad-creative-hands-hr-4tgarb6v?utm_source=github&utm_campaign=batch) | Hyderabad | 2026 | 11 d |
 | **Creative Hands HR** | [Software Engineer, developer / Programmer, 2026 graduate Can apply](https://stuket.in/jobs/software-engineer-developer-programmer-2026-graduate-can-apply-creative-hands-hr-pkyleaxb?utm_source=github&utm_campaign=batch) | Thane | 2026 | 11 d |
+| **American Express** | [Analyst-Data Science](https://stuket.in/jobs/analyst-data-science-american-express-j4r4ld52?utm_source=github&utm_campaign=batch) | Gurugram / Bangalore | 2023 to 2026 | 12 d |
 | **Outpace Consulting** | [Technical Support Representative – Voice / Chat Process (Experienced)](https://stuket.in/jobs/technical-support-representative-voice-chat-process-experienced-outpace-consulting-6jzyzo3c?utm_source=github&utm_campaign=batch) | Tamil Nadu | 2024 to 2026 | 12 d |
 | **outpace consulting services** | [Technical Support Representative – International Voice / Chat Process](https://stuket.in/jobs/technical-support-representative-international-voice-chat-process-outpace-consulting-services-bcapcmwz?utm_source=github&utm_campaign=batch) | Madhya Pradesh | 2024 to 2026 | 12 d |
 | **Blank Corpration** | [Diploma Trainee Epoxy & PU Flooring Supervisor](https://stuket.in/jobs/diploma-trainee-epoxy-pu-flooring-supervisor-blank-corpration-zmvr4mom?utm_source=github&utm_campaign=batch) | Ahmedabad | 2025, 2026 | 12 d |
 | **RMA** | [Full Stack Developer (Fresher)](https://stuket.in/jobs/full-stack-developer-fresher-rma-odyizmoq?utm_source=github&utm_campaign=batch) | Telangana | 2025, 2026 | 12 d |
 | **Paxcom India** | [AI/ML Intern](https://stuket.in/jobs/ai-ml-intern-paxcom-india-7dtbb3wn?utm_source=github&utm_campaign=batch) | Gurugram | 2026 | 12 d |
-| **Bank of America** | [Software Engineer](https://stuket.in/jobs/software-engineer-bank-of-america-idits5al?utm_source=github&utm_campaign=batch) | Mumbai / Hyderabad / Chenn | 2026, 2027 | 12 d |
 | **Paypal** | [Data Scientist](https://stuket.in/jobs/data-scientist-paypal-zvx6n6sh?utm_source=github&utm_campaign=batch) | Chennai / Bangalore | 2026, 2027 | 12 d |
 | **kriya industrial automation** | [MBA Internship](https://stuket.in/jobs/mba-internship-kriya-industrial-automation-uphio4up?utm_source=github&utm_campaign=batch) | Telangana | 2024 to 2026 | 13 d |
 | **Outpace Consulting** | [Technical Support Representative Voice / Chat Process Experienced Hyderabad](https://stuket.in/jobs/technical-support-representative-voice-chat-process-experienced-hyderabad-outpace-consulting-r3firqku?utm_source=github&utm_campaign=batch) | Hyderabad | 2024 to 2026 | 13 d |
@@ -263,6 +266,7 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresh
 | **Zenmed Solutions** | [Freshers 2026 -Medical Billing](https://stuket.in/jobs/freshers-2026-medical-billing-zenmed-solutions-private-limited-jcd4kxte?utm_source=github&utm_campaign=batch) | Chennai | 2026 | 13 d |
 | **Hitech Pumps** | [Pump Application Engineer Trainee](https://stuket.in/jobs/pump-application-engineer-trainee-hitech-pumps-pvt-ltd-k4otyve2?utm_source=github&utm_campaign=batch) | Chennai | 2025, 2026 | 13 d |
 | **Biotecnika Info Labs** | [Inside Sales Intern - Biotechnology and Life Science](https://stuket.in/jobs/inside-sales-intern-biotechnology-and-life-science-biotecnika-info-labs-7gjdoxdc?utm_source=github&utm_campaign=batch) | India | 2025, 2026 | 14 d |
+| **Celeros Flow Technology** | [Management Trainee - Finance](https://stuket.in/jobs/management-trainee-finance-celeros-flow-technology-tqkdfv3b?utm_source=github&utm_campaign=batch) | see ad | 2025, 2026 | 14 d |
 | **Relativity Institute of Big Data Studies** | [Graduate/Diploma Trainee - Mechanical Engineering](https://stuket.in/jobs/graduate-diploma-trainee-mechanical-engineering-relativity-institute-of-big-data-studies-fw7wbfrv?utm_source=github&utm_campaign=batch) | Telangana | 2023 to 2026 | 15 d |
 | **Teamlease Digital** | [Customer Support Executive](https://stuket.in/jobs/customer-support-executive-teamlease-digital-xpur5yps?utm_source=github&utm_campaign=batch) | Mumbai/Bombay | 2024 to 2026 | 15 d |
 | **DhanTarang Fintech** | [Management Trainee](https://stuket.in/jobs/management-trainee-dhantarang-fintech-pvt-ltd-otbgmsvj?utm_source=github&utm_campaign=batch) | Maharashtra | 2026, 2027 | 15 d |
@@ -291,11 +295,14 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresh
 | **SBI General Insurance** | [Walk-in Graduate Freshers- Agency Development Executive](https://stuket.in/jobs/walk-in-graduate-freshers-agency-development-executive-sbi-general-insurance-sckaprok?utm_source=github&utm_campaign=batch) | Kolkata | 2024 to 2026 | 2 d |
 | **Muthoot Finance** | [Branch Gold Loan Executive](https://stuket.in/jobs/branch-gold-loan-executive-muthoot-finance-h5bq65oe?utm_source=github&utm_campaign=batch) | Hyderabad | 2023 to 2026 | 3 d |
 | **Infosys BPM** | [Hiring For Bsc Freshers For US Healthcare from 2025 Batch @Mysore](https://stuket.in/jobs/hiring-for-bsc-freshers-for-us-healthcare-from-2025-batch-mysore-infosys-bpm-s3r2yeke?utm_source=github&utm_campaign=batch) | Mysuru | 2025 | 3 d |
+| **Infosys** | [.NET Full Stack Developer](https://stuket.in/jobs/net-full-stack-developer-infosys-tgx5fbtb?utm_source=github&utm_campaign=batch) | Bangalore | 2024 to 2026 | 3 d |
+| **Infosys** | [Python Full Stack Developer](https://stuket.in/jobs/python-full-stack-developer-infosys-5wmxsb3s?utm_source=github&utm_campaign=batch) | PAN India | 2024 to 2026 | 3 d |
 | **Infosys** | [Python Full Stack Developer(1-2 yrs)-Pan India](https://stuket.in/jobs/python-full-stack-developer-1-2-yrs-pan-india-infosys-nfcmz3bp?utm_source=github&utm_campaign=batch) | Hyderabad | 2024 to 2026 | 3 d |
 | **Infosys** | [Java Full Stack Developer(1-2 yrs)-Pan India](https://stuket.in/jobs/java-full-stack-developer-1-2-yrs-pan-india-infosys-kk5v2kdk?utm_source=github&utm_campaign=batch) | Hyderabad | 2024 to 2026 | 3 d |
 | **Infosys** | [.Net Full Stack Developer(1-2 yrs)-Pan India](https://stuket.in/jobs/net-full-stack-developer-1-2-yrs-pan-india-infosys-u3ool5v4?utm_source=github&utm_campaign=batch) | Hyderabad | 2024 to 2026 | 3 d |
 | **Nxtwave Disruptive Technologies** | [Junior Software Engineer](https://stuket.in/jobs/junior-software-engineer-nxtwave-disruptive-technologies-zrjqirdl?utm_source=github&utm_campaign=batch) | Ahmedabad | 2024 to 2026 | 4 d |
 | **Muthoot Capital Services** | [Internship Trainee](https://stuket.in/jobs/internship-trainee-muthoot-capital-services-v5cru7es?utm_source=github&utm_campaign=batch) | Tumakuru | 2024 to 2027 | 4 d |
+| **Brick & Bolt** | [Intern - Full stack Development](https://stuket.in/jobs/intern-full-stack-development-brick-bolt-zuytarzv?utm_source=github&utm_campaign=batch) | Bengaluru | 2025 to 2027 | 4 d |
 | **Muthoot Capital Services** | [Branch Intern Gold-Loan Executive](https://stuket.in/jobs/branch-intern-gold-loan-executive-muthoot-capital-services-jfslbn6b?utm_source=github&utm_campaign=batch) | Vijayawada | 2023 to 2026 | 5 d |
 | **phoenix contact (i)** | [Apprentice](https://stuket.in/jobs/apprentice-phoenix-contact-i-pvt-ltd-txugztm7?utm_source=github&utm_campaign=batch) | Palwal | 2024 to 2026 | 6 d |
 | **ICICI Bank** | [E-Relationship Manager - MBA Freshers -20242026 Batch](https://stuket.in/jobs/e-relationship-manager-mba-freshers-20242026-batch-icici-bank-limited-3jyucvim?utm_source=github&utm_campaign=batch) | Delhi | 2024 to 2026 | 7 d |
@@ -437,6 +444,7 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresh
 | **Eteam** | [Customer Support Associate - Fresher Mumbai- night shifts](https://stuket.in/jobs/customer-support-associate-fresher-mumbai-night-shifts-eteam-dzgpqnss?utm_source=github&utm_campaign=batch) | Mumbai | 2025, 2026 | 11 d |
 | **Inn4Smart Solutions** | [Full Stack Developer – Fresher (Java + React)](https://stuket.in/jobs/full-stack-developer-fresher-java-react-inn4smart-solutions-73aafh47?utm_source=github&utm_campaign=batch) | Haryana | 2025, 2026 | 11 d |
 | **Gennext India** | [Shift Officer-Production](https://stuket.in/jobs/shift-officer-production-gennext-india-private-limited-t5xjkkbr?utm_source=github&utm_campaign=batch) | Mandideep | 2023 to 2025 | 12 d |
+| **American Express** | [Analyst-Data Science](https://stuket.in/jobs/analyst-data-science-american-express-j4r4ld52?utm_source=github&utm_campaign=batch) | Gurugram / Bangalore | 2023 to 2026 | 12 d |
 | **Outpace Consulting** | [Technical Support Representative – Voice / Chat Process (Experienced)](https://stuket.in/jobs/technical-support-representative-voice-chat-process-experienced-outpace-consulting-6jzyzo3c?utm_source=github&utm_campaign=batch) | Tamil Nadu | 2024 to 2026 | 12 d |
 | **outpace consulting services** | [Technical Support Representative – International Voice / Chat Process](https://stuket.in/jobs/technical-support-representative-international-voice-chat-process-outpace-consulting-services-bcapcmwz?utm_source=github&utm_campaign=batch) | Madhya Pradesh | 2024 to 2026 | 12 d |
 | **Blank Corpration** | [Diploma Trainee Epoxy & PU Flooring Supervisor](https://stuket.in/jobs/diploma-trainee-epoxy-pu-flooring-supervisor-blank-corpration-zmvr4mom?utm_source=github&utm_campaign=batch) | Ahmedabad | 2025, 2026 | 12 d |
@@ -449,6 +457,7 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresh
 | **Hitech Pumps** | [Pump Application Engineer Trainee](https://stuket.in/jobs/pump-application-engineer-trainee-hitech-pumps-pvt-ltd-k4otyve2?utm_source=github&utm_campaign=batch) | Chennai | 2025, 2026 | 13 d |
 | **Gensigma** | [Graduate Trainee](https://stuket.in/jobs/graduate-trainee-gensigma-lvc5nrdx?utm_source=github&utm_campaign=batch) | Hyderabad | 2024, 2025 | 14 d |
 | **Biotecnika Info Labs** | [Inside Sales Intern - Biotechnology and Life Science](https://stuket.in/jobs/inside-sales-intern-biotechnology-and-life-science-biotecnika-info-labs-7gjdoxdc?utm_source=github&utm_campaign=batch) | India | 2025, 2026 | 14 d |
+| **Celeros Flow Technology** | [Management Trainee - Finance](https://stuket.in/jobs/management-trainee-finance-celeros-flow-technology-tqkdfv3b?utm_source=github&utm_campaign=batch) | see ad | 2025, 2026 | 14 d |
 | **Relativity Institute of Big Data Studies** | [Graduate/Diploma Trainee - Mechanical Engineering](https://stuket.in/jobs/graduate-diploma-trainee-mechanical-engineering-relativity-institute-of-big-data-studies-fw7wbfrv?utm_source=github&utm_campaign=batch) | Telangana | 2023 to 2026 | 15 d |
 | **Teamlease Digital** | [Customer Support Executive](https://stuket.in/jobs/customer-support-executive-teamlease-digital-xpur5yps?utm_source=github&utm_campaign=batch) | Mumbai/Bombay | 2024 to 2026 | 15 d |
 | **Vjsp Innovative Ventures** | [ECE (fresher)](https://stuket.in/jobs/ece-fresher-vjsp-innovative-ventures-private-limited-z7j4pm2o?utm_source=github&utm_campaign=batch) | Tamil Nadu | 2023 to 2026 | 15 d |
@@ -467,6 +476,8 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresh
 |---|---|---|---|---|
 | **SBI General Insurance** | [Walk-in Graduate Freshers- Agency Development Executive](https://stuket.in/jobs/walk-in-graduate-freshers-agency-development-executive-sbi-general-insurance-sckaprok?utm_source=github&utm_campaign=batch) | Kolkata | 2024 to 2026 | 2 d |
 | **Muthoot Finance** | [Branch Gold Loan Executive](https://stuket.in/jobs/branch-gold-loan-executive-muthoot-finance-h5bq65oe?utm_source=github&utm_campaign=batch) | Hyderabad | 2023 to 2026 | 3 d |
+| **Infosys** | [.NET Full Stack Developer](https://stuket.in/jobs/net-full-stack-developer-infosys-tgx5fbtb?utm_source=github&utm_campaign=batch) | Bangalore | 2024 to 2026 | 3 d |
+| **Infosys** | [Python Full Stack Developer](https://stuket.in/jobs/python-full-stack-developer-infosys-5wmxsb3s?utm_source=github&utm_campaign=batch) | PAN India | 2024 to 2026 | 3 d |
 | **Infosys** | [Python Full Stack Developer(1-2 yrs)-Pan India](https://stuket.in/jobs/python-full-stack-developer-1-2-yrs-pan-india-infosys-nfcmz3bp?utm_source=github&utm_campaign=batch) | Hyderabad | 2024 to 2026 | 3 d |
 | **Infosys** | [Java Full Stack Developer(1-2 yrs)-Pan India](https://stuket.in/jobs/java-full-stack-developer-1-2-yrs-pan-india-infosys-kk5v2kdk?utm_source=github&utm_campaign=batch) | Hyderabad | 2024 to 2026 | 3 d |
 | **Infosys** | [.Net Full Stack Developer(1-2 yrs)-Pan India](https://stuket.in/jobs/net-full-stack-developer-1-2-yrs-pan-india-infosys-u3ool5v4?utm_source=github&utm_campaign=batch) | Hyderabad | 2024 to 2026 | 3 d |
@@ -571,6 +582,7 @@ Last update: 1 January 2027, 8:07 am (IST) · [Back to the internships and fresh
 | **Brainworks Business Solutions** | [Sales Executive](https://stuket.in/jobs/sales-executive-brainworks-business-solutions-l5bqbojn?utm_source=github&utm_campaign=batch) | Bangalore Rural | 2024 to 2026 | 11 d |
 | **FutureAcad** | [Frontend / UI Developer (Fresher)](https://stuket.in/jobs/frontend-ui-developer-fresher-futureacad-3pu3eh4s?utm_source=github&utm_campaign=batch) | Chennai | 2024, 2025 | 11 d |
 | **Gennext India** | [Shift Officer-Production](https://stuket.in/jobs/shift-officer-production-gennext-india-private-limited-t5xjkkbr?utm_source=github&utm_campaign=batch) | Mandideep | 2023 to 2025 | 12 d |
+| **American Express** | [Analyst-Data Science](https://stuket.in/jobs/analyst-data-science-american-express-j4r4ld52?utm_source=github&utm_campaign=batch) | Gurugram / Bangalore | 2023 to 2026 | 12 d |
 | **Yesen Technologies** | [Accounts Trainee](https://stuket.in/jobs/accounts-trainee-yesen-technologies-pvt-ltd-jwr22hsu?utm_source=github&utm_campaign=batch) | Kerala | 2024 | 12 d |
 | **Outpace Consulting** | [Technical Support Representative – Voice / Chat Process (Experienced)](https://stuket.in/jobs/technical-support-representative-voice-chat-process-experienced-outpace-consulting-6jzyzo3c?utm_source=github&utm_campaign=batch) | Tamil Nadu | 2024 to 2026 | 12 d |
 | **outpace consulting services** | [Technical Support Representative – International Voice / Chat Process](https://stuket.in/jobs/technical-support-representative-international-voice-chat-process-outpace-consulting-services-bcapcmwz?utm_source=github&utm_campaign=batch) | Madhya Pradesh | 2024 to 2026 | 12 d |
