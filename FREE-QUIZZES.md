@@ -1,8 +1,8 @@
 # Free online quizzes with certificate 2027 (India), open now
 
-**13 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
+**15 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
 
-Last update: 1 January 2027, 12:51 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
+Last update: 1 January 2027, 1:00 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
 
 | Quiz | By | Questions | Time | You get | Open until |
 |---|---|---|---|---|---|
@@ -12,6 +12,8 @@ Last update: 1 January 2027, 12:51 pm (IST) · [Back to the list of internships 
 | **[Python Basics Quiz 2027](https://stuketindia.github.io/quiz/python/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[Accounting and GST Basics Quiz 2027](https://stuketindia.github.io/quiz/accounts/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[English for the Interview Quiz 2027](https://stuketindia.github.io/quiz/english/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[Excel Quiz 2027: formulas, lookups, PivotTables](https://stuketindia.github.io/quiz/excel/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[Digital Marketing Basics Quiz 2027](https://stuketindia.github.io/quiz/marketing/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[AI and Jobs Quiz 2027](https://unstop.com/o/4iwyaRL?ref=jan1JlIF)** | Stuket, that's us | 15 | 7 minutes | certificate for passing both rounds | 24 January |
 | **[Job Readiness Challenge 2027: job ads, offers, salary, fake jobs](https://unstop.com/p/job-readiness-challenge-2027-15-questions-and-your-cv-stuketin-1908917?utm_source=github&utm_medium=list&utm_campaign=contests)** | Stuket, that's us | 15 | 7 minutes | certificate for passing both rounds | 17 January |
 | [Olympic History and Values National Quiz, for ages 15 to 29](https://internshala.com/competitions/olympic-history-and-values-national-quiz/) | Sports Authority of India, on the MY Bharat portal | 20 | 20 minutes | certificate of participation | 12 January |
