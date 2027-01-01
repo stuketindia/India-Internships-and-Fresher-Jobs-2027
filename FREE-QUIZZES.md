@@ -1,0 +1,27 @@
+# Free online quizzes with certificate 2027 (India), open now
+
+**7 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
+
+Last update: 1 January 2027, 8:07 am (IST) · [Back to the list of internships and fresher jobs](README.md)
+
+| Quiz | By | Questions | Time | You get | Open until |
+|---|---|---|---|---|---|
+| **[AI and Jobs Quiz 2027](https://unstop.com/o/4iwyaRL?ref=jan1JlIF)** | Stuket, that's us | 15 | 7 minutes | certificate for passing both rounds | 24 January |
+| **[Job Readiness Challenge 2027: job ads, offers, salary, fake jobs](https://unstop.com/p/job-readiness-challenge-2027-15-questions-and-your-cv-stuketin-1908917?utm_source=github&utm_medium=list&utm_campaign=contests)** | Stuket, that's us | 15 | 7 minutes | certificate for passing both rounds | 17 January |
+| [Olympic History and Values National Quiz, for ages 15 to 29](https://internshala.com/competitions/olympic-history-and-values-national-quiz/) | Sports Authority of India, on the MY Bharat portal | 20 | 20 minutes | certificate of participation | 12 January |
+| [Kashi Tamil Sangamam 5.0, in 12 languages](https://quiz.mygov.in/quiz/kashi-tamil-sangamam-5-0/) | Ministry of Education, MyGov | 10 | 5 minutes | certificate of participation, ₹1,000 for the first ten winners | 14 January |
+| [Siddha for One Health – Siddha Day Quiz](https://quiz.mygov.in/quiz/siddha-for-one-health-siddha-day-quiz/) | Ministry of Education, MyGov | 10 | 5 minutes | e-certificate | 21 January |
+| [Blue Economy and Fisheries Quiz 2026](https://quiz.mygov.in/quiz/blue-economy-and-fishries-quiz-2026/) | MyGov | 20 | 10 minutes | e-certificate | 22 January |
+| [Dr. B. R. Ambedkar’s Life and Contributions Quiz Competition 2026](https://quiz.mygov.in/quiz/dr-b-r-ambedkars-life-and-contributions-quiz-competition-2026/) | Ministry of Social Justice and Empowerment, MyGov | 10 | 5 minutes | e-certificate | 14 April |
+
+## Good to know
+
+- All of them are free. If somebody asks for money for the certificate of a free quiz, it isn't the real page.
+- MyGov quizzes are for all Indian citizens; you sign in with your phone number or e-mail and can take each quiz once. Our own two are on Unstop, for everybody who is 18 or older, every course.
+- We make this list and two of the quizzes on it. Ours stand on top and say so.
+- On a CV one line is enough: name of the quiz, who ran it, month and year. A certificate of taking part shows interest. What gets you invited is the skill behind it, so put a small project next to it.
+- Is one missing, or has one closed early? [Tell us](../../issues).
+
+## And then?
+
+[Internships and fresher jobs](README.md) from companies' own career pages, updated every day · [Jobs that name your batch](BY-BATCH.md) · [Off-campus drives, who is open](OFF-CAMPUS-STATUS.md)

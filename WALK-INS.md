@@ -1,8 +1,8 @@
-# Walk-in interviews in India, 31 December 2026 to 10 January 2027
+# Walk-in interviews in India, 1 to 10 January 2027
 
 **No application: you go there with your CV. Day, time and address as in the company's ad.**
 
-Last update: 31 December 2026 · [Back to the internships and fresher jobs](README.md)
+Last update: 1 January 2027 · [Back to the internships and fresher jobs](README.md)
 
 Open the full ad before you go: it has the documents to bring and the contact at the company. **Check it again on the morning you go. Never pay for an interview.**
 
@@ -11,6 +11,7 @@ Open the full ad before you go: it has the documents to bring and the contact at
 | Company | Where | When | Who can come |
 |---|---|---|---|
 | **[Infosys BPM](https://stuket.in/jobs/walk-in-drive-for-mba-finance-freshers-on-4th-january-at-bangalore-infosys-bpm-24twqxos?utm_source=github&utm_campaign=walkin)** | Bengaluru, Electronic City Phase 2, Gate 1 | Mon 4 January, 10:00 to 11:30 am | MBA Finance freshers: BCom or BBA 2023 or 2024, MBA 2025 or 2026. Register on Infosys' career page first and write the Candidate ID on your CV; bring original mark sheets from class 10 on, two photo IDs and a phone with a headset |
+| **[R1 RCM](https://stuket.in/jobs/walk-in-mega-walkin-drive-for-freshers-5-days-working-4-january-r1-rcm-jtmc73xv?utm_source=github&utm_campaign=walkin)** | Gurugram, Candor TechSpace, Sector 48, Tikri, Tower 1, 2nd floor | Mon 4 January, 12:30 to 4 pm | Graduates of 2023 or later. Not for BTech, BE and LLB. Calls and mails with clients in the US, night shifts, transport both ways. The ad says which name to write on the CV |
 | **[Firstsource](https://stuket.in/jobs/walk-in-exciting-freshers-openings-at-firstsource-solutions-limited-chennai-firstsource-duumgjys?utm_source=github&utm_campaign=walkin)** | Chennai, Bayline Infocity, OMR, Navallur | Monday to Friday, 11 am to 1 pm | Arts and science graduates 2021 to 2026, no arrears. Not for engineers and postgraduates. The original transfer certificate is a must |
 | **[Firstsource](https://stuket.in/jobs/mega-walk-in-drive-nonvoice-process-trichy-location-firstsource-pz5c5atn?utm_source=github&utm_campaign=walkin)** | Trichy, Raja Trade Center, McDonalds Road, Cantonment | Monday to Friday, 10:30 am to 1:30 pm | Arts and science graduates and diploma (10+3), no arrears |
 | **[SBI Securities](https://stuket.in/jobs/walk-in-sbi-securities-customer-support-voice-email-escalations-sbicap-securities-gxe5wrs2?utm_source=github&utm_campaign=walkin)** | Mumbai, Voltas House, T.B. Kadam Marg, Chinchpokli | Until Sat 2 January, 10 am to 3 pm | Customer support by phone: graduates under 30, freshers with excellent communication too. Email support needs experience in broking. Printed CV, formal clothes |
@@ -25,12 +26,17 @@ Open the full ad before you go: it has the documents to bring and the contact at
 
 | Company | Where | When | Who can come |
 |---|---|---|---|
+| **[TaskUs](https://stuket.in/jobs/customer-care-executive-taskus-wolasj22?utm_source=github&utm_campaign=walkin)** | Noida, Sector 144, NSL Techzone, Tower 2, 8th floor | Mon 4 January, 11:30 am to 3 pm | International chat support, at least 1 year in a chat process; no degree needed. Rotating shifts. CV and a photo ID |
+| **[Infosys BPM](https://stuket.in/jobs/walkin-drive-for-merchant-credit-underwriting-risk-ops-5th-jan-blr-infosys-bpm-eu4lbtxh?utm_source=github&utm_campaign=walkin)** | Bengaluru, Electronic City Phase 2 | Tue 5 January, 10:00 am to 12:30 pm | Operations manager in merchant credit, 8 to 10 years. Register first |
 | **[HCLTech](https://stuket.in/jobs/walk-in-drive-for-internation-customer-service-representative-hcltech-cdvto3ez?utm_source=github&utm_campaign=walkin)** | Chennai, Sholinganallur, ELCOT SEZ | 5 and 6 January, 11 am to 3 pm | International voice, 1 to 5 years |
 | **[HCLTech](https://stuket.in/jobs/mega-walk-in-drive-for-internation-customer-service-representative-hcltech-2cwj45es?utm_source=github&utm_campaign=walkin)** | Chennai, Navallur | Sat 9 January, 11 am to 3 pm | International voice, 1 to 5 years |
 | **[HCLTech](https://stuket.in/jobs/walkin-drive-australian-mortgage-underwriting-hcltech-o7b455yg?utm_source=github&utm_campaign=walkin)** | Chennai, Sholinganallur | Tue 5 January, 11 am to 2 pm | Australian mortgage underwriting, 3 years and more |
 | **[Infosys BPM](https://stuket.in/jobs/walk-in-drive-for-lpm-contract-mngmt-bangalore-6th-jan-infosys-bpm-sfkzltsj?utm_source=github&utm_campaign=walkin)** | Bengaluru, Electronic City Phase 2 | Wed 6 January, 10:00 am to 12:30 pm | Law graduates (LLB), 2 to 4 years in contracts. Register first |
 | **[Infosys BPM](https://stuket.in/jobs/walkin-drive-for-entity-kyc-aml-transaction-monitoring-on-7th-january-at-bangalore-infosys-bpm-do5xoz4j?utm_source=github&utm_campaign=walkin)** | Bengaluru, Electronic City Phase 2 | Thu 7 January, 10:00 am to 12:30 pm | KYC and AML, 1 to 4 years in international banking. Register first |
+| **[Infosys BPM](https://stuket.in/jobs/walkin-drive-for-fraud-investigation-detection-prevention-7th-january-infosys-bpm-wvdxi7cd?utm_source=github&utm_campaign=walkin)** | Bengaluru, Electronic City Phase 2 | Thu 7 January, 10:00 am to 12:30 pm | Fraud checks, 1 to 4 years in international banking. Register first |
 | **[Sutherland](https://stuket.in/jobs/international-voice-process-executive-sutherland-lxxuohgy?utm_source=github&utm_campaign=walkin)** | Hyderabad, DivyaSree Tech Ridge | Monday to Friday, 11:30 am to 4 pm | International voice, 6 months to 6 years |
+| **[Tech Mahindra](https://stuket.in/jobs/walk-in-tech-mahindra-mega-drive-in-chennai-tech-mahindra-7nonw6cr?utm_source=github&utm_campaign=walkin)** | Chennai, ELCOT SEZ, Sholinganallur, building SDB1 | Sat 9 January, 9 am to 3 pm | Car design (CATIA V5, NX), 2 to 6 years |
+| **[Tech Mahindra](https://stuket.in/jobs/walk-in-tech-mahindra-mega-drive-pune-tech-mahindra-6use7jrn?utm_source=github&utm_campaign=walkin)** | Pune, Hinjewadi Phase 3, Block 3, 5th floor | Sat 9 January, 9 am to 3 pm | Car design, 2 to 10 years |
 | **[Larsen & Toubro](https://stuket.in/jobs/walk-in-precast-structural-design-walk-in-drive-bengaluru-larsen-toubro-l-t-gjq5qoen?utm_source=github&utm_campaign=walkin)** | Bengaluru, Kumara Krupa Road | 9 and 10 January, from 9 am | Structural design (civil), 5 to 15 years. Register first |
 | **[SBI Securities](https://stuket.in/jobs/walk-in-interview-vrm-onboarding-bde-banca-digital-sbicap-securities-xcxaz3yf?utm_source=github&utm_campaign=walkin)** | Mumbai, Voltas House, T.B. Kadam Marg, Chinchpokli | Until Sat 2 January, 10 am to 3 pm | Opening accounts and sales: graduates who know demat accounts and investments. Printed CV |
 | **[Sun Pharma](https://stuket.in/jobs/walkin-drive-for-sun-pharma-guwahati-sun-pharma-oxh6gboj?utm_source=github&utm_campaign=walkin)** | Jadcherla, Telangana, for its Guwahati plant | 2 and 3 January, 9:30 am to 5:30 pm | Pharma production |
