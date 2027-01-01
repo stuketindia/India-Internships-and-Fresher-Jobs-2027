@@ -1,11 +1,17 @@
 # Free online quizzes with certificate 2027 (India), open now
 
-**17 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
+**25 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
 
-Last update: 1 January 2027, 1:10 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
+Last update: 1 January 2027, 2:41 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
 
 | Quiz | By | Questions | Time | You get | Open until |
 |---|---|---|---|---|---|
+| **[National Youth Day Quiz 2027 (12 January)](https://stuketindia.github.io/quiz/youth/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[राष्ट्रीय युवा दिवस क्विज़ 2027, in Hindi](https://stuketindia.github.io/quiz/youth-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[National Voters' Day Quiz 2027 (25 January)](https://stuketindia.github.io/quiz/voters/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[राष्ट्रीय मतदाता दिवस क्विज़ 2027, in Hindi](https://stuketindia.github.io/quiz/voters-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[Republic Day and Constitution Quiz 2027 (26 January)](https://stuketindia.github.io/quiz/republic/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[गणतंत्र दिवस और संविधान क्विज़ 2027, in Hindi](https://stuketindia.github.io/quiz/republic-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[AI Basics Quiz 2027: chatbots, deepfakes, what AI makes up](https://stuketindia.github.io/quiz/ai/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[Computer and Cyber Safety Quiz 2027: Excel, passwords, online fraud](https://stuketindia.github.io/quiz/computer/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[Aptitude and Reasoning Quiz 2027, like in placement tests](https://stuketindia.github.io/quiz/aptitude/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
@@ -16,6 +22,8 @@ Last update: 1 January 2027, 1:10 pm (IST) · [Back to the list of internships a
 | **[Digital Marketing Basics Quiz 2027](https://stuketindia.github.io/quiz/marketing/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[Rights at Work Quiz 2027: payslip, overtime, PF, the new labour codes](https://stuketindia.github.io/quiz/rights/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[CV and Interview Quiz 2027](https://stuketindia.github.io/quiz/interview/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[कंप्यूटर और साइबर सुरक्षा क्विज़ 2027, in Hindi](https://stuketindia.github.io/quiz/computer-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[एप्टीट्यूड और रीज़निंग क्विज़ 2027, in Hindi](https://stuketindia.github.io/quiz/aptitude-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[AI and Jobs Quiz 2027](https://unstop.com/o/4iwyaRL?ref=jan1JlIF)** | Stuket, that's us | 15 | 7 minutes | certificate for passing both rounds | 24 January |
 | **[Job Readiness Challenge 2027: job ads, offers, salary, fake jobs](https://unstop.com/p/job-readiness-challenge-2027-15-questions-and-your-cv-stuketin-1908917?utm_source=github&utm_medium=list&utm_campaign=contests)** | Stuket, that's us | 15 | 7 minutes | certificate for passing both rounds | 17 January |
 | [Olympic History and Values National Quiz, for ages 15 to 29](https://internshala.com/competitions/olympic-history-and-values-national-quiz/) | Sports Authority of India, on the MY Bharat portal | 20 | 20 minutes | certificate of participation | 12 January |
@@ -23,6 +31,15 @@ Last update: 1 January 2027, 1:10 pm (IST) · [Back to the list of internships a
 | [Siddha for One Health – Siddha Day Quiz](https://quiz.mygov.in/quiz/siddha-for-one-health-siddha-day-quiz/) | Ministry of Education, MyGov | 10 | 5 minutes | e-certificate | 21 January |
 | [Blue Economy and Fisheries Quiz 2026](https://quiz.mygov.in/quiz/blue-economy-and-fishries-quiz-2026/) | MyGov | 20 | 10 minutes | e-certificate | 22 January |
 | [Dr. B. R. Ambedkar’s Life and Contributions Quiz Competition 2026](https://quiz.mygov.in/quiz/dr-b-r-ambedkars-life-and-contributions-quiz-competition-2026/) | Ministry of Social Justice and Empowerment, MyGov | 10 | 5 minutes | e-certificate | 14 April |
+
+## Questions with answers, to read or print (PDF)
+
+For a class, an NSS unit or yourself. Three pages each, the answers on the last one, every answer checked on an official page.
+
+- [National Youth Day quiz 2027, Swami Vivekananda: 20 questions with answers](https://stuketindia.github.io/quiz/youth/questions/?ref=github) · [in Hindi](https://stuketindia.github.io/quiz/youth-hi/questions/?ref=github)
+- [National Voters' Day quiz 2027: 20 questions with answers](https://stuketindia.github.io/quiz/voters/questions/?ref=github) · [in Hindi](https://stuketindia.github.io/quiz/voters-hi/questions/?ref=github)
+- [Republic Day quiz 2027: 20 questions with answers](https://stuketindia.github.io/quiz/republic/questions/?ref=github) · [in Hindi](https://stuketindia.github.io/quiz/republic-hi/questions/?ref=github)
+- [Computer and cyber safety quiz: 20 questions with answers](https://stuketindia.github.io/quiz/computer/questions/?ref=github) · [in Hindi](https://stuketindia.github.io/quiz/computer-hi/questions/?ref=github)
 
 ## Good to know
 
