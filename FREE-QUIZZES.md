@@ -1,8 +1,8 @@
 # Free online quizzes with certificate 2027 (India), open now
 
-**26 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
+**28 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
 
-Last update: 1 January 2027, 3:02 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
+Last update: 1 January 2027, 3:11 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
 
 | Quiz | By | Questions | Time | You get | Open until |
 |---|---|---|---|---|---|
@@ -23,6 +23,8 @@ Last update: 1 January 2027, 3:02 pm (IST) · [Back to the list of internships a
 | **[Digital Marketing Basics Quiz 2027](https://stuketindia.github.io/quiz/marketing/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[Rights at Work Quiz 2027: payslip, overtime, PF, the new labour codes](https://stuketindia.github.io/quiz/rights/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[CV and Interview Quiz 2027](https://stuketindia.github.io/quiz/interview/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[CCC practice test: 100 questions, 10 new ones each round (by us, not by NIELIT)](https://stuketindia.github.io/quiz/ccc/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[CCC प्रैक्टिस टेस्ट: 100 सवाल, in Hindi](https://stuketindia.github.io/quiz/ccc-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[कंप्यूटर और साइबर सुरक्षा क्विज़ 2027, in Hindi](https://stuketindia.github.io/quiz/computer-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[एप्टीट्यूड और रीज़निंग क्विज़ 2027, in Hindi](https://stuketindia.github.io/quiz/aptitude-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[AI and Jobs Quiz 2027](https://unstop.com/o/4iwyaRL?ref=jan1JlIF)** | Stuket, that's us | 15 | 7 minutes | certificate for passing both rounds | 24 January |
@@ -40,6 +42,7 @@ For a class, an NSS unit or yourself. Three pages each, the answers on the last 
 - [National Youth Day quiz 2027, Swami Vivekananda: 20 questions with answers](https://stuketindia.github.io/quiz/youth/questions/?ref=github) · [in Hindi](https://stuketindia.github.io/quiz/youth-hi/questions/?ref=github)
 - [National Voters' Day quiz 2027: 20 questions with answers](https://stuketindia.github.io/quiz/voters/questions/?ref=github) · [in Hindi](https://stuketindia.github.io/quiz/voters-hi/questions/?ref=github)
 - [Republic Day quiz 2027: 20 questions with answers](https://stuketindia.github.io/quiz/republic/questions/?ref=github) · [in Hindi](https://stuketindia.github.io/quiz/republic-hi/questions/?ref=github)
+- [CCC practice: 100 questions with answers, chapter by chapter](https://stuketindia.github.io/quiz/ccc/questions/?ref=github) · [in Hindi](https://stuketindia.github.io/quiz/ccc-hi/questions/?ref=github)
 - [Computer and cyber safety quiz: 20 questions with answers](https://stuketindia.github.io/quiz/computer/questions/?ref=github) · [in Hindi](https://stuketindia.github.io/quiz/computer-hi/questions/?ref=github)
 
 ## Good to know
