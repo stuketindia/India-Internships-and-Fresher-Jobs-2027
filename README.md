@@ -1,10 +1,10 @@
 # India: internships and fresher jobs 2027
 
-**434 jobs for freshers and 128 internships at 237 companies, open now. Every one comes from the company's own career page. Updated every day.**
+**433 jobs for freshers and 128 internships at 237 companies, open now. Every one comes from the company's own career page. Updated every day.**
 
-Last update: 1 January 2027, 8:07 am (IST) · American Express, Razorpay, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe, General Mills and more
+Last update: 1 January 2027, 11:41 am (IST) · American Express, Razorpay, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe, General Mills and more
 
-[Internships](#internships) (128) · [Software](#software) (12) · [Data and AI](#data-and-ai) (15) · [Testing and QA](#testing-and-qa) (3) · [IT support, cloud, network, security](#it-support-cloud-network-security) (20) · [Core engineering](#core-engineering) (45) · [Design and product](#design-and-product) (20) · [Finance and accounts](#finance-and-accounts) (52) · [Marketing and sales](#marketing-and-sales) (46) · [HR, operations, administration](#hr-operations-administration) (102) · [Support, hotels, health and more](#support-hotels-health-and-more) (119)
+[Internships](#internships) (128) · [Software](#software) (12) · [Data and AI](#data-and-ai) (15) · [Testing and QA](#testing-and-qa) (3) · [IT support, cloud, network, security](#it-support-cloud-network-security) (20) · [Core engineering](#core-engineering) (45) · [Design and product](#design-and-product) (20) · [Finance and accounts](#finance-and-accounts) (51) · [Marketing and sales](#marketing-and-sales) (46) · [HR, operations, administration](#hr-operations-administration) (102) · [Support, hotels, health and more](#support-hotels-health-and-more) (119)
 
 **Free quizzes with certificate:** [the ones open now](FREE-QUIZZES.md), among them our own [AI and Jobs Quiz 2027](https://unstop.com/o/4iwyaRL?ref=jan1JlIF): 15 questions, 7 minutes, every course, until 24 January
 
@@ -25,7 +25,6 @@ The last dates come from the companies' own career pages, in Indian time.
 
 | Company | Role | Place | Closes |
 |---|---|---|---|
-| **American Express** | [Apprentice, customer care by chat or phone, night shift](https://stuket.in/jobs/apprentice-american-express-f4mw26l5?utm_source=github) | Gurugram | 1 January, 11:30 am |
 | **American Express** | [Apprentice, quality checks on new merchants](https://stuket.in/jobs/apprentice-american-express-qsirqq66?utm_source=github) | Gurugram | 1 January, end of the day |
 | **American Express** | [Apprentice, merchant and banking service](https://stuket.in/jobs/apprentice-american-express-eb34ptqu?utm_source=github) | Gurugram | 2 January, end of the day |
 | **American Express** | [Apprentice, corporate card service by phone](https://stuket.in/jobs/apprentice-american-express-qkpi7k6u?utm_source=github) | Gurugram | 3 January, end of the day |
@@ -344,7 +343,6 @@ American Express, all five: a finished bachelor's degree (the ads name no subjec
 | **Dow** | [Associate Treasury Specialist](https://stuket.in/jobs/associate-treasury-specialist-dow-i7hod3io?utm_source=github) | Navi Mumbai | 10 d |
 | **eClerx** | [Analyst](https://stuket.in/jobs/analyst-eclerx-cljwf2fx?utm_source=github) | Mumbai, Pune, Chandigarh | 11 d |
 | **MUFG** | [Analyst](https://stuket.in/jobs/analyst-mufg-d24z5i2n?utm_source=github) | Bengaluru, Mumbai | 11 d |
-| **Courtyard by Marriott** | [Financial Controller - AC by Marriott Goa Calangute](https://stuket.in/jobs/financial-controller-ac-by-marriott-goa-calangute-courtyard-by-marriott-4p2wn33w?utm_source=github) | Shillong | 11 d |
 | **ADP** | [Tax Research and Compliance 173174](https://stuket.in/jobs/tax-research-and-compliance-173174-adp-k7233lgq?utm_source=github) | Hyderabad | 11 d |
 | **ADP** | [Tax Implementation BPO 1 173172](https://stuket.in/jobs/tax-implementation-bpo-1-173172-adp-i3hcqvyp?utm_source=github) | Hyderabad | 11 d |
 | **Milliman India** | [Actuarial Trainee](https://stuket.in/jobs/actuarial-trainee-milliman-india-4ezvwu2z?utm_source=github) | Gurugram | 14 d |

@@ -2,7 +2,7 @@
 
 **703 open jobs from companies' own career pages, where the ad asks for about one year ("1+ years", "1 to 3 years"). Updated every day.**
 
-Last update: 1 January 2027, 8:07 am (IST) · [Back to the list for freshers and students](README.md)
+Last update: 1 January 2027, 11:41 am (IST) · [Back to the list for freshers and students](README.md)
 
 [Software](#software) (48) · [Data and AI](#data-and-ai) (34) · [Testing and QA](#testing-and-qa) (9) · [IT support, cloud, network, security](#it-support-cloud-network-security) (36) · [Core engineering](#core-engineering) (43) · [Design and product](#design-and-product) (25) · [Finance and accounts](#finance-and-accounts) (102) · [Marketing and sales](#marketing-and-sales) (77) · [HR, operations, administration](#hr-operations-administration) (97) · [Support, hotels, health and more](#support-hotels-health-and-more) (232)
 
