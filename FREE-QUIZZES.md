@@ -1,8 +1,8 @@
 # Free online quizzes with certificate 2027 (India), open now
 
-**31 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
+**33 free quizzes you can take on your phone today, each with a certificate. Ended quizzes leave this page every morning, new ones come in.**
 
-Last update: 1 January 2027, 4:51 pm (IST) · [Back to the list of internships and fresher jobs](README.md)
+Last update: 2 January 2027, 8:06 am (IST) · [Back to the list of internships and fresher jobs](README.md)
 
 | Quiz | By | Questions | Time | You get | Open until |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@ Last update: 1 January 2027, 4:51 pm (IST) · [Back to the list of internships a
 | **[Excel Quiz 2027: formulas, lookups, PivotTables](https://stuketindia.github.io/quiz/excel/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[Digital Marketing Basics Quiz 2027](https://stuketindia.github.io/quiz/marketing/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[Rights at Work Quiz 2027: payslip, overtime, PF, the new labour codes](https://stuketindia.github.io/quiz/rights/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
+| **[नौकरी में आपके हक़: क्विज़ 2027, in Hindi](https://stuketindia.github.io/quiz/rights-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[CV and Interview Quiz 2027](https://stuketindia.github.io/quiz/interview/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[CCC practice test: 100 questions, 10 new ones each round (by us, not by NIELIT)](https://stuketindia.github.io/quiz/ccc/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
 | **[CCC प्रैक्टिस टेस्ट: 100 सवाल, in Hindi](https://stuketindia.github.io/quiz/ccc-hi/?ref=github)** | Stuket, that's us | 10 | about 3 minutes | certificate at once | always open |
@@ -36,6 +37,7 @@ Last update: 1 January 2027, 4:51 pm (IST) · [Back to the list of internships a
 | [Kashi Tamil Sangamam 5.0, in 12 languages](https://quiz.mygov.in/quiz/kashi-tamil-sangamam-5-0/) | Ministry of Education, MyGov | 10 | 5 minutes | certificate of participation, ₹1,000 for the first ten winners | 14 January |
 | [Siddha for One Health – Siddha Day Quiz](https://quiz.mygov.in/quiz/siddha-for-one-health-siddha-day-quiz/) | Ministry of Education, MyGov | 10 | 5 minutes | e-certificate | 21 January |
 | [Blue Economy and Fisheries Quiz 2026](https://quiz.mygov.in/quiz/blue-economy-and-fishries-quiz-2026/) | MyGov | 20 | 10 minutes | e-certificate | 22 January |
+| [Jagruk Bharat – Nasha Mukt Bharat Quiz](https://quiz.mygov.in/quiz/jagruk-bharat-nasha-mukt-bharat-quiz/) | Ministry of Social Justice and Empowerment, MyGov | 20 | 10 minutes | e-certificate | 31 January |
 | [Dr. B. R. Ambedkar’s Life and Contributions Quiz Competition 2026](https://quiz.mygov.in/quiz/dr-b-r-ambedkars-life-and-contributions-quiz-competition-2026/) | Ministry of Social Justice and Empowerment, MyGov | 10 | 5 minutes | e-certificate | 14 April |
 
 ## Questions with answers, to read or print (PDF)
