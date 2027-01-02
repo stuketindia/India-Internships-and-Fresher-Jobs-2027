@@ -2,7 +2,7 @@
 
 **425 jobs for freshers and 127 internships at 232 companies, open now. Every one comes from the company's own career page. Updated every day.**
 
-Last update: 2 January 2027, 8:05 am (IST) · American Express, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe, General Mills, Micron Technology and more
+Last update: 2 January 2027, 8:06 am (IST) · American Express, Emerson, GE Vernova, Accenture, DHL, Piramal Pharma, PhonePe, General Mills, Micron Technology and more
 
 [Internships](#internships) (127) · [Software](#software) (12) · [Data and AI](#data-and-ai) (15) · [Testing and QA](#testing-and-qa) (3) · [IT support, cloud, network, security](#it-support-cloud-network-security) (19) · [Core engineering](#core-engineering) (43) · [Design and product](#design-and-product) (17) · [Finance and accounts](#finance-and-accounts) (43) · [Marketing and sales](#marketing-and-sales) (47) · [HR, operations, administration](#hr-operations-administration) (101) · [Support, hotels, health and more](#support-hotels-health-and-more) (125)
 
